@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { pushToast } from "@/components/ui/toaster";
+import { Reveal } from "@/components/reveal";
 
 const initialFormState = {
   name: "",
@@ -60,9 +61,9 @@ export default function ContactPage() {
       <main className="w-full">
         {/* Hero Section: Client Voices */}
         <section className="min-h-[360px] md:min-h-[716px] flex items-center px-5 sm:px-10 md:px-24 py-16 md:py-20 bg-background max-w-[1920px] mx-auto">
-          <div className="w-full md:w-2/3">
+          <Reveal className="w-full md:w-2/3">
             <p className="font-body text-xs uppercase tracking-[0.2em] text-primary mb-8 font-bold">CLIENT VOICES</p>
-            <h1 className="font-display text-5xl md:text-7xl lg:text-8xl font-black tracking-tight leading-[0.9] text-foreground mb-12">
+            <h1 className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black tracking-tight leading-[0.9] text-foreground mb-12">
               "THEIR ATTENTION TO MATERIAL INTEGRITY TRANSFORMED OUR SPACE INTO A LIVING MONOGRAPH."
             </h1>
             <div className="flex items-center gap-6">
@@ -72,15 +73,15 @@ export default function ContactPage() {
                 <p className="font-body text-xs uppercase tracking-widest text-muted-foreground font-bold">PRIVATE RESIDENCE, ZURICH</p>
               </div>
             </div>
-          </div>
+          </Reveal>
         </section>
 
         {/* Main Split Content: Form and Secondary Testimonials */}
         <section className="grid grid-cols-1 lg:grid-cols-12 bg-surface min-h-screen">
           {/* Left: Contact Form */}
-          <div className="col-span-12 lg:col-span-7 bg-background p-5 sm:p-10 md:p-24 flex flex-col justify-center border-t border-border">
+          <Reveal className="col-span-12 lg:col-span-7 bg-background p-5 sm:p-10 md:p-24 flex flex-col justify-center border-t border-border">
             <div className="max-w-2xl w-full mx-auto lg:ml-auto lg:mr-0">
-              <h2 className="font-display text-4xl md:text-5xl font-black tracking-tighter mb-4 text-foreground">START YOUR PROJECT</h2>
+              <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-black tracking-tighter mb-4 text-foreground">START YOUR PROJECT</h2>
               <p className="font-body text-muted-foreground mb-16 leading-relaxed max-w-md">
                 We accept a limited number of commissions annually to ensure architectural excellence and meticulous execution.
               </p>
@@ -164,32 +165,32 @@ export default function ContactPage() {
                 </button>
               </form>
             </div>
-          </div>
+          </Reveal>
 
           {/* Right: Secondary Testimonials & Imagery */}
-          <div className="col-span-12 lg:col-span-5 p-5 sm:p-10 md:p-20 flex flex-col justify-between space-y-12 md:space-y-24 bg-surface border-t lg:border-l border-border">
-            <div className="relative group aspect-[4/5] overflow-hidden bg-background">
+          <Reveal className="col-span-12 lg:col-span-5 p-5 sm:p-10 md:p-20 flex flex-col justify-between space-y-12 md:space-y-24 bg-surface border-t lg:border-l border-border" delay={0.12}>
+            <Reveal className="relative group aspect-[4/5] overflow-hidden bg-background">
               <img 
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" 
                 alt="minimalist architectural interior with natural light" 
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuAey2CEac5RkSr1BVBY-nmf-F-ztpcZ9IIMom_Kw6PxDhaAlRgnqg_9xGtNqxR9sNPkYWgdsQUlqubrQr8oL-nBXrC5KI9xqEACx43SCGexyG5Ge41auq4tN7CxgjF05nNv2XdFHPPiuHlDdLttJ9bWHOG4bYaFBv1C-1j4NSztJeXDMisd8txag4VGS1AAw79CKIappzKhoTk00FWcrAfiqZ22IrI-hUuhdP6lsH8pN_mrbdnBMrReZlp8rGcSwM--gYlHEVfYbRM" 
               />
-            </div>
+            </Reveal>
             <div className="space-y-16">
-              <div className="border-l border-border pl-8 py-2">
+              <Reveal className="border-l border-border pl-8 py-2" delay={0.06}>
                 <p className="font-body text-lg italic text-foreground mb-6 leading-relaxed">
                   "Elegant Interior Works doesn't just design rooms; they curate atmospheres. Every corner of our hotel now speaks of silent luxury."
                 </p>
                 <p className="font-body text-xs uppercase tracking-widest font-bold">SOFIA CHEN, DIRECTOR AT LUMINARA</p>
-              </div>
-              <div className="border-l border-border pl-8 py-2">
+              </Reveal>
+              <Reveal className="border-l border-border pl-8 py-2" delay={0.12}>
                 <p className="font-body text-lg italic text-foreground mb-6 leading-relaxed">
                   "A seamless process from the first sketch to the final installation. Their technical precision is unmatched in the industry."
                 </p>
                 <p className="font-body text-xs uppercase tracking-widest font-bold">DAVID KORDA, KORDA DEVELOPMENTS</p>
-              </div>
+              </Reveal>
             </div>
-            <div className="grid grid-cols-2 gap-4">
+            <Reveal className="grid grid-cols-2 gap-4" delay={0.16}>
               <img 
                 className="w-full aspect-square object-cover" 
                 alt="detail shot of a textured linen curtain" 
@@ -200,8 +201,8 @@ export default function ContactPage() {
                 alt="close up of a designer chair" 
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVxnz8M1tWSUUP8O2fJXzkwWhYwNTcs6rZJZnvC-8PQTiCs6OwlwrjVUKrcFC7PdN5fUX7LhS1eIyJloObnSRvtQzuEoD-dS3DVMEsGDz5yVY2DXH7SjuxALXuXfnZ2B8owOHgQeS4kq_vlnaONhtmmU6_XiW7p9ZC79u5Z9c_8TJHw7NE5uwaslRYF0MRbS_W69m6qLKmHmH9Dw6DyfD04iHtsLg31aXUQypJ-9ZaIUReRSn79OW-Jg2a8q9dEUU3877ecyFaQ8M" 
               />
-            </div>
-          </div>
+            </Reveal>
+          </Reveal>
         </section>
       </main>
     </div>

@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { Reveal } from "@/components/reveal";
 
 export const metadata: Metadata = {
   title: "Studio | Elegant Interior Works",
@@ -12,37 +13,37 @@ export default function StudioPage() {
         {/* Hero Section: Editorial Title */}
         <section className="mb-32">
           <div className="grid grid-cols-12 gap-8">
-            <div className="col-span-12 md:col-span-10">
+            <Reveal className="col-span-12 md:col-span-10">
               <span className="font-body uppercase tracking-[0.2em] text-xs text-primary mb-4 block font-bold">OUR ETHOS</span>
-              <h1 className="font-display font-black text-6xl md:text-8xl tracking-tighter text-foreground leading-[0.9] mb-12">
+              <h1 className="font-display font-black text-4xl sm:text-5xl md:text-6xl lg:text-7xl tracking-tighter text-foreground leading-[0.9] mb-12">
                 Purity of Form.<br />Honesty of Material.
               </h1>
-            </div>
-            <div className="col-span-12 md:col-start-7 md:col-span-5">
+            </Reveal>
+            <Reveal className="col-span-12 md:col-start-7 md:col-span-5" delay={0.12}>
               <p className="text-lg text-muted-foreground leading-relaxed font-body">
                 Founded on the belief that spaces should be both felt and inhabited, ELEGANT INTERIOR WORKS operates at the intersection of architectural discipline and emotional resonance. We strip away the superfluous to reveal the inherent character of every site.
               </p>
-            </div>
+            </Reveal>
           </div>
         </section>
 
         {/* Asymmetric Gallery */}
         <section className="mb-48">
           <div className="grid grid-cols-12 gap-8">
-            <div className="col-span-12 md:col-span-7 bg-surface h-[280px] sm:h-[420px] md:h-[600px] overflow-hidden">
+            <Reveal className="col-span-12 md:col-span-7 bg-surface h-[280px] sm:h-[420px] md:h-[600px] overflow-hidden">
               <img 
                 className="w-full h-full object-cover" 
                 alt="Minimalist architectural interior with raw concrete walls" 
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbAYvVXhbyo-9aIEzqoW4fi5KEVQEFKyNVci03S0HPntUMQX2FAUAYvupfMEU079gx5KbQh86ndxa6r-_LSVTxkqcGoI-vbWJ0SG6CjyP5lSXt0kzqzAp7ut-LRs1kkMoA7PeQqdazugaC3xZgRw31fDCliU1XY4rD-CURVV7CthJVwspoMrzEJm-Js5c1fMgrp2Zs3jzi9NMBHDHIAqLRnjGzYk_h_btr43kg4jxBpPsiYkcg5ZTkyP0jb63FVmDE1ewmlAQzeHs" 
               />
-            </div>
-            <div className="col-span-12 md:col-span-5 md:mt-32 bg-surface h-[240px] sm:h-[360px] md:h-[450px] overflow-hidden">
+            </Reveal>
+            <Reveal className="col-span-12 md:col-span-5 md:mt-32 bg-surface h-[240px] sm:h-[360px] md:h-[450px] overflow-hidden" delay={0.1}>
               <img 
                 className="w-full h-full object-cover" 
                 alt="Close-up of high-end interior textures" 
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuDC-KSEYBWXC97rVD6eY-OpEuSbsLdogsMIUO1829-z8QtyOgjyaVEoGFW52lurpgmUhlSNxXxRISeStuj-dpa7hkxKXB46yt2cSH4TmUX2VS8x8cY6PGaE4EcewvJ54LbnbbJ8T29qbKFwk7fr3eTJspAv-kuV5TcRH6j68rAuJm5HXVzymZdpylnklgsRIxL8tlkayuwRcWrJLvOD2qgXNGIBrTpnsoP4Ccvlnsj5MszF2ghb734bNXSxdllZHPMhQ0yV0G7-2zM" 
               />
-            </div>
+            </Reveal>
           </div>
         </section>
 
@@ -50,15 +51,15 @@ export default function StudioPage() {
         <section className="bg-surface py-16 md:py-32 px-5 sm:px-8 lg:px-20 -mx-5 sm:-mx-8 lg:-mx-20">
           <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-20">
             <div className="grid grid-cols-12 mb-24">
-              <div className="col-span-12 md:col-span-4">
+              <Reveal className="col-span-12 md:col-span-4">
                 <span className="font-body uppercase tracking-[0.2em] text-xs text-primary mb-4 block font-bold">THE PRACTICE</span>
-                <h2 className="font-display font-bold text-4xl tracking-tight text-foreground">Visionaries behind the monolith.</h2>
-              </div>
+                <h2 className="font-display font-bold text-3xl md:text-4xl tracking-tight text-foreground">Visionaries behind the monolith.</h2>
+              </Reveal>
             </div>
             
             <div className="grid grid-cols-1 md:grid-cols-3 gap-16">
               {/* Member 1 */}
-              <div className="group border-b pb-8 md:border-b-0 border-border">
+              <Reveal className="group border-b pb-8 md:border-b-0 border-border" delay={0.02}>
                 <div className="bg-background aspect-[4/5] mb-8 overflow-hidden">
                   <img 
                     className="w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0" 
@@ -68,10 +69,10 @@ export default function StudioPage() {
                 </div>
                 <h3 className="font-display font-bold text-xl mb-1">Elena Moretti</h3>
                 <p className="font-body uppercase tracking-widest text-xs text-muted-foreground font-bold">Principal Designer</p>
-              </div>
+              </Reveal>
               
               {/* Member 2 */}
-              <div className="group md:mt-12 border-b pb-8 md:border-b-0 border-border">
+              <Reveal className="group md:mt-12 border-b pb-8 md:border-b-0 border-border" delay={0.08}>
                 <div className="bg-background aspect-[4/5] mb-8 overflow-hidden">
                   <img 
                     className="w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0" 
@@ -81,10 +82,10 @@ export default function StudioPage() {
                 </div>
                 <h3 className="font-display font-bold text-xl mb-1">Marcus Thorne</h3>
                 <p className="font-body uppercase tracking-widest text-xs text-muted-foreground font-bold">Lead Architect</p>
-              </div>
+              </Reveal>
               
               {/* Member 3 */}
-              <div className="group md:mt-24">
+              <Reveal className="group md:mt-24" delay={0.14}>
                 <div className="bg-background aspect-[4/5] mb-8 overflow-hidden">
                   <img 
                     className="w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0" 
@@ -94,7 +95,7 @@ export default function StudioPage() {
                 </div>
                 <h3 className="font-display font-bold text-xl mb-1">Sophie Chen</h3>
                 <p className="font-body uppercase tracking-widest text-xs text-muted-foreground font-bold">Director of Materials</p>
-              </div>
+              </Reveal>
             </div>
           </div>
         </section>
@@ -102,9 +103,9 @@ export default function StudioPage() {
         {/* Global Reach Section */}
         <section className="py-16 md:py-48 mb-[-6rem]">
           <div className="grid grid-cols-12 items-center gap-8">
-            <div className="col-span-12 md:col-span-5 mb-16 md:mb-0 pr-8">
+            <Reveal className="col-span-12 md:col-span-5 mb-16 md:mb-0 pr-8">
               <span className="font-body uppercase tracking-[0.2em] text-xs text-primary mb-4 block font-bold">GLOBAL REACH</span>
-              <h2 className="font-display font-black text-5xl tracking-tighter mb-12">A presence across the world's design capitals.</h2>
+              <h2 className="font-display font-black text-4xl md:text-5xl tracking-tighter mb-12">A presence across the world's design capitals.</h2>
               <div className="space-y-8">
                 <div className="border-b border-border pb-4">
                   <h4 className="font-display font-bold text-lg mb-2">New York</h4>
@@ -119,9 +120,9 @@ export default function StudioPage() {
                   <p className="text-muted-foreground text-sm font-body">24 Savile Row, Mayfair</p>
                 </div>
               </div>
-            </div>
+            </Reveal>
             
-            <div className="col-span-12 md:col-start-7 md:col-span-6">
+            <Reveal className="col-span-12 md:col-start-7 md:col-span-6" delay={0.12}>
               <div className="bg-surface h-[280px] sm:h-[420px] md:h-[600px] relative overflow-hidden">
                 <img 
                   className="w-full h-full object-cover mix-blend-multiply opacity-80" 
@@ -130,7 +131,7 @@ export default function StudioPage() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-surface/50 via-transparent to-transparent"></div>
               </div>
-            </div>
+            </Reveal>
           </div>
         </section>
       </main>
