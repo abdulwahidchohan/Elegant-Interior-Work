@@ -14,7 +14,7 @@ import * as THREE from "three";
 
 function InteriorRoom({ isDark }: { isDark: boolean }) {
   const meshRef = useRef<THREE.Group>(null);
-  const { mouse, camera } = useThree();
+  const { mouse } = useThree();
   const zoomFactor = useRef(0);
 
   // Cinematic reveal on mount
