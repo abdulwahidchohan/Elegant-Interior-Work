@@ -140,7 +140,7 @@ export function Footer() {
               <button
                 type="submit"
                 disabled={isSubmittingNewsletter}
-                className="bg-background text-foreground px-8 py-4 font-display text-xs font-bold tracking-widest hover:bg-primary hover:text-white transition-colors disabled:opacity-50 whitespace-nowrap mt-2 sm:mt-0"
+                className="bg-background text-foreground px-8 py-4 font-display text-xs font-bold tracking-widest hover:bg-primary hover:text-primary-foreground transition-colors disabled:opacity-50 whitespace-nowrap mt-2 sm:mt-0"
               >
                 {isSubmittingNewsletter ? "..." : "SUBSCRIBE"}
               </button>

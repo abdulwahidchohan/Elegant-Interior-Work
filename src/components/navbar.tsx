@@ -85,7 +85,7 @@ export function Navbar() {
               <ThemeToggle />
               <Link
                 href="/contact"
-                className="flex items-center justify-center h-10 px-6 bg-primary text-white text-xs font-bold uppercase tracking-widest hover:bg-foreground hover:text-background transition-colors duration-300 whitespace-nowrap"
+                className="flex items-center justify-center h-10 px-6 bg-primary text-primary-foreground text-xs font-bold uppercase tracking-widest hover:bg-foreground hover:text-background transition-colors duration-300 whitespace-nowrap"
               >
                 Inquire
               </Link>
@@ -155,7 +155,7 @@ export function Navbar() {
               <Link
                 href="/contact"
                 onClick={() => setIsMobileMenuOpen(false)}
-                className="flex items-center justify-center h-14 w-full bg-primary text-white text-sm font-bold uppercase tracking-widest hover:bg-foreground hover:text-background transition-colors"
+                className="flex items-center justify-center h-14 w-full bg-primary text-primary-foreground text-sm font-bold uppercase tracking-widest hover:bg-foreground hover:text-background transition-colors"
               >
                 Start Your Project
               </Link>

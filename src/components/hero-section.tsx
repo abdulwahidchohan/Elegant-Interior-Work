@@ -37,7 +37,7 @@ export function HeroSection() {
         >
           <Link
             href="/portfolio"
-            className="flex items-center justify-center h-13 px-8 md:px-10 py-4 bg-primary hover:bg-foreground hover:text-background transition-colors duration-300 text-white text-sm font-bold uppercase tracking-widest"
+            className="flex items-center justify-center h-13 px-8 md:px-10 py-4 bg-primary hover:bg-foreground hover:text-background transition-colors duration-300 text-primary-foreground text-sm font-bold uppercase tracking-widest"
           >
             Explore Portfolio
           </Link>

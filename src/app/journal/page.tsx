@@ -105,7 +105,7 @@ export default function JournalPage() {
                     placeholder="EMAIL ADDRESS" 
                     type="email" 
                   />
-                  <button className="bg-[#FDFCFA] text-[#121212] font-body text-[10px] font-black py-4 mt-4 tracking-widest uppercase hover:bg-primary hover:text-white transition-colors">
+                  <button className="bg-background text-foreground font-body text-[10px] font-black py-4 mt-4 tracking-widest uppercase hover:bg-primary hover:text-primary-foreground transition-colors">
                     SUBSCRIBE
                   </button>
                 </div>

@@ -157,7 +157,7 @@ export default function ContactPage() {
                 
                 <button 
                   disabled={isSubmitting}
-                  className="bg-primary text-white font-display font-bold uppercase tracking-widest text-xs px-12 py-6 hover:bg-foreground hover:text-background transition-all duration-300 w-full md:w-auto disabled:opacity-50" 
+                  className="bg-primary text-primary-foreground font-display font-bold uppercase tracking-widest text-xs px-12 py-6 hover:bg-foreground hover:text-background transition-all duration-300 w-full md:w-auto disabled:opacity-50" 
                   type="submit"
                 >
                   {isSubmitting ? "SUBMITTING..." : "SUBMIT INQUIRY"}

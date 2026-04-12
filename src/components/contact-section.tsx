@@ -201,7 +201,7 @@ export function ContactSection() {
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="w-full h-14 bg-primary text-white text-sm font-bold uppercase tracking-widest hover:bg-foreground hover:text-background transition-colors duration-300 disabled:opacity-50"
+                    className="w-full h-14 bg-primary text-primary-foreground text-sm font-bold uppercase tracking-widest hover:bg-foreground hover:text-background transition-colors duration-300 disabled:opacity-50"
                   >
                     {isSubmitting ? "Submitting Inquiry..." : "Submit Inquiry"}
                   </button>
