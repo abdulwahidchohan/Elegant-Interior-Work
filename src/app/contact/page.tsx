@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import Image from "next/image";
 import { pushToast } from "@/components/ui/toaster";
 
 const initialFormState = {
