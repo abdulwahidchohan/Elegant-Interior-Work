@@ -6,6 +6,7 @@ import { Footer } from "@/components/footer";
 import { FloatingWidget } from "@/components/floating-widget";
 import { ThemeProvider } from "@/components/theme-provider";
 import { Toaster } from "@/components/ui/toaster";
+import { MotionProvider } from "@/components/motion-provider";
 
 const dmSans = DM_Sans({
   subsets: ["latin"],
@@ -38,18 +39,20 @@ export default function RootLayout({
         className={`${dmSans.variable} font-body antialiased bg-background text-foreground`}
         suppressHydrationWarning
       >
-        <ThemeProvider
-          attribute="class"
-          defaultTheme="system"
-          enableSystem
-          disableTransitionOnChange={false}
-        >
-          <Navbar />
-          <main>{children}</main>
-          <Footer />
-          <FloatingWidget />
-          <Toaster />
-        </ThemeProvider>
+        <MotionProvider>
+          <ThemeProvider
+            attribute="class"
+            defaultTheme="system"
+            enableSystem
+            disableTransitionOnChange={false}
+          >
+            <Navbar />
+            <main>{children}</main>
+            <Footer />
+            <FloatingWidget />
+            <Toaster />
+          </ThemeProvider>
+        </MotionProvider>
       </body>
     </html>
   );
