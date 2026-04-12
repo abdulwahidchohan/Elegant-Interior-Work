@@ -13,7 +13,7 @@ export default function StudioPage() {
         <section className="mb-32">
           <div className="grid grid-cols-12 gap-8">
             <div className="col-span-12 md:col-span-10">
-              <span className="font-body uppercase tracking-[0.2em] text-[10px] text-primary mb-4 block font-bold">OUR ETHOS</span>
+              <span className="font-body uppercase tracking-[0.2em] text-xs text-primary mb-4 block font-bold">OUR ETHOS</span>
               <h1 className="font-display font-black text-6xl md:text-8xl tracking-tighter text-foreground leading-[0.9] mb-12">
                 Purity of Form.<br />Honesty of Material.
               </h1>
@@ -51,7 +51,7 @@ export default function StudioPage() {
           <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-20">
             <div className="grid grid-cols-12 mb-24">
               <div className="col-span-12 md:col-span-4">
-                <span className="font-body uppercase tracking-[0.2em] text-[10px] text-primary mb-4 block font-bold">THE PRACTICE</span>
+                <span className="font-body uppercase tracking-[0.2em] text-xs text-primary mb-4 block font-bold">THE PRACTICE</span>
                 <h2 className="font-display font-bold text-4xl tracking-tight text-foreground">Visionaries behind the monolith.</h2>
               </div>
             </div>
@@ -67,7 +67,7 @@ export default function StudioPage() {
                   />
                 </div>
                 <h3 className="font-display font-bold text-xl mb-1">Elena Moretti</h3>
-                <p className="font-body uppercase tracking-widest text-[10px] text-muted-foreground font-bold">Principal Designer</p>
+                <p className="font-body uppercase tracking-widest text-xs text-muted-foreground font-bold">Principal Designer</p>
               </div>
               
               {/* Member 2 */}
@@ -80,7 +80,7 @@ export default function StudioPage() {
                   />
                 </div>
                 <h3 className="font-display font-bold text-xl mb-1">Marcus Thorne</h3>
-                <p className="font-body uppercase tracking-widest text-[10px] text-muted-foreground font-bold">Lead Architect</p>
+                <p className="font-body uppercase tracking-widest text-xs text-muted-foreground font-bold">Lead Architect</p>
               </div>
               
               {/* Member 3 */}
@@ -93,7 +93,7 @@ export default function StudioPage() {
                   />
                 </div>
                 <h3 className="font-display font-bold text-xl mb-1">Sophie Chen</h3>
-                <p className="font-body uppercase tracking-widest text-[10px] text-muted-foreground font-bold">Director of Materials</p>
+                <p className="font-body uppercase tracking-widest text-xs text-muted-foreground font-bold">Director of Materials</p>
               </div>
             </div>
           </div>
@@ -103,7 +103,7 @@ export default function StudioPage() {
         <section className="py-16 md:py-48 mb-[-6rem]">
           <div className="grid grid-cols-12 items-center gap-8">
             <div className="col-span-12 md:col-span-5 mb-16 md:mb-0 pr-8">
-              <span className="font-body uppercase tracking-[0.2em] text-[10px] text-primary mb-4 block font-bold">GLOBAL REACH</span>
+              <span className="font-body uppercase tracking-[0.2em] text-xs text-primary mb-4 block font-bold">GLOBAL REACH</span>
               <h2 className="font-display font-black text-5xl tracking-tighter mb-12">A presence across the world's design capitals.</h2>
               <div className="space-y-8">
                 <div className="border-b border-border pb-4">

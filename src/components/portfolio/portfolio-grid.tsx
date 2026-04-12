@@ -106,7 +106,7 @@ export function PortfolioGrid({ projects }: PortfolioGridProps) {
               }`}
             >
               {cat.label}
-              <span className="rounded-full bg-black/10 px-2 py-0.5 text-[10px] leading-none">
+              <span className="rounded-full bg-black/10 px-2 py-0.5 text-xs leading-none">
                 {cat.count}
               </span>
             </button>
@@ -169,7 +169,7 @@ export function PortfolioGrid({ projects }: PortfolioGridProps) {
                     <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/35 to-black/5" />
 
                     <div className="absolute inset-x-0 bottom-0 p-5 sm:p-6">
-                      <p className="mb-2 text-[10px] font-semibold tracking-[0.2em] text-primary uppercase">
+                      <p className="mb-2 text-xs font-semibold tracking-[0.2em] text-primary uppercase">
                         {project.category}
                       </p>
                       <h3 className="font-serif text-xl font-bold text-white sm:text-2xl">
@@ -183,7 +183,7 @@ export function PortfolioGrid({ projects }: PortfolioGridProps) {
                         {project.tags.slice(0, 2).map((tag) => (
                           <span
                             key={`${project.id}-${tag}`}
-                            className="rounded-full bg-white/15 px-2.5 py-1 text-[10px] font-medium uppercase tracking-[0.1em] text-white/90"
+                            className="rounded-full bg-white/15 px-2.5 py-1 text-xs font-medium uppercase tracking-[0.1em] text-white/90"
                           >
                             {tag}
                           </span>

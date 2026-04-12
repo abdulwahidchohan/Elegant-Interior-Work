@@ -143,7 +143,7 @@ export function ContactSection() {
                     placeholder="FULL NAME"
                     id="name"
                   />
-                  <label htmlFor="name" className="absolute text-xs font-bold uppercase tracking-widest text-muted-foreground transition-all peer-focus:-top-2 peer-focus:text-[10px] peer-focus:text-primary peer-valid:-top-2 peer-valid:text-[10px] top-7 cursor-text z-0">
+                  <label htmlFor="name" className="absolute text-xs font-bold uppercase tracking-widest text-muted-foreground transition-all peer-focus:-top-2 peer-focus:text-xs peer-focus:text-primary peer-valid:-top-2 peer-valid:text-xs top-7 cursor-text z-0">
                     Full Name
                   </label>
                 </div>
@@ -158,7 +158,7 @@ export function ContactSection() {
                     placeholder="EMAIL ADDRESS"
                     id="email"
                   />
-                  <label htmlFor="email" className="absolute text-xs font-bold uppercase tracking-widest text-muted-foreground transition-all peer-focus:-top-2 peer-focus:text-[10px] peer-focus:text-primary peer-valid:-top-2 peer-valid:text-[10px] top-7 cursor-text z-0">
+                  <label htmlFor="email" className="absolute text-xs font-bold uppercase tracking-widest text-muted-foreground transition-all peer-focus:-top-2 peer-focus:text-xs peer-focus:text-primary peer-valid:-top-2 peer-valid:text-xs top-7 cursor-text z-0">
                     Email Address
                   </label>
                 </div>
@@ -192,7 +192,7 @@ export function ContactSection() {
                     placeholder="PROJECT DETAILS"
                     id="message"
                   />
-                  <label htmlFor="message" className="absolute text-xs font-bold uppercase tracking-widest text-muted-foreground transition-all peer-focus:-top-2 peer-focus:text-[10px] peer-focus:text-primary peer-valid:-top-2 peer-valid:text-[10px] top-7 cursor-text z-0">
+                  <label htmlFor="message" className="absolute text-xs font-bold uppercase tracking-widest text-muted-foreground transition-all peer-focus:-top-2 peer-focus:text-xs peer-focus:text-primary peer-valid:-top-2 peer-valid:text-xs top-7 cursor-text z-0">
                     Project Details
                   </label>
                 </div>

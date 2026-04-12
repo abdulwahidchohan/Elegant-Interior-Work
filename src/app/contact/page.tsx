@@ -61,7 +61,7 @@ export default function ContactPage() {
         {/* Hero Section: Client Voices */}
         <section className="min-h-[360px] md:min-h-[716px] flex items-center px-5 sm:px-10 md:px-24 py-16 md:py-20 bg-background max-w-[1920px] mx-auto">
           <div className="w-full md:w-2/3">
-            <p className="font-body text-[0.6875rem] uppercase tracking-[0.2em] text-primary mb-8 font-bold">CLIENT VOICES</p>
+            <p className="font-body text-xs uppercase tracking-[0.2em] text-primary mb-8 font-bold">CLIENT VOICES</p>
             <h1 className="font-display text-5xl md:text-7xl lg:text-8xl font-black tracking-tight leading-[0.9] text-foreground mb-12">
               "THEIR ATTENTION TO MATERIAL INTEGRITY TRANSFORMED OUR SPACE INTO A LIVING MONOGRAPH."
             </h1>
@@ -87,7 +87,7 @@ export default function ContactPage() {
               
               <form className="space-y-12" onSubmit={handleSubmit}>
                 <div className="group relative">
-                  <label className="font-body text-[0.6875rem] uppercase tracking-widest text-muted-foreground font-bold block mb-2 group-focus-within:text-primary transition-colors">NAME</label>
+                  <label className="font-body text-xs uppercase tracking-widest text-muted-foreground font-bold block mb-2 group-focus-within:text-primary transition-colors">NAME</label>
                   <input 
                     required
                     value={formState.name}
@@ -99,7 +99,7 @@ export default function ContactPage() {
                 </div>
                 
                 <div className="group relative">
-                  <label className="font-body text-[0.6875rem] uppercase tracking-widest text-muted-foreground font-bold block mb-2 group-focus-within:text-primary transition-colors">EMAIL ADDRESS</label>
+                  <label className="font-body text-xs uppercase tracking-widest text-muted-foreground font-bold block mb-2 group-focus-within:text-primary transition-colors">EMAIL ADDRESS</label>
                   <input 
                     required
                     value={formState.email}
@@ -112,7 +112,7 @@ export default function ContactPage() {
                 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
                   <div className="group relative">
-                    <label htmlFor="project-type" className="font-body text-[0.6875rem] uppercase tracking-widest text-muted-foreground font-bold block mb-2 group-focus-within:text-primary transition-colors">PROJECT TYPE</label>
+                    <label htmlFor="project-type" className="font-body text-xs uppercase tracking-widest text-muted-foreground font-bold block mb-2 group-focus-within:text-primary transition-colors">PROJECT TYPE</label>
                     <select 
                       id="project-type"
                       aria-label="Project Type"
@@ -127,7 +127,7 @@ export default function ContactPage() {
                     </select>
                   </div>
                   <div className="group relative">
-                    <label htmlFor="timeline" className="font-body text-[0.6875rem] uppercase tracking-widest text-muted-foreground font-bold block mb-2 group-focus-within:text-primary transition-colors">TIMELINE</label>
+                    <label htmlFor="timeline" className="font-body text-xs uppercase tracking-widest text-muted-foreground font-bold block mb-2 group-focus-within:text-primary transition-colors">TIMELINE</label>
                     <select 
                       id="timeline"
                       aria-label="Timeline"
@@ -144,7 +144,7 @@ export default function ContactPage() {
                 </div>
                 
                 <div className="group relative">
-                  <label className="font-body text-[0.6875rem] uppercase tracking-widest text-muted-foreground font-bold block mb-2 group-focus-within:text-primary transition-colors">PROJECT DETAILS</label>
+                  <label className="font-body text-xs uppercase tracking-widest text-muted-foreground font-bold block mb-2 group-focus-within:text-primary transition-colors">PROJECT DETAILS</label>
                   <textarea 
                     required
                     value={formState.message}
@@ -180,13 +180,13 @@ export default function ContactPage() {
                 <p className="font-body text-lg italic text-foreground mb-6 leading-relaxed">
                   "Elegant Interior Works doesn't just design rooms; they curate atmospheres. Every corner of our hotel now speaks of silent luxury."
                 </p>
-                <p className="font-body text-[0.6875rem] uppercase tracking-widest font-bold">SOFIA CHEN, DIRECTOR AT LUMINARA</p>
+                <p className="font-body text-xs uppercase tracking-widest font-bold">SOFIA CHEN, DIRECTOR AT LUMINARA</p>
               </div>
               <div className="border-l border-border pl-8 py-2">
                 <p className="font-body text-lg italic text-foreground mb-6 leading-relaxed">
                   "A seamless process from the first sketch to the final installation. Their technical precision is unmatched in the industry."
                 </p>
-                <p className="font-body text-[0.6875rem] uppercase tracking-widest font-bold">DAVID KORDA, KORDA DEVELOPMENTS</p>
+                <p className="font-body text-xs uppercase tracking-widest font-bold">DAVID KORDA, KORDA DEVELOPMENTS</p>
               </div>
             </div>
             <div className="grid grid-cols-2 gap-4">

@@ -14,7 +14,7 @@ export default function PortfolioPage() {
         <section className="py-12 md:py-20">
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8">
             <div className="max-w-4xl">
-              <span className="font-body uppercase tracking-[0.2em] text-[0.6875rem] text-primary mb-4 block font-bold">
+              <span className="font-body uppercase tracking-[0.2em] text-xs text-primary mb-4 block font-bold">
                 Archive 2020-2026
               </span>
               <h1 className="text-5xl md:text-8xl font-display font-black tracking-tighter leading-[0.9] text-foreground">

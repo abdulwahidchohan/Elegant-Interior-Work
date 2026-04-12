@@ -118,10 +118,10 @@ export function BeforeAfterSlider({
       </div>
 
       {/* Labels */}
-      <div className="absolute top-4 left-4 px-3 py-1.5 rounded-full bg-black/60 backdrop-blur-md text-white text-[10px] font-bold tracking-[0.3em] uppercase pointer-events-none">
+      <div className="absolute top-4 left-4 px-3 py-1.5 rounded-full bg-black/60 backdrop-blur-md text-white text-xs font-bold tracking-[0.3em] uppercase pointer-events-none">
         {beforeLabel}
       </div>
-      <div className="absolute top-4 right-4 px-3 py-1.5 rounded-full bg-black/60 backdrop-blur-md text-white text-[10px] font-bold tracking-[0.3em] uppercase pointer-events-none">
+      <div className="absolute top-4 right-4 px-3 py-1.5 rounded-full bg-black/60 backdrop-blur-md text-white text-xs font-bold tracking-[0.3em] uppercase pointer-events-none">
         {afterLabel}
       </div>
     </div>

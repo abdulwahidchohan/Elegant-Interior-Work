@@ -13,7 +13,7 @@ export default function ServicesPage() {
         <header className="px-5 sm:px-8 lg:px-20 mb-16 md:mb-48">
           <div className="grid grid-cols-12 gap-8">
             <div className="col-span-12 md:col-span-8 lg:col-span-6">
-              <span className="font-body text-primary uppercase tracking-[0.2em] text-[10px] font-bold mb-4 block">OUR CORE CAPABILITIES</span>
+              <span className="font-body text-primary uppercase tracking-[0.2em] text-xs font-bold mb-4 block">OUR CORE CAPABILITIES</span>
               <h1 className="font-display text-5xl md:text-7xl lg:text-8xl font-black tracking-tighter leading-[0.9] text-foreground mb-12">
                 TRANSFORMING SPACE INTO <span className="text-primary">SIGNATURE</span> LEGACY.
               </h1>
@@ -38,7 +38,7 @@ export default function ServicesPage() {
               />
             </div>
             <div className="col-span-12 lg:col-start-9 lg:col-span-4 flex flex-col justify-center">
-              <span className="font-body text-muted-foreground uppercase tracking-[0.2em] text-[10px] font-bold mb-4 block">RESIDENTIAL EXPERTISE</span>
+              <span className="font-body text-muted-foreground uppercase tracking-[0.2em] text-xs font-bold mb-4 block">RESIDENTIAL EXPERTISE</span>
               <h2 className="font-display text-4xl font-bold mb-6 tracking-tight">Private Residences</h2>
               <p className="font-body text-muted-foreground mb-8 leading-relaxed">
                 Creating sanctuaries that reflect individual identity. Our residential work focuses on spatial flow, materiality, and the emotional resonance of home.
@@ -67,7 +67,7 @@ export default function ServicesPage() {
               />
             </div>
             <div className="col-span-12 lg:order-1 lg:col-span-4 flex flex-col justify-center">
-              <span className="font-body text-muted-foreground uppercase tracking-[0.2em] text-[10px] font-bold mb-4 block">COMMERCIAL STRATEGY</span>
+              <span className="font-body text-muted-foreground uppercase tracking-[0.2em] text-xs font-bold mb-4 block">COMMERCIAL STRATEGY</span>
               <h2 className="font-display text-4xl font-bold mb-6 tracking-tight">Public &amp; Workspace</h2>
               <p className="font-body text-muted-foreground mb-8 leading-relaxed">
                 Elevating brand identity through environmental design. We build commercial spaces that inspire productivity and resonate with high-end clientele.
@@ -96,13 +96,13 @@ export default function ServicesPage() {
               />
             </div>
             <div className="col-span-12 lg:col-start-9 lg:col-span-4 flex flex-col justify-center">
-              <span className="font-body text-muted-foreground uppercase tracking-[0.2em] text-[10px] font-bold mb-4 block">CUSTOM CRAFT</span>
+              <span className="font-body text-muted-foreground uppercase tracking-[0.2em] text-xs font-bold mb-4 block">CUSTOM CRAFT</span>
               <h2 className="font-display text-4xl font-bold mb-6 tracking-tight">Bespoke Furniture</h2>
               <p className="font-body text-muted-foreground mb-8 leading-relaxed">
                 When the market doesn't provide the perfect piece, we create it. Our in-house craftsmen build heirloom-quality furniture tailored to your project's DNA.
               </p>
               <div className="bg-surface p-8 border-l-4 border-primary">
-                <p className="font-body text-[11px] uppercase tracking-widest text-foreground font-bold mb-2">MATERIAL FOCUS</p>
+                <p className="font-body text-xs uppercase tracking-widest text-foreground font-bold mb-2">MATERIAL FOCUS</p>
                 <p className="font-body text-sm text-muted-foreground">Sustainably sourced walnut, brushed brass, hand-stitched leather, and rare Italian marble.</p>
               </div>
             </div>
@@ -113,7 +113,7 @@ export default function ServicesPage() {
         <section className="bg-surface py-16 md:py-32 px-5 sm:px-8 lg:px-20 overflow-hidden mb-[-6rem]">
           <div className="mb-24 flex flex-col md:flex-row md:items-end justify-between gap-8">
             <div>
-              <span className="font-body text-primary uppercase tracking-[0.2em] text-[10px] font-bold mb-4 block">METHODOLOGY</span>
+              <span className="font-body text-primary uppercase tracking-[0.2em] text-xs font-bold mb-4 block">METHODOLOGY</span>
               <h2 className="font-display text-5xl font-black tracking-tighter">THE JOURNEY</h2>
             </div>
             <p className="font-body text-muted-foreground max-w-md">Our rigorous four-stage process ensures transparency and architectural integrity from the first sketch to the final reveal.</p>
@@ -125,28 +125,28 @@ export default function ServicesPage() {
               <span className="font-display text-8xl font-black opacity-10 absolute top-4 left-4 group-hover:text-primary transition-colors">01</span>
               <h3 className="font-display text-2xl font-bold mb-6 relative z-10">CONSULTATION</h3>
               <p className="font-body text-muted-foreground text-sm leading-relaxed mb-6">Discovery of your lifestyle, aesthetic preferences, and site potential. We establish the project’s strategic vision.</p>
-              <div className="font-body text-[10px] uppercase font-bold tracking-[0.1em] text-primary">Spatial Audit &amp; Briefing</div>
+              <div className="font-body text-xs uppercase font-bold tracking-[0.1em] text-primary">Spatial Audit &amp; Briefing</div>
             </div>
             {/* Step 2 */}
             <div className="group relative pt-12 md:pr-12 md:border-r border-border transition-all hover:bg-background/50 duration-500 p-8">
               <span className="font-display text-8xl font-black opacity-10 absolute top-4 left-4 group-hover:text-primary transition-colors">02</span>
               <h3 className="font-display text-2xl font-bold mb-6 relative z-10">DESIGN</h3>
               <p className="font-body text-muted-foreground text-sm leading-relaxed mb-6">Iterative spatial planning, 3D visualizations, and material selection palettes that define the atmosphere.</p>
-              <div className="font-body text-[10px] uppercase font-bold tracking-[0.1em] text-primary">Concept to Technical Sets</div>
+              <div className="font-body text-xs uppercase font-bold tracking-[0.1em] text-primary">Concept to Technical Sets</div>
             </div>
             {/* Step 3 */}
             <div className="group relative pt-12 md:pr-12 md:border-r border-border transition-all hover:bg-background/50 duration-500 p-8">
               <span className="font-display text-8xl font-black opacity-10 absolute top-4 left-4 group-hover:text-primary transition-colors">03</span>
               <h3 className="font-display text-2xl font-bold mb-6 relative z-10">PROCUREMENT</h3>
               <p className="font-body text-muted-foreground text-sm leading-relaxed mb-6">Managing global logistics for rare finishes, bespoke furniture commissioning, and artisan coordination.</p>
-              <div className="font-body text-[10px] uppercase font-bold tracking-[0.1em] text-primary">Global Sourcing &amp; QC</div>
+              <div className="font-body text-xs uppercase font-bold tracking-[0.1em] text-primary">Global Sourcing &amp; QC</div>
             </div>
             {/* Step 4 */}
             <div className="group relative pt-12 md:border-none transition-all hover:bg-background/50 duration-500 p-8">
               <span className="font-display text-8xl font-black opacity-10 absolute top-4 left-4 group-hover:text-primary transition-colors">04</span>
               <h3 className="font-display text-2xl font-bold mb-6 relative z-10">EXECUTION</h3>
               <p className="font-body text-muted-foreground text-sm leading-relaxed mb-6">On-site project management. We oversee every joint and finish until the final handover of your legacy space.</p>
-              <div className="font-body text-[10px] uppercase font-bold tracking-[0.1em] text-primary">Site Build &amp; Styling</div>
+              <div className="font-body text-xs uppercase font-bold tracking-[0.1em] text-primary">Site Build &amp; Styling</div>
             </div>
           </div>
         </section>

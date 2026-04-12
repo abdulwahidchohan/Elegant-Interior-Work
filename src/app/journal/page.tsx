@@ -21,7 +21,7 @@ export default function JournalPage() {
         </div>
         <div className="relative z-10 h-full flex flex-col justify-end p-5 sm:p-10 md:px-20 md:pb-16 max-w-[1440px] mx-auto text-white w-full">
           <div className="md:w-2/3 lg:w-1/2">
-            <span className="font-body uppercase text-[10px] tracking-[0.2em] mb-4 block text-primary font-bold">
+            <span className="font-body uppercase text-xs tracking-[0.2em] mb-4 block text-primary font-bold">
               FEATURED NARRATIVE
             </span>
             <h1 className="font-display text-3xl sm:text-5xl md:text-7xl font-black tracking-[-0.04em] mb-6 leading-none">
@@ -32,7 +32,7 @@ export default function JournalPage() {
             </p>
             <Link 
               href="/journal" 
-              className="inline-flex items-center gap-4 text-[11px] font-bold tracking-[0.2em] uppercase border-b border-white/20 pb-2 hover:border-primary transition-colors duration-300 font-body"
+              className="inline-flex items-center gap-4 text-xs font-bold tracking-[0.2em] uppercase border-b border-white/20 pb-2 hover:border-primary transition-colors duration-300 font-body"
             >
               READ ARTICLE 
               <ArrowRight className="h-4 w-4" />
@@ -44,10 +44,10 @@ export default function JournalPage() {
       {/* Editorial Sub-Bar */}
       <div className="bg-surface px-5 sm:px-10 md:px-20 py-4 flex justify-between items-center overflow-x-auto no-scrollbar border-b border-border">
         <div className="flex gap-8 whitespace-nowrap">
-          <button type="button" className="font-body text-[10px] tracking-widest font-bold text-primary">ALL POSTS</button>
-          <button type="button" className="font-body text-[10px] tracking-widest font-bold text-muted-foreground hover:text-primary transition-colors">STUDIO UPDATES</button>
-          <button type="button" className="font-body text-[10px] tracking-widest font-bold text-muted-foreground hover:text-primary transition-colors">DESIGN INSIGHTS</button>
-          <button type="button" className="font-body text-[10px] tracking-widest font-bold text-muted-foreground hover:text-primary transition-colors">ARCHITECTURAL THEORY</button>
+          <button type="button" className="font-body text-xs tracking-widest font-bold text-primary">ALL POSTS</button>
+          <button type="button" className="font-body text-xs tracking-widest font-bold text-muted-foreground hover:text-primary transition-colors">STUDIO UPDATES</button>
+          <button type="button" className="font-body text-xs tracking-widest font-bold text-muted-foreground hover:text-primary transition-colors">DESIGN INSIGHTS</button>
+          <button type="button" className="font-body text-xs tracking-widest font-bold text-muted-foreground hover:text-primary transition-colors">ARCHITECTURAL THEORY</button>
         </div>
         <div className="hidden md:flex gap-4">
           <button type="button" aria-label="Search journal" className="text-muted-foreground hover:text-primary transition-colors">
@@ -70,12 +70,12 @@ export default function JournalPage() {
               />
             </div>
             <div className="flex flex-col gap-4">
-              <span className="font-body text-[9px] tracking-widest text-primary font-black uppercase">Design Insights</span>
+              <span className="font-body text-xs tracking-widest text-primary font-black uppercase">Design Insights</span>
               <h2 className="font-display text-3xl font-black tracking-tight leading-tight uppercase">Tactile Minimalism: The Return of the Handcrafted Edge</h2>
               <p className="font-body text-sm text-muted-foreground leading-relaxed max-w-xl">
                 Why the future of ultra-modern interiors lies in the deliberate imperfection of human touch and organic materiality.
               </p>
-              <time className="font-body text-[9px] text-muted-foreground/60 uppercase">March 14, 2026 — 6 Min Read</time>
+              <time className="font-body text-xs text-muted-foreground/60 uppercase">March 14, 2026 — 6 Min Read</time>
             </div>
           </article>
 
@@ -86,18 +86,18 @@ export default function JournalPage() {
               <div className="flex flex-col gap-8">
                 <Link className="group block" href="/journal">
                   <h4 className="font-display text-lg font-bold leading-tight group-hover:text-primary transition-colors">EIW Wins Architectural Review Award for Residential Innovation</h4>
-                  <time className="font-body text-[9px] font-bold text-muted-foreground/50 uppercase mt-2 block">Feb 28, 2026</time>
+                  <time className="font-body text-xs font-bold text-muted-foreground/50 uppercase mt-2 block">Feb 28, 2026</time>
                 </Link>
                 <Link className="group block" href="/journal">
                   <h4 className="font-display text-lg font-bold leading-tight group-hover:text-primary transition-colors">Expanding the Canvas: Our New London Atelier Now Open</h4>
-                  <time className="font-body text-[9px] font-bold text-muted-foreground/50 uppercase mt-2 block">Jan 15, 2026</time>
+                  <time className="font-body text-xs font-bold text-muted-foreground/50 uppercase mt-2 block">Jan 15, 2026</time>
                 </Link>
               </div>
             </div>
             
             <div className="flex flex-col gap-6">
               <div className="aspect-square bg-foreground text-background p-8 md:p-12 flex flex-col justify-center text-center">
-                <span className="font-body text-[10px] tracking-widest mb-4">THE NEWSLETTER</span>
+                <span className="font-body text-xs tracking-widest mb-4">THE NEWSLETTER</span>
                 <h3 className="font-display text-2xl font-black mb-6 leading-tight">ARCHITECTURAL INTEGRITY IN YOUR INBOX.</h3>
                 <div className="flex flex-col gap-2">
                   <input 
@@ -105,7 +105,7 @@ export default function JournalPage() {
                     placeholder="EMAIL ADDRESS" 
                     type="email" 
                   />
-                  <button className="bg-background text-foreground font-body text-[10px] font-black py-4 mt-4 tracking-widest uppercase hover:bg-primary hover:text-primary-foreground transition-colors">
+                  <button className="bg-background text-foreground font-body text-xs font-black py-4 mt-4 tracking-widest uppercase hover:bg-primary hover:text-primary-foreground transition-colors">
                     SUBSCRIBE
                   </button>
                 </div>
@@ -123,9 +123,9 @@ export default function JournalPage() {
               />
             </div>
             <div className="flex flex-col gap-3">
-              <span className="font-body text-[9px] tracking-widest text-primary font-bold uppercase">Theory</span>
+              <span className="font-body text-xs tracking-widest text-primary font-bold uppercase">Theory</span>
               <h2 className="font-display text-xl font-bold uppercase tracking-tight">The Psychology of Light</h2>
-              <time className="font-body text-[9px] text-muted-foreground/60 uppercase">Jan 10, 2026</time>
+              <time className="font-body text-xs text-muted-foreground/60 uppercase">Jan 10, 2026</time>
             </div>
           </article>
           
@@ -138,9 +138,9 @@ export default function JournalPage() {
               />
             </div>
             <div className="flex flex-col gap-3">
-              <span className="font-body text-[9px] tracking-widest text-primary font-bold uppercase">Design Insights</span>
+              <span className="font-body text-xs tracking-widest text-primary font-bold uppercase">Design Insights</span>
               <h2 className="font-display text-xl font-bold uppercase tracking-tight">Monolithic Kitchens</h2>
-              <time className="font-body text-[9px] text-muted-foreground/60 uppercase">Dec 18, 2025</time>
+              <time className="font-body text-xs text-muted-foreground/60 uppercase">Dec 18, 2025</time>
             </div>
           </article>
           
@@ -153,9 +153,9 @@ export default function JournalPage() {
               />
             </div>
             <div className="flex flex-col gap-3">
-              <span className="font-body text-[9px] tracking-widest text-primary font-bold uppercase">Archive</span>
+              <span className="font-body text-xs tracking-widest text-primary font-bold uppercase">Archive</span>
               <h2 className="font-display text-xl font-bold uppercase tracking-tight">Materials of the Earth</h2>
-              <time className="font-body text-[9px] text-muted-foreground/60 uppercase">Nov 22, 2025</time>
+              <time className="font-body text-xs text-muted-foreground/60 uppercase">Nov 22, 2025</time>
             </div>
           </article>
 
@@ -165,7 +165,7 @@ export default function JournalPage() {
       {/* Load More Section */}
       <section className="flex flex-col items-center py-24 border-t border-border mt-12 mb-[-1.5rem]">
         <button type="button" className="group flex flex-col items-center gap-4">
-          <span className="font-body text-[10px] font-black tracking-[0.4em] uppercase group-hover:text-primary transition-colors">Load Older Stories</span>
+          <span className="font-body text-xs font-black tracking-[0.4em] uppercase group-hover:text-primary transition-colors">Load Older Stories</span>
           <ChevronsDown className="h-8 w-8 group-hover:translate-y-1 transition-transform text-muted-foreground group-hover:text-primary mb-[-2rem]" />
         </button>
       </section>

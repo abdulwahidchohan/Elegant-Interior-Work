@@ -137,7 +137,7 @@ export function ProjectModal({ project }: ProjectModalProps) {
               >
                 <div className="flex flex-col items-center gap-3 px-8 py-5 bg-black/40 backdrop-blur-md rounded-2xl border border-white/20 group-hover/btn:bg-primary/70 transition-all duration-500 ease-[cubic-bezier(0.23,1,0.32,1)]">
                   <Play className="h-8 w-8 text-white fill-white" />
-                  <span className="text-white text-[10px] font-bold tracking-[0.3em] uppercase">Start 360° Experience</span>
+                  <span className="text-white text-xs font-bold tracking-[0.3em] uppercase">Start 360° Experience</span>
                 </div>
               </motion.button>
             )}
@@ -147,7 +147,7 @@ export function ProjectModal({ project }: ProjectModalProps) {
                 <button 
                   onClick={() => setShowPanorama(false)}
                   title="Exit 360 view"
-                  className="absolute top-6 left-6 px-4 py-2 bg-black/60 backdrop-blur-md text-white rounded-full text-[10px] font-bold uppercase tracking-[0.3em] hover:bg-black/80 transition-all duration-500 ease-[cubic-bezier(0.23,1,0.32,1)] border border-white/10"
+                  className="absolute top-6 left-6 px-4 py-2 bg-black/60 backdrop-blur-md text-white rounded-full text-xs font-bold uppercase tracking-[0.3em] hover:bg-black/80 transition-all duration-500 ease-[cubic-bezier(0.23,1,0.32,1)] border border-white/10"
                 >
                   Exit 360°
                 </button>
