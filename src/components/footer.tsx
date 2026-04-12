@@ -63,17 +63,17 @@ export function Footer() {
       <div className="max-w-[1440px] mx-auto px-10">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-20">
           <div className="col-span-1 md:col-span-2">
-            <div className="flex items-center gap-4 text-background mb-6">
-              <div className="size-20 flex items-center justify-center">
-                <Image 
-                  src="/logo.png" 
-                  alt="Elegant Interior Works Logo" 
-                  width={80} 
-                  height={80} 
-                  className="w-full h-full object-contain" 
-                />
-              </div>
-              <h2 className="text-xl font-display font-bold uppercase tracking-widest text-[#FDFCFA]">EIW</h2>
+            <div className="flex items-center gap-4 mb-6">
+              <Link href="/">
+                <div className="h-20 w-40 relative">
+                  <Image 
+                    src="/logo.png" 
+                    alt="Elegant Interior Works Logo" 
+                    fill
+                    className="object-contain object-left" 
+                  />
+                </div>
+              </Link>
             </div>
             <p className="text-[#8A8A85] max-w-sm text-sm leading-relaxed font-body">
               Designing spaces that tell a story. An architectural interior design studio focused on rigorous structures and elevated details.

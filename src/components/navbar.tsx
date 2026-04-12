@@ -34,22 +34,15 @@ export function Navbar() {
       )}
     >
       <div className="max-w-[1440px] mx-auto px-10 flex items-center justify-between">
-        <Link href="/" className="flex items-center gap-4 text-foreground hover:opacity-80 transition-opacity">
-          <div className="size-16 flex items-center justify-center">
+        <Link href="/" className="flex items-center gap-4 hover:opacity-80 transition-opacity">
+          <div className="h-16 w-32 relative">
             <Image 
               src="/logo.png" 
               alt="Elegant Interior Works Logo" 
-              width={64} 
-              height={64} 
-              className="w-full h-full object-contain" 
+              fill
+              className="object-contain object-left" 
             />
           </div>
-          <h2 className="text-foreground text-sm md:text-lg font-display font-bold uppercase tracking-widest hidden md:block">
-            Elegant Interior Works
-          </h2>
-          <h2 className="text-foreground text-lg font-display font-bold uppercase tracking-widest md:hidden">
-            EIW
-          </h2>
         </Link>
 
         <div className="hidden md:flex flex-1 justify-end items-center gap-12">

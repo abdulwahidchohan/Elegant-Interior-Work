@@ -4,18 +4,13 @@ import localFont from "next/font/local";
 import "./globals.css";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
+import { FloatingWidget } from "@/components/floating-widget";
 
 const dmSans = DM_Sans({
   subsets: ["latin"],
   weight: ["400", "500", "600"],
   variable: "--font-body",
 });
-
-// Assuming Fontshare Clash Display via localFont or just standard fallback if not present
-// Can use a generic sans-serif for display if we can't load Clash Display locally,
-// but we will use the Next.js localFont approach for a robust setup, or just add a link tag.
-// For simplicity since I don't have local files for Clash Display, I will inject a <link> and use localFont fallback or just use standard classes.
-// Actually, I can use an external stylesheet for Clash Display.
 
 export const metadata: Metadata = {
   title: "Elegant Interior Works",
@@ -41,6 +36,7 @@ export default function RootLayout({
         <Navbar />
         <main>{children}</main>
         <Footer />
+        <FloatingWidget />
       </body>
     </html>
   );
