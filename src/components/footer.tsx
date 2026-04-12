@@ -2,22 +2,8 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { motion } from "framer-motion";
-import { Camera, Briefcase, MessageCircle, Mail, Phone, MapPin } from "lucide-react";
+import Image from "next/image";
 import { pushToast } from "@/components/ui/toaster";
-
-const footerLinks = [
-  { name: "Portfolio", href: "/portfolio" },
-  { name: "Services", href: "/services" },
-  { name: "About", href: "/about" },
-  { name: "Contact", href: "/contact" },
-];
-
-const socialLinks = [
-  { icon: Camera, href: "#", label: "Instagram" },
-  { icon: Briefcase, href: "#", label: "LinkedIn" },
-  { icon: MessageCircle, href: "#", label: "WhatsApp" },
-];
 
 export function Footer() {
   const [newsletterEmail, setNewsletterEmail] = useState("");
@@ -73,109 +59,78 @@ export function Footer() {
   };
 
   return (
-    <footer className="bg-zinc-950 text-white py-24 border-t border-white/5">
-      <div className="container mx-auto px-4">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-16 md:gap-8">
-          {/* Brand Info */}
-          <div className="space-y-6">
-            <Link href="/" className="inline-block">
-              <span className="font-serif text-2xl font-bold tracking-tight">
-                ELEGANT<span className="text-primary italic">.</span>
-              </span>
-            </Link>
-            <p className="text-zinc-500 text-sm leading-relaxed max-w-xs">
-              Crafting bespoke architectural environments that blend timeless luxury with modern functionality.
-            </p>
-            <div className="flex gap-4">
-              {socialLinks.map((social) => (
-                <motion.a
-                  key={social.label}
-                  href={social.href}
-                  whileHover={{ y: -3, color: "hsl(var(--primary))" }}
-                  className="text-zinc-600 hover:text-white transition-colors"
-                  aria-label={social.label}
-                >
-                  <social.icon className="w-5 h-5" />
-                </motion.a>
-              ))}
+    <footer className="bg-foreground text-background pt-24 pb-10 border-t border-[#2a2a2a]">
+      <div className="max-w-[1440px] mx-auto px-10">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-20">
+          <div className="col-span-1 md:col-span-2">
+            <div className="flex items-center gap-4 text-background mb-6">
+              <div className="size-20 flex items-center justify-center">
+                <Image 
+                  src="/logo.png" 
+                  alt="Elegant Interior Works Logo" 
+                  width={80} 
+                  height={80} 
+                  className="w-full h-full object-contain" 
+                />
+              </div>
+              <h2 className="text-xl font-display font-bold uppercase tracking-widest text-[#FDFCFA]">EIW</h2>
             </div>
-          </div>
-
-          {/* Quick Links */}
-          <div className="space-y-6">
-            <h4 className="text-xs font-bold tracking-[0.3em] uppercase text-zinc-400">
-              Explorer
-            </h4>
-            <ul className="space-y-4">
-              {footerLinks.map((link) => (
-                <li key={link.name}>
-                  <Link
-                    href={link.href}
-                    className="text-sm text-zinc-500 hover:text-white transition-colors"
-                  >
-                    {link.name}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          {/* Contact Details */}
-          <div className="space-y-6">
-            <h4 className="text-xs font-bold tracking-[0.3em] uppercase text-zinc-400">
-              Contact
-            </h4>
-            <ul className="space-y-4">
-              <li className="flex items-center gap-3 text-sm text-zinc-500">
-                <Mail className="w-4 h-4 text-primary" />
-                <span>hello@elegantinterior.work</span>
-              </li>
-              <li className="flex items-center gap-3 text-sm text-zinc-500">
-                <Phone className="w-4 h-4 text-primary" />
-                <span>+1 (555) 123-4567</span>
-              </li>
-              <li className="flex items-start gap-3 text-sm text-zinc-500">
-                <MapPin className="w-4 h-4 text-primary mt-1" />
-                <span>123 Architectural Way,<br />Suite 100, New York, NY</span>
-              </li>
-            </ul>
-          </div>
-
-          {/* Newsletter / CTA */}
-          <div className="space-y-6">
-            <h4 className="text-xs font-bold tracking-[0.3em] uppercase text-zinc-400">
-              Newsletter
-            </h4>
-            <p className="text-sm text-zinc-500">
-              Subscribe for design insights and project updates.
+            <p className="text-[#8A8A85] max-w-sm text-sm leading-relaxed font-body">
+              Designing spaces that tell a story. An architectural interior design studio focused on rigorous structures and elevated details.
             </p>
-            <form className="flex" onSubmit={handleNewsletterSubmit}>
+          </div>
+          <div>
+            <h4 className="text-xs font-bold uppercase tracking-[2px] text-[#8A8A85] mb-6 font-display">Explore</h4>
+            <ul className="flex flex-col gap-4 font-body">
+              <li><Link className="text-sm hover:text-primary transition-colors text-[#FDFCFA]" href="/portfolio">Portfolio</Link></li>
+              <li><Link className="text-sm hover:text-primary transition-colors text-[#FDFCFA]" href="/studio">Studio</Link></li>
+              <li><Link className="text-sm hover:text-primary transition-colors text-[#FDFCFA]" href="/services">Services</Link></li>
+              <li><Link className="text-sm hover:text-primary transition-colors text-[#FDFCFA]" href="/journal">Journal</Link></li>
+            </ul>
+          </div>
+          <div>
+            <h4 className="text-xs font-bold uppercase tracking-[2px] text-[#8A8A85] mb-6 font-display">Contact</h4>
+            <ul className="flex flex-col gap-4 font-body">
+              <li className="text-sm text-[#8A8A85]">hello@elegantinteriorworks.com</li>
+              <li className="text-sm text-[#8A8A85]">+1 (555) 123-4567</li>
+              <li className="text-sm text-[#8A8A85] mt-2">123 Design District,<br />New York, NY 10001</li>
+            </ul>
+          </div>
+        </div>
+
+        {/* Newsletter / CTA */}
+        <div className="mb-20 grid grid-cols-1 md:grid-cols-2 gap-12 border-t border-[#2a2a2a] pt-12">
+          <div className="flex flex-col">
+            <h4 className="text-xs font-bold uppercase tracking-[2px] text-[#8A8A85] mb-6 font-display">The Journal</h4>
+            <p className="font-body text-lg text-[#FDFCFA]">Insights on architectural trends, material innovation, and the evolution of interior psychology.</p>
+          </div>
+          <div className="flex flex-col md:flex-row gap-0 w-full mb-auto mt-auto">
+            <form onSubmit={handleNewsletterSubmit} className="flex w-full">
               <input
                 type="email"
-                placeholder="email@example.com"
+                placeholder="EMAIL ADDRESS"
                 value={newsletterEmail}
                 onChange={(event) => setNewsletterEmail(event.target.value)}
                 required
-                className="bg-zinc-900 border-none px-4 py-2 text-sm w-full focus:ring-1 focus:ring-primary transition-all outline-none"
+                className="flex-1 bg-transparent border-b-2 border-[#2a2a2a] px-6 py-4 font-display text-xs tracking-widest focus:outline-none focus:border-primary transition-colors text-[#FDFCFA]"
               />
               <button
                 type="submit"
                 disabled={isSubmittingNewsletter}
-                className="bg-primary px-4 py-2 text-xs font-bold tracking-widest uppercase hover:bg-primary/90 transition-colors disabled:opacity-60"
+                className="bg-[#FDFCFA] text-foreground px-12 py-4 font-display text-xs font-bold tracking-widest hover:bg-primary hover:text-white transition-colors"
               >
-                {isSubmittingNewsletter ? "..." : "Join"}
+                {isSubmittingNewsletter ? "..." : "SUBSCRIBE"}
               </button>
             </form>
           </div>
         </div>
 
-        <div className="mt-24 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4">
-          <p className="text-[10px] uppercase tracking-[0.2em] text-zinc-700">
-            © 2026 Elegant Interior Work. All Rights Reserved.
-          </p>
-          <div className="flex gap-8 text-[10px] uppercase tracking-[0.2em] text-zinc-700">
-            <Link href="#" className="hover:text-white transition-colors">Privacy</Link>
-            <Link href="#" className="hover:text-white transition-colors">Terms</Link>
+        <div className="flex flex-col md:flex-row justify-between items-center pt-10 border-t border-[#2a2a2a] text-xs text-[#8A8A85] uppercase tracking-widest font-body">
+          <p>© 2026 Elegant Interior Works. All Rights Reserved.</p>
+          <div className="flex gap-6 mt-4 md:mt-0">
+            <Link className="hover:text-white transition-colors" href="#">Instagram</Link>
+            <Link className="hover:text-white transition-colors" href="#">Pinterest</Link>
+            <Link className="hover:text-white transition-colors" href="#">LinkedIn</Link>
           </div>
         </div>
       </div>

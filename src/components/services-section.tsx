@@ -1,101 +1,94 @@
 "use client";
 
 import { motion } from "framer-motion";
-import {
-  Sofa,
-  Building2,
-  Hotel,
-  Paintbrush,
-  Ruler,
-  Lightbulb,
-} from "lucide-react";
 
 const services = [
   {
-    icon: Sofa,
+    icon: "architecture",
     title: "Residential Design",
     description:
-      "Transform your home into a personalized sanctuary with our bespoke residential design services.",
+      "Crafting bespoke living spaces that reflect the unique narratives of those who inhabit them. From urban lofts to sprawling estates.",
   },
   {
-    icon: Building2,
-    title: "Commercial Spaces",
+    icon: "domain",
+    title: "Commercial Interiors",
     description:
-      "Create inspiring workplaces that boost productivity and reflect your brand identity.",
+      "Designing elevated environments for hospitality, retail, and corporate sectors that enhance brand identity and user experience.",
   },
   {
-    icon: Hotel,
-    title: "Hospitality Design",
+    icon: "chair",
+    title: "Custom Furniture",
     description:
-      "Craft memorable experiences for guests with carefully curated hospitality environments.",
-  },
-  {
-    icon: Paintbrush,
-    title: "Color Consulting",
-    description:
-      "Master the art of color to create the perfect ambiance for every space.",
-  },
-  {
-    icon: Ruler,
-    title: "Space Planning",
-    description:
-      "Optimize every square foot with intelligent space planning and flow design.",
-  },
-  {
-    icon: Lightbulb,
-    title: "Lighting Design",
-    description:
-      "Illuminate your space with expertly designed layered lighting schemes.",
+      "Bespoke furniture design and curation, sourcing rare materials and collaborating with master craftsmen for unique statement pieces.",
   },
 ];
 
 export function ServicesSection() {
   return (
-    <section id="services" className="py-24 bg-secondary/30">
-      <div className="container mx-auto px-4">
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ 
-            duration: 0.8,
-            ease: [0.23, 1, 0.32, 1]
-          }}
-          className="text-center mb-16"
-        >
-          <p className="text-xs font-semibold tracking-[0.3em] text-primary uppercase mb-4">
-            What We Offer
-          </p>
-          <h2 className="font-serif text-4xl md:text-5xl font-bold mb-4">
-            Our Services
-          </h2>
-          <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            Comprehensive interior design solutions tailored to your unique vision
-            and lifestyle.
-          </p>
-        </motion.div>
+    <section id="services" className="w-full py-24 px-10 lg:px-20 bg-background">
+      <div className="max-w-[1200px] mx-auto">
+        <div className="flex flex-col md:flex-row justify-between items-end mb-16">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8 }}
+          >
+            <p className="text-xs font-bold uppercase tracking-[2px] text-primary mb-4">
+              Core Disciplines
+            </p>
+            <h2 className="font-display text-4xl lg:text-[48px] font-bold text-foreground leading-tight">
+              Our Expertise
+            </h2>
+          </motion.div>
+          
+          <motion.a
+            href="/services"
+            initial={{ opacity: 0 }}
+            whileInView={{ opacity: 1 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8, delay: 0.2 }}
+            className="font-body text-sm font-semibold uppercase tracking-widest text-foreground hover:text-primary transition-colors mt-4 md:mt-0 flex items-center gap-2 group"
+          >
+            All Services 
+            <motion.span
+              animate={{ x: [0, 5, 0] }}
+              transition={{ repeat: Infinity, duration: 1.5, ease: "easeInOut" }}
+              className="text-lg"
+            >
+              →
+            </motion.span>
+          </motion.a>
+        </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 border border-border">
           {services.map((service, index) => (
             <motion.div
               key={service.title}
-              initial={{ opacity: 0, y: 30 }}
+              initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ 
-                duration: 0.6, 
-                delay: index * 0.05,
-                ease: [0.23, 1, 0.32, 1]
-              }}
-              className="group p-8 rounded-3xl bg-background/50 backdrop-blur-sm border border-border/50 hover:border-primary/50 transition-all duration-700 ease-[cubic-bezier(0.23,1,0.32,1)] hover:shadow-2xl hover:shadow-primary/5"
+              transition={{ duration: 0.6, delay: index * 0.1 }}
+              className={`p-10 border-border bg-background hover:bg-card transition-colors duration-300 group ${
+                index !== services.length - 1 ? 'border-b md:border-b-0 md:border-r' : ''
+              }`}
             >
-              <div className="w-14 h-14 rounded-2xl bg-primary/5 flex items-center justify-center mb-6 group-hover:bg-primary/10 transition-colors duration-500">
-                <service.icon className="h-7 w-7 text-primary group-hover:scale-110 transition-transform duration-500" />
+              <div className="mb-6 h-12 flex items-center justify-start text-primary">
+                {/* Fallback svg so we don't rely only on material font if it fails to load */}
+                <svg fill="currentColor" viewBox="0 0 24 24" className="w-10 h-10 group-hover:scale-110 transition-transform duration-300">
+                  <path d={
+                    service.icon === "architecture" 
+                    ? "M12 2L2 22h20L12 2zm0 3.83L19.17 20H4.83L12 5.83z" 
+                    : service.icon === "domain"
+                    ? "M12 7V3H2v18h20V7H12zM6 19H4v-2h2v2zm0-4H4v-2h2v2zm0-4H4V9h2v2zm0-4H4V5h2v2zm4 12H8v-2h2v2zm0-4H8v-2h2v2zm0-4H8V9h2v2zm0-4H8V5h2v2zm10 12h-8v-2h2v-2h-2v-2h2v-2h-2V9h8v10zm-2-8h-2v2h2v-2zm0 4h-2v2h2v-2z"
+                    : "M20 10V7c0-1.1-.9-2-2-2H6c-1.1 0-2 .9-2 2v3c-1.1 0-2 .9-2 2v5h2v3h2v-3h12v3h2v-3h2v-5c0-1.1-.9-2-2-2zm-14-3h12v3H6V7zm14 8H4v-3h16v3z"
+                  } />
+                </svg>
               </div>
-              <h3 className="font-serif text-2xl font-bold mb-3 group-hover:text-primary transition-colors">
+              <h3 className="font-display text-2xl font-bold text-foreground mb-4 group-hover:text-primary transition-colors">
                 {service.title}
               </h3>
-              <p className="text-muted-foreground text-sm leading-relaxed">
+              <p className="font-body text-muted-foreground leading-relaxed text-sm">
                 {service.description}
               </p>
             </motion.div>

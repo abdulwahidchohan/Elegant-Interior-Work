@@ -4,10 +4,10 @@ import { motion, useInView, useSpring, useTransform } from "framer-motion";
 import { useEffect, useState, useRef } from "react";
 
 const stats = [
-  { label: "Completed Projects", value: 150, suffix: "+" },
-  { label: "Design Awards", value: 24, suffix: "" },
-  { label: "Team Experts", value: 45, suffix: "+" },
-  { label: "Years Experience", value: 12, suffix: "" },
+  { label: "Years Experience", value: 15, suffix: "+" },
+  { label: "Projects Completed", value: 120, suffix: "+" },
+  { label: "Awards Won", value: 24, suffix: "" },
+  { label: "Client Satisfaction", value: 100, suffix: "%" },
 ];
 
 function Counter({ value, suffix }: { value: number; suffix: string }) {
@@ -45,29 +45,24 @@ function Counter({ value, suffix }: { value: number; suffix: string }) {
 
 export function StatsSection() {
   return (
-    <section className="py-24 bg-background border-y border-border/50">
-      <div className="container mx-auto px-4">
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
+    <section className="w-full bg-background border-y border-border">
+      <div className="max-w-[1440px] mx-auto px-10">
+        <div className="grid grid-cols-2 md:grid-cols-4 divide-x divide-y md:divide-y-0 divide-border">
           {stats.map((stat, index) => (
-            <motion.div
-              key={stat.label}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ 
-                duration: 0.8,
-                delay: index * 0.1,
-                ease: [0.23, 1, 0.32, 1]
-              }}
-              className="text-center"
-            >
-              <div className="font-serif text-4xl md:text-5xl font-bold text-primary mb-2">
+            <div key={stat.label} className="flex flex-col justify-center py-12 px-8 text-center bg-card hover:bg-background transition-colors duration-500">
+              <motion.div
+                initial={{ opacity: 0, scale: 0.9 }}
+                whileInView={{ opacity: 1, scale: 1 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.6, delay: index * 0.1 }}
+                className="font-display text-[48px] font-bold text-primary leading-none mb-2"
+              >
                 <Counter value={stat.value} suffix={stat.suffix} />
-              </div>
-              <p className="text-xs font-semibold tracking-[0.3em] text-muted-foreground uppercase">
+              </motion.div>
+              <p className="font-body text-xs font-semibold uppercase tracking-widest text-muted-foreground">
                 {stat.label}
               </p>
-            </motion.div>
+            </div>
           ))}
         </div>
       </div>

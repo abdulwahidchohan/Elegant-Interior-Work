@@ -12,6 +12,7 @@
   },
   "dependencies": {
     "@ai-sdk/google": "^1.0.0",
+    "@ai-sdk/groq": "^3.0.33",
     "@ai-sdk/react": "^1.0.0",
     "@google/generative-ai": "^0.24.1",
     "@langchain/core": "^1.1.36",

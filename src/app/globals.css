@@ -4,52 +4,63 @@
 
 @layer base {
   :root {
-    --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
-      "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     --font-serif: "Georgia", "Times New Roman", ui-serif, serif;
-    --background: 30 20% 97%;
-    --foreground: 30 10% 10%;
-    --card: 30 20% 95%;
-    --card-foreground: 30 10% 10%;
-    --popover: 30 20% 97%;
-    --popover-foreground: 30 10% 10%;
-    --primary: 38 68% 54%;
-    --primary-foreground: 38 68% 10%;
-    --secondary: 30 10% 90%;
-    --secondary-foreground: 30 10% 20%;
-    --muted: 30 10% 92%;
-    --muted-foreground: 30 10% 45%;
-    --accent: 38 68% 54%;
-    --accent-foreground: 38 68% 10%;
+    
+    /* Editorial Tokens */
+    --background: 40 25% 98.4%; /* #FDFCFA */
+    --foreground: 0 0% 7.1%;    /* #121212 */
+    
+    --card: 48 18.2% 94.7%;     /* #F4F3EF */
+    --card-foreground: 0 0% 7.1%; 
+    
+    --popover: 40 25% 98.4%;
+    --popover-foreground: 0 0% 7.1%;
+    
+    --primary: 14.4 100% 56.7%; /* #FF5722 */
+    --primary-foreground: 40 25% 98.4%; /* #FDFCFA */
+    
+    --secondary: 48 18.2% 94.7%; /* #F4F3EF */
+    --secondary-foreground: 0 0% 7.1%; 
+    
+    --muted: 48 18.2% 94.7%;     /* Background for muted */
+    --muted-foreground: 60 2.2% 53.3%; /* #8A8A85 Text for muted */
+    
+    --accent: 46.7 18.2% 89%;    /* #E8E6DF */
+    --accent-foreground: 0 0% 7.1%;
+    
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
-    --border: 30 15% 85%;
-    --input: 30 15% 85%;
-    --ring: 38 68% 54%;
-    --radius: 0.75rem;
+    
+    --border: 46.7 18.2% 89%;    /* #E8E6DF */
+    --input: 46.7 18.2% 89%;
+    --ring: 14.4 100% 56.7%;
+    
+    --radius: 0px; /* Sharp edges */
     --ease-premium: cubic-bezier(0.23, 1, 0.32, 1);
   }
 
   .dark {
-    --background: 222 47% 8%;
-    --foreground: 30 20% 95%;
-    --card: 222 40% 11%;
-    --card-foreground: 30 20% 95%;
-    --popover: 222 47% 8%;
-    --popover-foreground: 30 20% 95%;
-    --primary: 38 68% 54%;
-    --primary-foreground: 38 68% 10%;
-    --secondary: 222 35% 18%;
-    --secondary-foreground: 30 20% 90%;
-    --muted: 222 35% 15%;
-    --muted-foreground: 30 10% 60%;
-    --accent: 38 68% 54%;
-    --accent-foreground: 38 68% 10%;
+    /* Forcing light theme tokens to maintain the strict editorial look regardless of system preference, or we can just ignore since we'll force light theme in provider */
+    --background: 40 25% 98.4%; 
+    --foreground: 0 0% 7.1%;
+    --card: 48 18.2% 94.7%; 
+    --card-foreground: 0 0% 7.1%; 
+    --popover: 40 25% 98.4%;
+    --popover-foreground: 0 0% 7.1%;
+    --primary: 14.4 100% 56.7%; 
+    --primary-foreground: 40 25% 98.4%; 
+    --secondary: 48 18.2% 94.7%; 
+    --secondary-foreground: 0 0% 7.1%; 
+    --muted: 48 18.2% 94.7%; 
+    --muted-foreground: 60 2.2% 53.3%; 
+    --accent: 46.7 18.2% 89%; 
+    --accent-foreground: 0 0% 7.1%;
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 0 0% 98%;
-    --border: 222 35% 20%;
-    --input: 222 35% 20%;
-    --ring: 38 68% 54%;
+    --border: 46.7 18.2% 89%; 
+    --input: 46.7 18.2% 89%;
+    --ring: 14.4 100% 56.7%;
   }
 }
 
