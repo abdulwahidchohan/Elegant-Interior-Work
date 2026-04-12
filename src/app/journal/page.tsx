@@ -8,9 +8,9 @@ export const metadata: Metadata = {
 
 export default function JournalPage() {
   return (
-    <div className="pt-24 pb-0 min-h-screen bg-background text-foreground">
+    <div className="pt-14 md:pt-24 pb-0 min-h-screen bg-background text-foreground">
       {/* Featured Narrative Section */}
-      <section className="relative w-full h-[870px] overflow-hidden bg-surface">
+      <section className="relative w-full h-[50vw] min-h-[360px] max-h-[870px] overflow-hidden bg-surface">
         <div className="absolute inset-0 z-0">
           <img 
             alt="Minimalist architectural living room" 
@@ -18,12 +18,12 @@ export default function JournalPage() {
             src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKG36Pl0Vi6SxIZFYVpdSZ1aKFlGYgYezyrNrfj6acBH3moZdRnAv-Bf0nDI7E3PPOZqpSbahvfLzMR7d7rNsrDrg8YM0gd6ipxr-3jTkYJ1F8mdIhMlo3koKr7rHfmj0n4-PckqnHEDEMwrxMTwvRKUOvx4qgei9kTr6NkvH0cXql_yFq6GANyxqUvnZpbHp-1coanfDqQcjiE9affvYH9iizJGUvRgineizhWvg6WpGnuK0_36Q1eMkertUD0lze76YSIvUJyQM" 
           />
         </div>
-        <div className="relative z-10 h-full flex flex-col justify-end p-10 md:px-20 md:pb-16 max-w-[1440px] mx-auto text-white w-full">
+        <div className="relative z-10 h-full flex flex-col justify-end p-5 sm:p-10 md:px-20 md:pb-16 max-w-[1440px] mx-auto text-white w-full">
           <div className="md:w-2/3 lg:w-1/2">
             <span className="font-body uppercase text-[10px] tracking-[0.2em] mb-4 block text-primary font-bold">
               FEATURED NARRATIVE
             </span>
-            <h1 className="font-display text-5xl md:text-7xl font-black tracking-[-0.04em] mb-6 leading-none">
+            <h1 className="font-display text-3xl sm:text-5xl md:text-7xl font-black tracking-[-0.04em] mb-6 leading-none">
               THE PURITY OF VOID: REDEFINING SPACE IN MILAN
             </h1>
             <p className="font-body text-sm md:text-base text-gray-300 max-w-lg mb-8 leading-relaxed opacity-90">
@@ -41,7 +41,7 @@ export default function JournalPage() {
       </section>
 
       {/* Editorial Sub-Bar */}
-      <div className="bg-surface px-10 md:px-20 py-4 flex justify-between items-center overflow-x-auto no-scrollbar border-b border-border">
+      <div className="bg-surface px-5 sm:px-10 md:px-20 py-4 flex justify-between items-center overflow-x-auto no-scrollbar border-b border-border">
         <div className="flex gap-8 whitespace-nowrap">
           <a className="font-body text-[10px] tracking-widest font-bold text-primary" href="#">ALL POSTS</a>
           <a className="font-body text-[10px] tracking-widest font-bold text-muted-foreground hover:text-primary transition-colors" href="#">STUDIO UPDATES</a>
@@ -54,7 +54,7 @@ export default function JournalPage() {
       </div>
 
       {/* Article Grid */}
-      <main className="max-w-[1440px] mx-auto px-10 md:px-20 py-24">
+      <main className="max-w-[1440px] mx-auto px-5 sm:px-10 md:px-20 py-16 md:py-24">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-y-24 md:gap-x-12">
           
           {/* Large Secondary Card */}
@@ -78,7 +78,7 @@ export default function JournalPage() {
 
           {/* Sidebar Content */}
           <div className="md:col-span-5 flex flex-col gap-16 md:pl-12">
-            <div className="bg-surface p-12">
+            <div className="bg-surface p-8 md:p-12">
               <h3 className="font-display text-xs font-black tracking-[0.2em] uppercase mb-8 border-b border-border pb-4">Studio Updates</h3>
               <div className="flex flex-col gap-8">
                 <a className="group block" href="#">
@@ -93,7 +93,7 @@ export default function JournalPage() {
             </div>
             
             <div className="flex flex-col gap-6">
-              <div className="aspect-square bg-[#121212] text-[#FDFCFA] p-12 flex flex-col justify-center text-center">
+              <div className="aspect-square bg-foreground text-background p-8 md:p-12 flex flex-col justify-center text-center">
                 <span className="font-body text-[10px] tracking-widest mb-4">THE NEWSLETTER</span>
                 <h3 className="font-display text-2xl font-black mb-6 leading-tight">ARCHITECTURAL INTEGRITY IN YOUR INBOX.</h3>
                 <div className="flex flex-col gap-2">

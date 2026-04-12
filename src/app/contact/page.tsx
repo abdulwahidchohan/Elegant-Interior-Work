@@ -53,7 +53,7 @@ export default function ContactPage() {
     <div className="pt-24 min-h-screen bg-background text-foreground">
       <main className="w-full">
         {/* Hero Section: Client Voices */}
-        <section className="min-h-[716px] flex items-center px-10 md:px-24 py-20 bg-background max-w-[1920px] mx-auto">
+        <section className="min-h-[360px] md:min-h-[716px] flex items-center px-5 sm:px-10 md:px-24 py-16 md:py-20 bg-background max-w-[1920px] mx-auto">
           <div className="w-full md:w-2/3">
             <p className="font-body text-[0.6875rem] uppercase tracking-[0.2em] text-primary mb-8 font-bold">CLIENT VOICES</p>
             <h1 className="font-display text-5xl md:text-7xl lg:text-8xl font-black tracking-tight leading-[0.9] text-foreground mb-12">
@@ -72,7 +72,7 @@ export default function ContactPage() {
         {/* Main Split Content: Form and Secondary Testimonials */}
         <section className="grid grid-cols-1 lg:grid-cols-12 bg-surface min-h-screen">
           {/* Left: Contact Form */}
-          <div className="col-span-12 lg:col-span-7 bg-background p-10 md:p-24 flex flex-col justify-center border-t border-border">
+          <div className="col-span-12 lg:col-span-7 bg-background p-5 sm:p-10 md:p-24 flex flex-col justify-center border-t border-border">
             <div className="max-w-2xl w-full mx-auto lg:ml-auto lg:mr-0">
               <h2 className="font-display text-4xl md:text-5xl font-black tracking-tighter mb-4 text-foreground">START YOUR PROJECT</h2>
               <p className="font-body text-muted-foreground mb-16 leading-relaxed max-w-md">
@@ -161,7 +161,7 @@ export default function ContactPage() {
           </div>
 
           {/* Right: Secondary Testimonials & Imagery */}
-          <div className="col-span-12 lg:col-span-5 p-10 md:p-20 flex flex-col justify-between space-y-24 bg-surface border-t lg:border-l border-border">
+          <div className="col-span-12 lg:col-span-5 p-5 sm:p-10 md:p-20 flex flex-col justify-between space-y-12 md:space-y-24 bg-surface border-t lg:border-l border-border">
             <div className="relative group aspect-[4/5] overflow-hidden bg-background">
               <img 
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" 

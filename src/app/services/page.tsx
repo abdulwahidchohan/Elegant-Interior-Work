@@ -7,10 +7,10 @@ export const metadata: Metadata = {
 
 export default function ServicesPage() {
   return (
-    <div className="pt-32 pb-24 min-h-screen bg-background text-foreground">
+    <div className="pt-20 md:pt-32 pb-24 min-h-screen bg-background text-foreground">
       <main className="max-w-[1440px] mx-auto">
         {/* Hero Section: Editorial Style */}
-        <header className="px-10 lg:px-20 mb-24 md:mb-48">
+        <header className="px-5 sm:px-8 lg:px-20 mb-16 md:mb-48">
           <div className="grid grid-cols-12 gap-8">
             <div className="col-span-12 md:col-span-8 lg:col-span-6">
               <span className="font-body text-primary uppercase tracking-[0.2em] text-[10px] font-bold mb-4 block">OUR CORE CAPABILITIES</span>
@@ -27,10 +27,10 @@ export default function ServicesPage() {
         </header>
 
         {/* Expertise Sections: Residential, Commercial, Bespoke Furniture */}
-        <section className="mb-32 px-10 lg:px-20">
-          <div className="grid grid-cols-12 auto-rows-auto gap-y-12 mb-40 gap-x-8">
+        <section className="mb-16 md:mb-32 px-5 sm:px-8 lg:px-20">
+          <div className="grid grid-cols-12 auto-rows-auto gap-y-12 mb-20 md:mb-40 gap-x-8">
             {/* Residential */}
-            <div className="col-span-12 lg:col-span-7 h-[600px] bg-surface overflow-hidden">
+            <div className="col-span-12 lg:col-span-7 h-[280px] sm:h-[420px] md:h-[600px] bg-surface overflow-hidden">
               <img 
                 alt="Luxury Residential Interior" 
                 className="w-full h-full object-cover" 
@@ -57,9 +57,9 @@ export default function ServicesPage() {
             </div>
           </div>
 
-          <div className="grid grid-cols-12 auto-rows-auto gap-y-12 mb-40 gap-x-8">
+          <div className="grid grid-cols-12 auto-rows-auto gap-y-12 mb-20 md:mb-40 gap-x-8">
             {/* Commercial */}
-            <div className="col-span-12 lg:order-2 lg:col-start-6 lg:col-span-7 h-[600px] bg-surface overflow-hidden">
+            <div className="col-span-12 lg:order-2 lg:col-start-6 lg:col-span-7 h-[280px] sm:h-[420px] md:h-[600px] bg-surface overflow-hidden">
               <img 
                 alt="High-end Commercial Space" 
                 className="w-full h-full object-cover" 
@@ -86,9 +86,9 @@ export default function ServicesPage() {
             </div>
           </div>
 
-          <div className="grid grid-cols-12 auto-rows-auto gap-y-12 mb-24 gap-x-8">
+          <div className="grid grid-cols-12 auto-rows-auto gap-y-12 mb-12 md:mb-24 gap-x-8">
             {/* Bespoke Furniture */}
-            <div className="col-span-12 lg:col-span-7 h-[600px] bg-surface overflow-hidden">
+            <div className="col-span-12 lg:col-span-7 h-[280px] sm:h-[420px] md:h-[600px] bg-surface overflow-hidden">
               <img 
                 alt="Bespoke Craftsmanship" 
                 className="w-full h-full object-cover" 
@@ -110,7 +110,7 @@ export default function ServicesPage() {
         </section>
 
         {/* 'The Journey' Process Timeline */}
-        <section className="bg-surface py-32 px-10 lg:px-20 overflow-hidden mb-[-6rem]">
+        <section className="bg-surface py-16 md:py-32 px-5 sm:px-8 lg:px-20 overflow-hidden mb-[-6rem]">
           <div className="mb-24 flex flex-col md:flex-row md:items-end justify-between gap-8">
             <div>
               <span className="font-body text-primary uppercase tracking-[0.2em] text-[10px] font-bold mb-4 block">METHODOLOGY</span>

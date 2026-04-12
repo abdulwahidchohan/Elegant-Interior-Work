@@ -9,8 +9,8 @@ export function PortfolioPreview() {
   const featured = portfolioProjects.slice(0, 3);
 
   return (
-    <section className="w-full bg-background pt-32 pb-24">
-      <div className="max-w-[1440px] mx-auto px-10">
+    <section className="w-full bg-background pt-16 md:pt-32 pb-16 md:pb-24">
+      <div className="max-w-[1440px] mx-auto px-5 sm:px-8 md:px-10">
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-4">
           <motion.div
             initial={{ opacity: 0, y: 20 }}

@@ -49,7 +49,7 @@ export function StatsSection() {
       <div className="max-w-[1440px] mx-auto px-10">
         <div className="grid grid-cols-2 md:grid-cols-4 divide-x divide-y md:divide-y-0 divide-border">
           {stats.map((stat, index) => (
-            <div key={stat.label} className="flex flex-col justify-center py-12 px-8 text-center bg-card hover:bg-background transition-colors duration-500">
+            <div key={stat.label} className="flex flex-col justify-center py-8 md:py-12 px-4 md:px-8 text-center bg-card hover:bg-background transition-colors duration-500">
               <motion.div
                 initial={{ opacity: 0, scale: 0.9 }}
                 whileInView={{ opacity: 1, scale: 1 }}

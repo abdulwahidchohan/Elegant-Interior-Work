@@ -8,10 +8,10 @@ export const metadata: Metadata = {
 
 export default function PortfolioPage() {
   return (
-    <div className="pt-32 pb-24 min-h-screen bg-background text-foreground">
-      <main className="max-w-[1440px] mx-auto px-10 lg:px-20">
+    <div className="pt-20 md:pt-32 pb-24 min-h-screen bg-background text-foreground">
+      <main className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-20">
         {/* Header Section */}
-        <section className="py-24">
+        <section className="py-12 md:py-24">
           <div className="flex flex-col md:flex-row justify-between items-end gap-8">
             <div className="max-w-3xl">
               <span className="font-body uppercase tracking-[0.2em] text-[0.6875rem] text-primary mb-4 block font-bold">
@@ -146,7 +146,7 @@ export default function PortfolioPage() {
         </section>
 
         {/* CTA Section */}
-        <section className="py-24 bg-surface -mx-10 lg:-mx-20 px-10 lg:px-20 text-center border-t border-border mt-12 mb-[-6rem]">
+        <section className="py-16 md:py-24 bg-surface -mx-5 sm:-mx-8 lg:-mx-20 px-5 sm:px-8 lg:px-20 text-center border-t border-border mt-12 mb-[-6rem]">
           <h2 className="text-4xl md:text-6xl font-display font-black tracking-tighter mb-8 max-w-4xl mx-auto text-foreground">
             READY TO DEFINE YOUR <span className="text-primary">SPATIAL IDENTITY?</span>
           </h2>

@@ -26,18 +26,13 @@ export function Footer() {
     try {
       const response = await fetch("/api/newsletter", {
         method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-        },
+        headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ email: newsletterEmail.trim() }),
       });
 
-      if (!response.ok) {
-        throw new Error("Newsletter signup failed");
-      }
+      if (!response.ok) throw new Error("Newsletter signup failed");
 
       const result = (await response.json()) as { alreadySubscribed?: boolean };
-
       setNewsletterEmail("");
       pushToast({
         variant: "success",
@@ -59,66 +54,93 @@ export function Footer() {
   };
 
   return (
-    <footer className="bg-foreground text-background pt-24 pb-10 border-t border-[#2a2a2a]">
-      <div className="max-w-[1440px] mx-auto px-10">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-20">
-          <div className="col-span-1 md:col-span-2">
-            <div className="flex items-center gap-4 mb-6">
+    <footer className="bg-foreground text-background pt-16 md:pt-24 pb-10 border-t border-border">
+      <div className="max-w-[1440px] mx-auto px-5 sm:px-8 md:px-10">
+        {/* Top grid */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10 md:gap-12 mb-16 md:mb-20">
+          {/* Brand */}
+          <div className="sm:col-span-2">
+            <div className="mb-6">
               <Link href="/">
-                <div className="h-20 w-40 relative">
-                  <Image 
-                    src="/logo.png" 
-                    alt="Elegant Interior Works Logo" 
+                <div className="h-16 w-36 relative">
+                  <Image
+                    src="/logo.png"
+                    alt="Elegant Interior Works Logo"
                     fill
                     sizes="200px"
-                    className="object-contain object-left" 
+                    className="object-contain object-left"
                   />
                 </div>
               </Link>
             </div>
-            <p className="text-[#8A8A85] max-w-sm text-sm leading-relaxed font-body">
+            <p className="text-muted-foreground max-w-sm text-sm leading-relaxed font-body">
               Designing spaces that tell a story. An architectural interior design studio focused on rigorous structures and elevated details.
             </p>
           </div>
+
+          {/* Explore links */}
           <div>
-            <h4 className="text-xs font-bold uppercase tracking-[2px] text-[#8A8A85] mb-6 font-display">Explore</h4>
-            <ul className="flex flex-col gap-4 font-body">
-              <li><Link className="text-sm hover:text-primary transition-colors text-[#FDFCFA]" href="/portfolio">Portfolio</Link></li>
-              <li><Link className="text-sm hover:text-primary transition-colors text-[#FDFCFA]" href="/studio">Studio</Link></li>
-              <li><Link className="text-sm hover:text-primary transition-colors text-[#FDFCFA]" href="/services">Services</Link></li>
-              <li><Link className="text-sm hover:text-primary transition-colors text-[#FDFCFA]" href="/journal">Journal</Link></li>
+            <h4 className="text-xs font-bold uppercase tracking-[2px] text-muted-foreground mb-5 font-display">
+              Explore
+            </h4>
+            <ul className="flex flex-col gap-3 font-body">
+              {[
+                { href: "/portfolio", label: "Portfolio" },
+                { href: "/studio", label: "Studio" },
+                { href: "/services", label: "Services" },
+                { href: "/journal", label: "Journal" },
+              ].map((l) => (
+                <li key={l.href}>
+                  <Link
+                    className="text-sm hover:text-primary transition-colors text-background/90"
+                    href={l.href}
+                  >
+                    {l.label}
+                  </Link>
+                </li>
+              ))}
             </ul>
           </div>
+
+          {/* Contact info */}
           <div>
-            <h4 className="text-xs font-bold uppercase tracking-[2px] text-[#8A8A85] mb-6 font-display">Contact</h4>
-            <ul className="flex flex-col gap-4 font-body">
-              <li className="text-sm text-[#8A8A85]">hello@elegantinteriorworks.com</li>
-              <li className="text-sm text-[#8A8A85]">+1 (555) 123-4567</li>
-              <li className="text-sm text-[#8A8A85] mt-2">123 Design District,<br />New York, NY 10001</li>
+            <h4 className="text-xs font-bold uppercase tracking-[2px] text-muted-foreground mb-5 font-display">
+              Contact
+            </h4>
+            <ul className="flex flex-col gap-3 font-body">
+              <li className="text-sm text-muted-foreground">hello@elegantinteriorworks.com</li>
+              <li className="text-sm text-muted-foreground">+1 (555) 123-4567</li>
+              <li className="text-sm text-muted-foreground mt-2">
+                123 Design District,<br />New York, NY 10001
+              </li>
             </ul>
           </div>
         </div>
 
-        {/* Newsletter / CTA */}
-        <div className="mb-20 grid grid-cols-1 md:grid-cols-2 gap-12 border-t border-[#2a2a2a] pt-12">
-          <div className="flex flex-col">
-            <h4 className="text-xs font-bold uppercase tracking-[2px] text-[#8A8A85] mb-6 font-display">The Journal</h4>
-            <p className="font-body text-lg text-[#FDFCFA]">Insights on architectural trends, material innovation, and the evolution of interior psychology.</p>
+        {/* Newsletter */}
+        <div className="mb-16 md:mb-20 grid grid-cols-1 md:grid-cols-2 gap-10 border-t border-border/30 pt-12">
+          <div>
+            <h4 className="text-xs font-bold uppercase tracking-[2px] text-muted-foreground mb-5 font-display">
+              The Journal
+            </h4>
+            <p className="font-body text-base md:text-lg text-background/90 leading-relaxed">
+              Insights on architectural trends, material innovation, and the evolution of interior psychology.
+            </p>
           </div>
-          <div className="flex flex-col md:flex-row gap-0 w-full mb-auto mt-auto">
-            <form onSubmit={handleNewsletterSubmit} className="flex w-full">
+          <div className="flex flex-col justify-center">
+            <form onSubmit={handleNewsletterSubmit} className="flex flex-col sm:flex-row w-full gap-0">
               <input
                 type="email"
                 placeholder="EMAIL ADDRESS"
                 value={newsletterEmail}
                 onChange={(event) => setNewsletterEmail(event.target.value)}
                 required
-                className="flex-1 bg-transparent border-b-2 border-[#2a2a2a] px-6 py-4 font-display text-xs tracking-widest focus:outline-none focus:border-primary transition-colors text-[#FDFCFA]"
+                className="flex-1 bg-transparent border-b-2 border-border/30 px-4 py-4 font-display text-xs tracking-widest focus:outline-none focus:border-primary transition-colors text-background placeholder:text-muted-foreground"
               />
               <button
                 type="submit"
                 disabled={isSubmittingNewsletter}
-                className="bg-[#FDFCFA] text-foreground px-12 py-4 font-display text-xs font-bold tracking-widest hover:bg-primary hover:text-white transition-colors"
+                className="bg-background text-foreground px-8 py-4 font-display text-xs font-bold tracking-widest hover:bg-primary hover:text-white transition-colors disabled:opacity-50 whitespace-nowrap mt-2 sm:mt-0"
               >
                 {isSubmittingNewsletter ? "..." : "SUBSCRIBE"}
               </button>
@@ -126,12 +148,13 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="flex flex-col md:flex-row justify-between items-center pt-10 border-t border-[#2a2a2a] text-xs text-[#8A8A85] uppercase tracking-widest font-body">
+        {/* Bottom bar */}
+        <div className="flex flex-col sm:flex-row justify-between items-center pt-8 border-t border-border/30 gap-4 text-xs text-muted-foreground uppercase tracking-widest font-body">
           <p>© 2026 Elegant Interior Works. All Rights Reserved.</p>
-          <div className="flex gap-6 mt-4 md:mt-0">
-            <Link className="hover:text-white transition-colors" href="#">Instagram</Link>
-            <Link className="hover:text-white transition-colors" href="#">Pinterest</Link>
-            <Link className="hover:text-white transition-colors" href="#">LinkedIn</Link>
+          <div className="flex gap-5">
+            <a className="hover:text-primary transition-colors" href="#" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a className="hover:text-primary transition-colors" href="#" target="_blank" rel="noopener noreferrer">Pinterest</a>
+            <a className="hover:text-primary transition-colors" href="#" target="_blank" rel="noopener noreferrer">LinkedIn</a>
           </div>
         </div>
       </div>

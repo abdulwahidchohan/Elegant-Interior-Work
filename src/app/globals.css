@@ -6,60 +6,70 @@
   :root {
     --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     --font-serif: "Georgia", "Times New Roman", ui-serif, serif;
-    
-    /* Editorial Tokens */
-    --background: 40 25% 98.4%; /* #FDFCFA */
-    --foreground: 0 0% 7.1%;    /* #121212 */
-    
-    --card: 48 18.2% 94.7%;     /* #F4F3EF */
-    --card-foreground: 0 0% 7.1%; 
-    
+
+    /* ── Light Mode Editorial Palette ── */
+    --background: 40 25% 98.4%;        /* #FDFCFA */
+    --foreground: 0 0% 7.1%;           /* #121212 */
+
+    --surface: 48 18.2% 94.7%;         /* #F4F3EF — used as bg-surface */
+    --card: 48 18.2% 94.7%;            /* #F4F3EF */
+    --card-foreground: 0 0% 7.1%;
+
     --popover: 40 25% 98.4%;
     --popover-foreground: 0 0% 7.1%;
-    
-    --primary: 14.4 100% 56.7%; /* #FF5722 */
-    --primary-foreground: 40 25% 98.4%; /* #FDFCFA */
-    
-    --secondary: 48 18.2% 94.7%; /* #F4F3EF */
-    --secondary-foreground: 0 0% 7.1%; 
-    
-    --muted: 48 18.2% 94.7%;     /* Background for muted */
-    --muted-foreground: 60 2.2% 53.3%; /* #8A8A85 Text for muted */
-    
-    --accent: 46.7 18.2% 89%;    /* #E8E6DF */
+
+    --primary: 14.4 100% 56.7%;        /* #FF5722 */
+    --primary-foreground: 40 25% 98.4%;
+
+    --secondary: 48 18.2% 94.7%;       /* #F4F3EF */
+    --secondary-foreground: 0 0% 7.1%;
+
+    --muted: 48 18.2% 94.7%;
+    --muted-foreground: 60 2.2% 53.3%; /* #8A8A85 */
+
+    --accent: 46.7 18.2% 89%;          /* #E8E6DF */
     --accent-foreground: 0 0% 7.1%;
-    
+
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
-    
-    --border: 46.7 18.2% 89%;    /* #E8E6DF */
+
+    --border: 46.7 18.2% 89%;          /* #E8E6DF */
     --input: 46.7 18.2% 89%;
     --ring: 14.4 100% 56.7%;
-    
-    --radius: 0px; /* Sharp edges */
+
+    --radius: 0px;
     --ease-premium: cubic-bezier(0.23, 1, 0.32, 1);
   }
 
   .dark {
-    /* Forcing light theme tokens to maintain the strict editorial look regardless of system preference, or we can just ignore since we'll force light theme in provider */
-    --background: 40 25% 98.4%; 
-    --foreground: 0 0% 7.1%;
-    --card: 48 18.2% 94.7%; 
-    --card-foreground: 0 0% 7.1%; 
-    --popover: 40 25% 98.4%;
-    --popover-foreground: 0 0% 7.1%;
-    --primary: 14.4 100% 56.7%; 
-    --primary-foreground: 40 25% 98.4%; 
-    --secondary: 48 18.2% 94.7%; 
-    --secondary-foreground: 0 0% 7.1%; 
-    --muted: 48 18.2% 94.7%; 
-    --muted-foreground: 60 2.2% 53.3%; 
-    --accent: 46.7 18.2% 89%; 
-    --accent-foreground: 0 0% 7.1%;
+    /* ── Dark Mode Editorial Palette ── */
+    --background: 0 0% 5.1%;           /* #0D0D0D — near-black */
+    --foreground: 36 27% 94%;          /* #F5F0E8 — warm off-white */
+
+    --surface: 0 0% 8%;                /* #141414 — dark charcoal */
+    --card: 0 0% 10.2%;               /* #1A1A1A */
+    --card-foreground: 36 27% 94%;
+
+    --popover: 0 0% 8%;
+    --popover-foreground: 36 27% 94%;
+
+    --primary: 14.4 100% 56.7%;        /* #FF5722 — unchanged, pops on dark */
+    --primary-foreground: 0 0% 5.1%;
+
+    --secondary: 0 0% 13%;             /* #212121 */
+    --secondary-foreground: 36 27% 94%;
+
+    --muted: 0 0% 13%;
+    --muted-foreground: 60 2.2% 53.3%; /* #8A8A85 */
+
+    --accent: 0 0% 16%;                /* #292929 */
+    --accent-foreground: 36 27% 94%;
+
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 0 0% 98%;
-    --border: 46.7 18.2% 89%; 
-    --input: 46.7 18.2% 89%;
+
+    --border: 0 0% 16.9%;              /* #2B2B2B */
+    --input: 0 0% 16.9%;
     --ring: 14.4 100% 56.7%;
   }
 }
@@ -76,8 +86,13 @@
 }
 
 @layer utilities {
+  /* bg-surface utility mapped to CSS variable */
+  .bg-surface {
+    background-color: hsl(var(--surface));
+  }
+
   .partner-logo {
-    @apply grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition-all duration-500 ease-premium;
+    @apply grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition-all duration-500;
   }
   .glass {
     @apply bg-white/10 backdrop-blur-md border border-white/20;
@@ -86,8 +101,13 @@
     @apply bg-black/20 backdrop-blur-md border border-white/10;
   }
   .text-gradient {
-    @apply bg-gradient-to-r from-gold-dark via-gold to-gold-light bg-clip-text text-transparent;
+    @apply bg-gradient-to-r from-primary via-orange-400 to-amber-400 bg-clip-text text-transparent;
   }
+  .ease-premium {
+    transition-timing-function: cubic-bezier(0.23, 1, 0.32, 1);
+  }
+
+  /* Masonry grid */
   .masonry-grid {
     columns: 1;
     column-gap: 1rem;
@@ -106,20 +126,28 @@
     break-inside: avoid;
     margin-bottom: 1rem;
   }
+
+  /* Hide scrollbar */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
 }
 
 html {
   scroll-behavior: smooth;
 }
 
+/* Custom scrollbar */
 ::-webkit-scrollbar {
-  width: 6px;
+  width: 5px;
 }
-
 ::-webkit-scrollbar-track {
   background: hsl(var(--background));
 }
-
 ::-webkit-scrollbar-thumb {
   background: hsl(var(--primary));
   border-radius: 3px;

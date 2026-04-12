@@ -7,8 +7,8 @@ export const metadata: Metadata = {
 
 export default function StudioPage() {
   return (
-    <div className="pt-32 pb-24 min-h-screen bg-background text-foreground">
-      <main className="max-w-[1440px] mx-auto px-10 lg:px-20">
+    <div className="pt-20 md:pt-32 pb-24 min-h-screen bg-background text-foreground">
+      <main className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-20">
         {/* Hero Section: Editorial Title */}
         <section className="mb-32">
           <div className="grid grid-cols-12 gap-8">
@@ -29,14 +29,14 @@ export default function StudioPage() {
         {/* Asymmetric Gallery */}
         <section className="mb-48">
           <div className="grid grid-cols-12 gap-8">
-            <div className="col-span-12 md:col-span-7 bg-surface h-[600px] overflow-hidden">
+            <div className="col-span-12 md:col-span-7 bg-surface h-[280px] sm:h-[420px] md:h-[600px] overflow-hidden">
               <img 
                 className="w-full h-full object-cover" 
                 alt="Minimalist architectural interior with raw concrete walls" 
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbAYvVXhbyo-9aIEzqoW4fi5KEVQEFKyNVci03S0HPntUMQX2FAUAYvupfMEU079gx5KbQh86ndxa6r-_LSVTxkqcGoI-vbWJ0SG6CjyP5lSXt0kzqzAp7ut-LRs1kkMoA7PeQqdazugaC3xZgRw31fDCliU1XY4rD-CURVV7CthJVwspoMrzEJm-Js5c1fMgrp2Zs3jzi9NMBHDHIAqLRnjGzYk_h_btr43kg4jxBpPsiYkcg5ZTkyP0jb63FVmDE1ewmlAQzeHs" 
               />
             </div>
-            <div className="col-span-12 md:col-span-5 md:mt-32 bg-surface h-[450px] overflow-hidden">
+            <div className="col-span-12 md:col-span-5 md:mt-32 bg-surface h-[240px] sm:h-[360px] md:h-[450px] overflow-hidden">
               <img 
                 className="w-full h-full object-cover" 
                 alt="Close-up of high-end interior textures" 
@@ -47,8 +47,8 @@ export default function StudioPage() {
         </section>
 
         {/* Team Section */}
-        <section className="bg-surface py-32 px-10 lg:px-20 -mx-10 lg:-mx-20">
-          <div className="max-w-[1440px] mx-auto">
+        <section className="bg-surface py-16 md:py-32 px-5 sm:px-8 lg:px-20 -mx-5 sm:-mx-8 lg:-mx-20">
+          <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-20">
             <div className="grid grid-cols-12 mb-24">
               <div className="col-span-12 md:col-span-4">
                 <span className="font-body uppercase tracking-[0.2em] text-[10px] text-primary mb-4 block font-bold">THE PRACTICE</span>
@@ -100,7 +100,7 @@ export default function StudioPage() {
         </section>
 
         {/* Global Reach Section */}
-        <section className="py-48 mb-[-6rem]">
+        <section className="py-16 md:py-48 mb-[-6rem]">
           <div className="grid grid-cols-12 items-center gap-8">
             <div className="col-span-12 md:col-span-5 mb-16 md:mb-0 pr-8">
               <span className="font-body uppercase tracking-[0.2em] text-[10px] text-primary mb-4 block font-bold">GLOBAL REACH</span>
@@ -122,7 +122,7 @@ export default function StudioPage() {
             </div>
             
             <div className="col-span-12 md:col-start-7 md:col-span-6">
-              <div className="bg-surface h-[600px] relative overflow-hidden">
+              <div className="bg-surface h-[280px] sm:h-[420px] md:h-[600px] relative overflow-hidden">
                 <img 
                   className="w-full h-full object-cover mix-blend-multiply opacity-80" 
                   alt="Abstract aerial view of a modern city grid at dusk" 

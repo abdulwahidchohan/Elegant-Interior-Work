@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import { DM_Sans } from "next/font/google";
-import localFont from "next/font/local";
 import "./globals.css";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 import { FloatingWidget } from "@/components/floating-widget";
+import { ThemeProvider } from "@/components/theme-provider";
 
 const dmSans = DM_Sans({
   subsets: ["latin"],
@@ -25,18 +25,29 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
-        <link href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&amp;display=swap" rel="stylesheet" />
+        <link
+          href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&display=swap"
+          rel="stylesheet"
+        />
         <style dangerouslySetInnerHTML={{__html: `
-          :root {
-            --font-display: 'Clash Display', sans-serif;
-          }
+          :root { --font-display: 'Clash Display', sans-serif; }
         `}} />
       </head>
-      <body className={`${dmSans.variable} font-body antialiased bg-background text-foreground`} suppressHydrationWarning>
-        <Navbar />
-        <main>{children}</main>
-        <Footer />
-        <FloatingWidget />
+      <body
+        className={`${dmSans.variable} font-body antialiased bg-background text-foreground`}
+        suppressHydrationWarning
+      >
+        <ThemeProvider
+          attribute="class"
+          defaultTheme="system"
+          enableSystem
+          disableTransitionOnChange={false}
+        >
+          <Navbar />
+          <main>{children}</main>
+          <Footer />
+          <FloatingWidget />
+        </ThemeProvider>
       </body>
     </html>
   );

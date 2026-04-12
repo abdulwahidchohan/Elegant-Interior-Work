@@ -54,7 +54,7 @@ export function FloatingWidget() {
             initial={{ opacity: 0, scale: 0.9, y: 20 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
             transition={{ duration: 0.6, ease: [0.23, 1, 0.32, 1] }}
-            className="w-80 md:w-96 bg-background/90 backdrop-blur-xl border border-border shadow-2xl rounded-3xl overflow-hidden mb-4"
+            className="w-[90vw] max-w-sm md:max-w-96 bg-background/95 backdrop-blur-xl border border-border shadow-2xl rounded-3xl overflow-hidden mb-4"
           >
             <div className="p-4 border-b border-border flex items-center justify-between">
               <div className="flex gap-2">

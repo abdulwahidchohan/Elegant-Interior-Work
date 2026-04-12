@@ -25,7 +25,7 @@ const services = [
 
 export function ServicesSection() {
   return (
-    <section id="services" className="w-full py-24 px-10 lg:px-20 bg-background">
+    <section id="services" className="w-full py-16 md:py-24 px-5 sm:px-8 lg:px-20 bg-background">
       <div className="max-w-[1200px] mx-auto">
         <div className="flex flex-col md:flex-row justify-between items-end mb-16">
           <motion.div
