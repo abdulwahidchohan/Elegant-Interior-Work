@@ -41,6 +41,7 @@ export function Navbar() {
               src="/logo.png" 
               alt="Elegant Interior Works Logo" 
               fill
+              sizes="200px"
               className="object-contain object-left" 
             />
           </div>

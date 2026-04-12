@@ -27,6 +27,7 @@ export default async function ProjectPage({ params }: PageProps) {
             src={project.imageUrl}
             alt={project.title}
             fill
+            sizes="100vw"
             className="object-cover rounded-2xl"
             placeholder="blur"
             blurDataURL={project.blurDataURL}

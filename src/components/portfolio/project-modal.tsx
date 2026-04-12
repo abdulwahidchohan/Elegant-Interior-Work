@@ -78,6 +78,7 @@ export function ProjectModal({ project }: ProjectModalProps) {
               src={project.imageUrl}
               alt={project.title}
               fill
+              sizes="(max-width: 768px) 100vw, 80vw"
               className="object-cover rounded-t-3xl"
               placeholder="blur"
               blurDataURL={project.blurDataURL}
