@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "primary-fixed": "#ffdbd1",
+                      "surface-tint": "#b02f00",
+                      "on-tertiary-fixed": "#1b1c18",
+                      "primary-container": "#ff5722",
+                      "surface-dim": "#dadad8",
+                      "outline-variant": "#e4beb4",
+                      "on-primary-fixed-variant": "#862200",
+                      "on-error": "#ffffff",
+                      "on-background": "#1a1c1b",
+                      "surface-container-highest": "#e3e2e0",
+                      "inverse-primary": "#ffb5a0",
+                      "surface-variant": "#e3e2e0",
+                      "on-secondary-container": "#646560",
+                      "on-secondary": "#ffffff",
+                      "on-primary-fixed": "#3b0900",
+                      "on-primary": "#ffffff",
+                      "tertiary-fixed-dim": "#c8c6c0",
+                      "on-tertiary-container": "#2a2a26",
+                      "secondary-container": "#e4e3dd",
+                      "secondary-fixed": "#e4e3dd",
+                      "on-tertiary": "#ffffff",
+                      "surface-container": "#efeeec",
+                      "outline": "#907067",
+                      "on-surface-variant": "#5b4039",
+                      "surface-container-low": "#f4f3f1",
+                      "surface-container-high": "#e9e8e6",
+                      "on-secondary-fixed": "#1b1c19",
+                      "secondary": "#5e5f5a",
+                      "primary-fixed-dim": "#ffb5a0",
+                      "tertiary": "#5f5f59",
+                      "on-surface": "#1a1c1b",
+                      "inverse-on-surface": "#f1f1ef",
+                      "inverse-surface": "#2f3130",
+                      "surface-bright": "#faf9f7",
+                      "secondary-fixed-dim": "#c7c7c1",
+                      "surface": "#faf9f7",
+                      "error": "#ba1a1a",
+                      "primary": "#b02f00",
+                      "on-secondary-fixed-variant": "#464743",
+                      "on-primary-container": "#541200",
+                      "surface-container-lowest": "#ffffff",
+                      "on-error-container": "#93000a",
+                      "error-container": "#ffdad6",
+                      "tertiary-fixed": "#e4e2db",
+                      "tertiary-container": "#92918b",
+                      "on-tertiary-fixed-variant": "#474742",
+                      "background": "#faf9f7"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "fontFamily": {
+                      "headline": ["Epilogue"],
+                      "body": ["Manrope"],
+                      "label": ["Manrope"]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .editorial-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+        }
+        .text-justified-custom {
+            text-align: justify;
+            text-justify: inter-word;
+        }
+        .glass-nav {
+            backdrop-filter: blur(20px);
+            background: rgba(250, 249, 247, 0.85);
+        }
+        .aspect-monograph {
+            aspect-ratio: 4 / 5;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="docked full-width top-0 z-50 fixed glass-nav">
+<div class="flex justify-between items-center w-full px-8 py-6 max-w-[1920px] mx-auto">
+<div class="font-['Epilogue'] font-black tracking-tighter text-xl text-stone-900 dark:text-stone-50">
+                ELEGANT INTERIOR WORKS
+            </div>
+<div class="hidden md:flex gap-12 items-center">
+<a class="font-['Epilogue'] uppercase tracking-widest text-[11px] font-bold text-stone-500 dark:text-stone-400 hover:text-[#ff5722] transition-colors duration-300" href="#">PORTFOLIO</a>
+<a class="font-['Epilogue'] uppercase tracking-widest text-[11px] font-bold text-[#b02f00] dark:text-[#ff5722] border-b border-[#b02f00] pb-1" href="#">STUDIO</a>
+<a class="font-['Epilogue'] uppercase tracking-widest text-[11px] font-bold text-stone-500 dark:text-stone-400 hover:text-[#ff5722] transition-colors duration-300" href="#">SERVICES</a>
+<a class="font-['Epilogue'] uppercase tracking-widest text-[11px] font-bold text-stone-500 dark:text-stone-400 hover:text-[#ff5722] transition-colors duration-300" href="#">JOURNAL</a>
+</div>
+<button class="font-['Epilogue'] uppercase tracking-widest text-[11px] font-bold bg-primary text-on-primary px-6 py-3 transition-opacity active:opacity-80">
+                INQUIRE
+            </button>
+</div>
+</nav>
+<main class="pt-32">
+<!-- Hero Section: Editorial Title -->
+<section class="px-8 mb-32">
+<div class="max-w-[1920px] mx-auto editorial-grid">
+<div class="col-span-12 md:col-span-10">
+<span class="font-label uppercase tracking-[0.2em] text-[10px] text-primary mb-4 block">OUR ETHOS</span>
+<h1 class="font-headline font-black text-6xl md:text-8xl tracking-tighter text-on-surface leading-[0.9] mb-12">
+                        Purity of Form.<br/>Honesty of Material.
+                    </h1>
+</div>
+<div class="col-span-12 md:col-start-7 md:col-span-5">
+<p class="text-lg text-secondary leading-relaxed font-light">
+                        Founded on the belief that spaces should be both felt and inhabited, ELEGANT INTERIOR WORKS operates at the intersection of architectural discipline and emotional resonance. We strip away the superfluous to reveal the inherent character of every site.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Asymmetric Gallery -->
+<section class="mb-48 px-8">
+<div class="max-w-[1920px] mx-auto editorial-grid gap-8">
+<div class="col-span-12 md:col-span-7 bg-surface-container h-[600px] overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Minimalist architectural interior with raw concrete walls, a single oak bench, and dramatic natural light casting sharp shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbAYvVXhbyo-9aIEzqoW4fi5KEVQEFKyNVci03S0HPntUMQX2FAUAYvupfMEU079gx5KbQh86ndxa6r-_LSVTxkqcGoI-vbWJ0SG6CjyP5lSXt0kzqzAp7ut-LRs1kkMoA7PeQqdazugaC3xZgRw31fDCliU1XY4rD-CURVV7CthJVwspoMrzEJm-Js5c1fMgrp2Zs3jzi9NMBHDHIAqLRnjGzYk_h_btr43kg4jxBpPsiYkcg5ZTkyP0jb63FVmDE1ewmlAQzeHs"/>
+</div>
+<div class="col-span-12 md:col-span-5 md:mt-32 bg-surface-container h-[450px] overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Close-up of high-end interior textures including travertine stone, brushed brass, and natural linen in a warm neutral palette" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDC-KSEYBWXC97rVD6eY-OpEuSbsLdogsMIUO1829-z8QtyOgjyaVEoGFW52lurpgmUhlSNxXxRISeStuj-dpa7hkxKXB46yt2cSH4TmUX2VS8x8cY6PGaE4EcewvJ54LbnbbJ8T29qbKFwk7fr3eTJspAv-kuV5TcRH6j68rAuJm5HXVzymZdpylnklgsRIxL8tlkayuwRcWrJLvOD2qgXNGIBrTpnsoP4Ccvlnsj5MszF2ghb734bNXSxdllZHPMhQ0yV0G7-2zM"/>
+</div>
+</div>
+</section>
+<!-- Team Section -->
+<section class="bg-surface-container-low py-32 px-8">
+<div class="max-w-[1920px] mx-auto">
+<div class="editorial-grid mb-24">
+<div class="col-span-12 md:col-span-4">
+<span class="font-label uppercase tracking-[0.2em] text-[10px] text-primary mb-4 block">THE PRACTICE</span>
+<h2 class="font-headline font-bold text-4xl tracking-tight text-on-surface">Visionaries behind the monolith.</h2>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-16">
+<!-- Member 1 -->
+<div class="group">
+<div class="bg-surface-dim aspect-monograph mb-8 overflow-hidden">
+<img class="w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0" data-alt="Professional portrait of Elena Moretti, a woman with sophisticated style in a black studio setting, high contrast lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgiq0R2eYOkMGK1_1itATo07giftEgaYYfAYs3l8D2hEyt8IqvbPoLaSNJk2wP4m-tjVS6axnGEILkwAR50Oq5EL7L6kP3dy4i5AzTuIDURZi3cdWzQxFI7jyEfy-qUiBRtbIXY6Y6utizild5PeyFMpkodIKYMrik1QLEWofxlwoLqSned8HYnE1WLIkTmcwhKDHGVPB8aJsnO4KewKWgPfvWNlIFP-cOUwkg-Sgi8-AP-BRYynGHNMuHjgeXEPIwctjLavHV9z4"/>
+</div>
+<h3 class="font-headline font-bold text-xl mb-1">Elena Moretti</h3>
+<p class="font-label uppercase tracking-widest text-[10px] text-stone-500">Principal Designer</p>
+</div>
+<!-- Member 2 -->
+<div class="group md:mt-12">
+<div class="bg-surface-dim aspect-monograph mb-8 overflow-hidden">
+<img class="w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0" data-alt="Professional portrait of Marcus Thorne, a man with glasses in a minimalist architectural office, thoughtful expression" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLYWs9fNWCgZmhkEzz3hg63d4iV7dPgw-_cJZvAZpITjkwG8hZNSlexkTDlw-d9p0fJzZpqltB1ENnbZK6FmcyUc5Qo3becvaAcgyxVST1MCysysZR20yB4jzT6JZpOYE0xFSSUnsJaeiQb88kpa98kuZRp8nNC2IJ6a-K29IcR6CPHFA5NCXxoGY8LhyT-IHxFJeRXwBsHDqlv2LW94xztZGdSHuFNNxqIjmTSl_A990yEd0P5a9ikDwhoj5hHJvyNm3JHEIFuwA"/>
+</div>
+<h3 class="font-headline font-bold text-xl mb-1">Marcus Thorne</h3>
+<p class="font-label uppercase tracking-widest text-[10px] text-stone-500">Lead Architect</p>
+</div>
+<!-- Member 3 -->
+<div class="group md:mt-24">
+<div class="bg-surface-dim aspect-monograph mb-8 overflow-hidden">
+<img class="w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0" data-alt="Professional portrait of Sophie Chen, a woman in a creative studio space with fabric and stone samples in the background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-s8zSooeMnkA42vy18pFKzXV7d7ia6z6vWr29mokghKtZ1COesnL3AimKbfSDFJmzhiWVtQOXlYATT-ZYZyhgIKa6WQZ4N2ZppH9NmEWeYsRdhGsYxmAPSr1GwEPnCLwYPZYvDGz2sLPtV7cijzIjlYxNiPzdU3GP_KkPQ15KE5uRSPpYsF0qeUwSSlRXh7r7OGS79lLU38EQPKVjqvzDyJYV5dEIcBtFIOAzvITVBTyzrP3jtzxXCOmx_NG1fQ_e5lRdCKAtCq0"/>
+</div>
+<h3 class="font-headline font-bold text-xl mb-1">Sophie Chen</h3>
+<p class="font-label uppercase tracking-widest text-[10px] text-stone-500">Director of Materials</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Global Reach Section -->
+<section class="py-48 px-8">
+<div class="max-w-[1920px] mx-auto editorial-grid items-center">
+<div class="col-span-12 md:col-span-5 mb-16 md:mb-0">
+<span class="font-label uppercase tracking-[0.2em] text-[10px] text-primary mb-4 block">GLOBAL REACH</span>
+<h2 class="font-headline font-black text-5xl tracking-tighter mb-12">A presence across the world's design capitals.</h2>
+<div class="space-y-8">
+<div class="border-b border-outline-variant/20 pb-4">
+<h4 class="font-headline font-bold text-lg mb-2">New York</h4>
+<p class="text-stone-500 text-sm">112 Hudson Street, Tribeca</p>
+</div>
+<div class="border-b border-outline-variant/20 pb-4">
+<h4 class="font-headline font-bold text-lg mb-2">Milan</h4>
+<p class="text-stone-500 text-sm">Via Monte Napoleone, 8</p>
+</div>
+<div class="border-b border-outline-variant/20 pb-4">
+<h4 class="font-headline font-bold text-lg mb-2">London</h4>
+<p class="text-stone-500 text-sm">24 Savile Row, Mayfair</p>
+</div>
+</div>
+</div>
+<div class="col-span-12 md:col-start-7 md:col-span-6">
+<div class="bg-surface-container-high h-[600px] relative overflow-hidden">
+<img class="w-full h-full object-cover mix-blend-multiply opacity-80" data-alt="Abstract aerial view of a modern city grid at dusk, capturing the structural rhythm of urban architecture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWKvWhrU0fv_KJAIiNchKzhlEA6wvsi9qKE0fA_7FfRBDRNWoucGOg4bGimhwbwA8AdEX4m64lannupCGLEzhOixl8termgzLrxG9HSbZklT8Gl9_KfNWlIPLHirs-UnxrIkG7rEm8aRk0iAbuYCOQUI_eCKu9-Z0qMyqHr2Zm2jndyaEJjx0iGyCNZel-aAcNM5uEaXxyDcp_9L8m2vqnCx4iscEOBa_4ykPjM1jvcskEY5V1Tzn8KURSvBi6DWi7pcajoIwrI90"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-high via-transparent to-transparent"></div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#f4f3f1] dark:bg-stone-900 grid grid-cols-12 gap-8 px-12 py-24 w-full">
+<div class="col-span-12 md:col-span-6">
+<div class="font-['Epilogue'] font-bold text-lg text-stone-900 dark:text-stone-100 mb-8">
+                ELEGANT INTERIOR WORKS
+            </div>
+<p class="font-['Epilogue'] text-[12px] tracking-tight text-stone-500 dark:text-stone-400 max-w-xs leading-relaxed">
+                Defining the future of luxury through architectural integrity and material honesty. Each project is a monograph of space and light.
+            </p>
+</div>
+<div class="col-span-12 md:col-span-3 flex flex-col gap-4">
+<h5 class="font-['Epilogue'] text-[12px] font-bold text-stone-900 dark:text-stone-100 mb-2">NAVIGATION</h5>
+<a class="font-['Epilogue'] text-[12px] tracking-tight text-stone-500 hover:text-[#ff5722] transition-colors" href="#">PORTFOLIO</a>
+<a class="font-['Epilogue'] text-[12px] tracking-tight text-stone-900 font-bold" href="#">STUDIO</a>
+<a class="font-['Epilogue'] text-[12px] tracking-tight text-stone-500 hover:text-[#ff5722] transition-colors" href="#">SERVICES</a>
+<a class="font-['Epilogue'] text-[12px] tracking-tight text-stone-500 hover:text-[#ff5722] transition-colors" href="#">JOURNAL</a>
+</div>
+<div class="col-span-12 md:col-span-3 flex flex-col gap-4">
+<h5 class="font-['Epilogue'] text-[12px] font-bold text-stone-900 dark:text-stone-100 mb-2">LEGAL</h5>
+<a class="font-['Epilogue'] text-[12px] tracking-tight text-stone-500 hover:text-[#ff5722] transition-colors" href="#">PRIVACY</a>
+<a class="font-['Epilogue'] text-[12px] tracking-tight text-stone-500 hover:text-[#ff5722] transition-colors" href="#">CONTACT</a>
+<p class="mt-8 font-['Epilogue'] text-[12px] tracking-tight text-stone-500">
+                © 2024 ELEGANT INTERIOR WORKS. ARCHITECTURAL INTEGRITY.
+            </p>
+</div>
+</footer>
+<!-- Widgets -->
+<!-- WhatsApp Floating Button -->
+<a class="fixed bottom-8 left-8 bg-[#25D366] text-white w-14 h-14 flex items-center justify-center shadow-2xl z-50 transition-transform hover:scale-110 active:scale-95" href="#">
+<svg class="w-8 h-8 fill-current" viewbox="0 0 24 24">
+<path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-4.821 4.991c-1.597 0-3.159-.43-4.515-1.247l-.325-.193-3.372.884.899-3.287-.211-.336c-.896-1.425-1.371-3.074-1.371-4.764 0-4.887 3.978-8.865 8.867-8.865 2.367 0 4.59.923 6.262 2.597 1.674 1.672 2.596 3.896 2.596 6.264 0 4.89-3.977 8.867-8.867 8.867m8.868-18.121C18.927 1.121 15.65 0 12.15 0 5.462 0 .017 5.446.017 12.138c0 2.138.558 4.225 1.617 6.059L0 24l5.961-1.564c1.775.967 3.774 1.478 5.803 1.478 6.688 0 12.132-5.444 12.132-12.138 0-3.242-1.262-6.289-3.551-8.579z"></path>
+</svg>
+</a>
+<!-- AI Chatbot Widget -->
+<div class="fixed bottom-8 right-8 z-50">
+<button class="bg-primary text-white w-14 h-14 flex items-center justify-center shadow-2xl transition-all hover:bg-primary-container">
+<span class="material-symbols-outlined" data-icon="smart_toy">smart_toy</span>
+</button>
+<div class="hidden absolute bottom-20 right-0 w-80 bg-white shadow-[0_35px_60px_-15px_rgba(0,0,0,0.1)] p-6">
+<div class="flex items-center gap-3 border-b border-surface-container pb-4 mb-4">
+<div class="w-8 h-8 bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-sm" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<div>
+<h6 class="font-headline font-bold text-xs">EIW Assistant</h6>
+<p class="text-[10px] text-stone-400">Online | AI Concierge</p>
+</div>
+</div>
+<div class="space-y-4 mb-6 h-48 overflow-y-auto">
+<div class="bg-surface-container-low p-3 text-xs leading-relaxed">
+                    Hello. I am here to assist with your inquiry about ELEGANT INTERIOR WORKS studio operations.
+                </div>
+</div>
+<input class="w-full border-b border-surface-dim bg-transparent py-2 text-xs focus:outline-none focus:border-primary transition-colors" placeholder="Inquire about our process..." type="text"/>
+</div>
+</div>
+</body></html>

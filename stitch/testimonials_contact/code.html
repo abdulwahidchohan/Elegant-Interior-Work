@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed": "#ffdbd1",
+                    "surface-tint": "#b02f00",
+                    "on-tertiary-fixed": "#1b1c18",
+                    "primary-container": "#ff5722",
+                    "surface-dim": "#dadad8",
+                    "outline-variant": "#e4beb4",
+                    "on-primary-fixed-variant": "#862200",
+                    "on-error": "#ffffff",
+                    "on-background": "#1a1c1b",
+                    "surface-container-highest": "#e3e2e0",
+                    "inverse-primary": "#ffb5a0",
+                    "surface-variant": "#e3e2e0",
+                    "on-secondary-container": "#646560",
+                    "on-secondary": "#ffffff",
+                    "on-primary-fixed": "#3b0900",
+                    "on-primary": "#ffffff",
+                    "tertiary-fixed-dim": "#c8c6c0",
+                    "on-tertiary-container": "#2a2a26",
+                    "secondary-container": "#e4e3dd",
+                    "secondary-fixed": "#e4e3dd",
+                    "on-tertiary": "#ffffff",
+                    "surface-container": "#efeeec",
+                    "outline": "#907067",
+                    "on-surface-variant": "#5b4039",
+                    "surface-container-low": "#f4f3f1",
+                    "surface-container-high": "#e9e8e6",
+                    "on-secondary-fixed": "#1b1c19",
+                    "secondary": "#5e5f5a",
+                    "primary-fixed-dim": "#ffb5a0",
+                    "tertiary": "#5f5f59",
+                    "on-surface": "#1a1c1b",
+                    "inverse-on-surface": "#f1f1ef",
+                    "inverse-surface": "#2f3130",
+                    "surface-bright": "#faf9f7",
+                    "secondary-fixed-dim": "#c7c7c1",
+                    "surface": "#faf9f7",
+                    "error": "#ba1a1a",
+                    "primary": "#b02f00",
+                    "on-secondary-fixed-variant": "#464743",
+                    "on-primary-container": "#541200",
+                    "surface-container-lowest": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "error-container": "#ffdad6",
+                    "tertiary-fixed": "#e4e2db",
+                    "tertiary-container": "#92918b",
+                    "on-tertiary-fixed-variant": "#474742",
+                    "background": "#faf9f7"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0px",
+                    "lg": "0px",
+                    "xl": "0px",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Epilogue"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .editorial-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+        }
+        body {
+            font-family: 'Manrope', sans-serif;
+            background-color: #faf9f7;
+            color: #1a1c1b;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-primary-container selection:text-white">
+<!-- TopNavBar -->
+<header class="docked full-width top-0 z-50 bg-[#faf9f7] dark:bg-stone-950 no-border bg-shift">
+<nav class="flex justify-between items-center w-full px-8 py-6 max-w-[1920px] mx-auto">
+<div class="font-['Epilogue'] font-black tracking-tighter text-xl text-stone-900 dark:text-stone-50">
+                ELEGANT INTERIOR WORKS
+            </div>
+<div class="hidden md:flex items-center space-x-12">
+<a class="font-['Epilogue'] uppercase tracking-widest text-[11px] font-bold text-stone-500 dark:text-stone-400 hover:text-[#ff5722] transition-colors duration-300" href="#">PORTFOLIO</a>
+<a class="font-['Epilogue'] uppercase tracking-widest text-[11px] font-bold text-stone-500 dark:text-stone-400 hover:text-[#ff5722] transition-colors duration-300" href="#">STUDIO</a>
+<a class="font-['Epilogue'] uppercase tracking-widest text-[11px] font-bold text-stone-500 dark:text-stone-400 hover:text-[#ff5722] transition-colors duration-300" href="#">SERVICES</a>
+<a class="font-['Epilogue'] uppercase tracking-widest text-[11px] font-bold text-stone-500 dark:text-stone-400 hover:text-[#ff5722] transition-colors duration-300" href="#">JOURNAL</a>
+<button class="font-['Epilogue'] uppercase tracking-widest text-[11px] font-bold text-[#b02f00] dark:text-[#ff5722] border-b border-[#b02f00] pb-1 hover:text-[#ff5722] transition-colors duration-300">INQUIRE</button>
+</div>
+<div class="md:hidden">
+<span class="material-symbols-outlined text-stone-900">menu</span>
+</div>
+</nav>
+</header>
+<main class="w-full">
+<!-- Hero Section: Client Voices -->
+<section class="editorial-grid min-h-[716px] items-center px-8 md:px-24 py-20 bg-surface">
+<div class="col-span-12 md:col-span-8">
+<p class="font-label text-[0.6875rem] uppercase tracking-[0.2em] text-primary mb-8">CLIENT VOICES</p>
+<h1 class="font-headline text-5xl md:text-7xl lg:text-8xl font-black tracking-tight leading-[0.9] text-on-surface mb-12">
+                    "THEIR ATTENTION TO MATERIAL INTEGRITY TRANSFORMED OUR SPACE INTO A LIVING MONOGRAPH."
+                </h1>
+<div class="flex items-center gap-6">
+<div class="w-16 h-[1px] bg-outline-variant"></div>
+<div>
+<p class="font-headline font-bold text-lg">MARCUS &amp; ELENA VANCE</p>
+<p class="font-label text-xs uppercase tracking-widest text-secondary">PRIVATE RESIDENCE, ZURICH</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Main Split Content: Form and Secondary Testimonials -->
+<section class="editorial-grid bg-surface-container-low min-h-screen">
+<!-- Left: Contact Form -->
+<div class="col-span-12 lg:col-span-7 bg-surface-container-lowest p-8 md:p-24 flex flex-col justify-center">
+<div class="max-w-2xl">
+<h2 class="font-headline text-4xl md:text-5xl font-black tracking-tighter mb-4 text-on-surface">START YOUR PROJECT</h2>
+<p class="font-body text-secondary mb-16 leading-relaxed max-w-md">
+                        We accept a limited number of commissions annually to ensure architectural excellence and meticulous execution.
+                    </p>
+<form class="space-y-12">
+<div class="group relative">
+<label class="font-label text-[0.6875rem] uppercase tracking-widest text-secondary block mb-2 group-focus-within:text-primary transition-colors">NAME</label>
+<input class="w-full bg-surface-variant/30 border-t-0 border-l-0 border-r-0 border-b border-outline-variant focus:border-primary focus:ring-0 px-0 py-4 transition-all placeholder:text-stone-400 font-body" placeholder="Johnathan Doe" type="text"/>
+</div>
+<div class="group relative">
+<label class="font-label text-[0.6875rem] uppercase tracking-widest text-secondary block mb-2 group-focus-within:text-primary transition-colors">EMAIL ADDRESS</label>
+<input class="w-full bg-surface-variant/30 border-t-0 border-l-0 border-r-0 border-b border-outline-variant focus:border-primary focus:ring-0 px-0 py-4 transition-all placeholder:text-stone-400 font-body" placeholder="hello@studio.com" type="email"/>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<div class="group relative">
+<label class="font-label text-[0.6875rem] uppercase tracking-widest text-secondary block mb-2 group-focus-within:text-primary transition-colors">PROJECT TYPE</label>
+<select class="w-full bg-surface-variant/30 border-t-0 border-l-0 border-r-0 border-b border-outline-variant focus:border-primary focus:ring-0 px-0 py-4 transition-all font-body appearance-none">
+<option>RESIDENTIAL</option>
+<option>COMMERCIAL</option>
+<option>HOSPITALITY</option>
+<option>CONSULTATION</option>
+</select>
+</div>
+<div class="group relative">
+<label class="font-label text-[0.6875rem] uppercase tracking-widest text-secondary block mb-2 group-focus-within:text-primary transition-colors">TIMELINE</label>
+<select class="w-full bg-surface-variant/30 border-t-0 border-l-0 border-r-0 border-b border-outline-variant focus:border-primary focus:ring-0 px-0 py-4 transition-all font-body appearance-none">
+<option>IMMEDIATE</option>
+<option>3-6 MONTHS</option>
+<option>6-12 MONTHS</option>
+<option>FUTURE PLANNING</option>
+</select>
+</div>
+</div>
+<div class="group relative">
+<label class="font-label text-[0.6875rem] uppercase tracking-widest text-secondary block mb-2 group-focus-within:text-primary transition-colors">PROJECT DETAILS</label>
+<textarea class="w-full bg-surface-variant/30 border-t-0 border-l-0 border-r-0 border-b border-outline-variant focus:border-primary focus:ring-0 px-0 py-4 transition-all placeholder:text-stone-400 font-body resize-none" placeholder="Briefly describe your vision..." rows="4"></textarea>
+</div>
+<button class="bg-primary text-white font-headline font-bold uppercase tracking-widest text-xs px-12 py-6 hover:bg-primary-container transition-all duration-300 w-full md:w-auto" type="submit">
+                            SUBMIT INQUIRY
+                        </button>
+</form>
+</div>
+</div>
+<!-- Right: Secondary Testimonials & Imagery -->
+<div class="col-span-12 lg:col-span-5 p-8 md:p-20 flex flex-col justify-between space-y-24">
+<div class="relative group aspect-[4/5] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="minimalist architectural interior with natural light casting long shadows on light stone walls and dark wooden furniture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAey2CEac5RkSr1BVBY-nmf-F-ztpcZ9IIMom_Kw6PxDhaAlRgnqg_9xGtNqxR9sNPkYWgdsQUlqubrQr8oL-nBXrC5KI9xqEACx43SCGexyG5Ge41auq4tN7CxgjF05nNv2XdFHPPiuHlDdLttJ9bWHOG4bYaFBv1C-1j4NSztJeXDMisd8txag4VGS1AAw79CKIappzKhoTk00FWcrAfiqZ22IrI-hUuhdP6lsH8pN_mrbdnBMrReZlp8rGcSwM--gYlHEVfYbRM"/>
+</div>
+<div class="space-y-16">
+<div class="border-l border-outline-variant pl-8 py-2">
+<p class="font-body text-lg italic text-on-surface mb-6 leading-relaxed">
+                            "Elegant Interior Works doesn't just design rooms; they curate atmospheres. Every corner of our hotel now speaks of silent luxury."
+                        </p>
+<p class="font-label text-[0.6875rem] uppercase tracking-widest font-bold">SOFIA CHEN, DIRECTOR AT LUMINARA</p>
+</div>
+<div class="border-l border-outline-variant pl-8 py-2">
+<p class="font-body text-lg italic text-on-surface mb-6 leading-relaxed">
+                            "A seamless process from the first sketch to the final installation. Their technical precision is unmatched in the industry."
+                        </p>
+<p class="font-label text-[0.6875rem] uppercase tracking-widest font-bold">DAVID KORDA, KORDA DEVELOPMENTS</p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<img class="w-full aspect-square object-cover" data-alt="detail shot of a textured linen curtain and a polished concrete floor in a modern sunlit room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLXHbaU3V906YXBzaTGsS_9MBOkI85PEZZ-jm4X78RjdvTo9j7xT3tyahZoSORoSSZJ2jfO8iK-i-WgQzNhvYMscH1wfIteAtrsFvqLfJcVp74pXwO6J-L7lChDw58Ou1Ao-OlDgHHYbhf2nNtFPLNN9qjmKm2EGgIaEIoCmXlR5pNnEiz1tEaKp3b1OTCUYP3py25_JgKZOn1Fx6m--4wbVOBMeEZzRyIZLQvfal7-7XkO2bjno7pWqG_rbCFd5u7wYvhwof6MSw"/>
+<img class="w-full aspect-square object-cover" data-alt="close up of a designer chair made of dark wood and black leather against a white plaster wall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVxnz8M1tWSUUP8O2fJXzkwWhYwNTcs6rZJZnvC-8PQTiCs6OwlwrjVUKrcFC7PdN5fUX7LhS1eIyJloObnSRvtQzuEoD-dS3DVMEsGDz5yVY2DXH7SjuxALXuXfnZ2B8owOHgQeS4kq_vlnaONhtmmU6_XiW7p9ZC79u5Z9c_8TJHw7NE5uwaslRYF0MRbS_W69m6qLKmHmH9Dw6DyfD04iHtsLg31aXUQypJ-9ZaIUReRSn79OW-Jg2a8q9dEUU3877ecyFaQ8M"/>
+</div>
+</div>
+</section>
+<!-- Newsletter / Footer Kicker -->
+<section class="py-32 px-8 text-center bg-surface border-t border-outline-variant/10">
+<h3 class="font-headline text-3xl font-black tracking-tighter mb-8">JOIN OUR JOURNAL</h3>
+<div class="max-w-md mx-auto flex">
+<input class="flex-grow bg-transparent border-b border-outline-variant focus:border-primary focus:ring-0 px-0 py-4 font-label text-[10px] tracking-widest" placeholder="EMAIL ADDRESS" type="email"/>
+<button class="font-label text-[10px] tracking-widest font-bold text-primary ml-4 border-b border-primary">SUBSCRIBE</button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full 0px-radius bg-[#f4f3f1] dark:bg-stone-900 tonal-shift-separation">
+<div class="grid grid-cols-12 gap-8 px-12 py-24 w-full">
+<div class="col-span-12 md:col-span-4">
+<div class="font-['Epilogue'] font-bold text-lg text-stone-900 dark:text-stone-100 mb-6">
+                    ELEGANT INTERIOR WORKS.
+                </div>
+<p class="font-['Epilogue'] text-[12px] tracking-tight text-stone-500 max-w-xs">
+                    Curating architectural spaces that balance form, function, and permanence since 2012.
+                </p>
+</div>
+<div class="col-span-6 md:col-span-2">
+<h4 class="font-['Epilogue'] text-[12px] tracking-widest font-bold text-stone-900 dark:text-stone-100 mb-6 uppercase">NAVIGATION</h4>
+<ul class="space-y-4">
+<li><a class="font-['Epilogue'] text-[12px] tracking-tight text-stone-500 hover:text-[#ff5722] transition-colors" href="#">PORTFOLIO</a></li>
+<li><a class="font-['Epilogue'] text-[12px] tracking-tight text-stone-500 hover:text-[#ff5722] transition-colors" href="#">STUDIO</a></li>
+<li><a class="font-['Epilogue'] text-[12px] tracking-tight text-stone-500 hover:text-[#ff5722] transition-colors" href="#">SERVICES</a></li>
+<li><a class="font-['Epilogue'] text-[12px] tracking-tight text-stone-500 hover:text-[#ff5722] transition-colors" href="#">JOURNAL</a></li>
+</ul>
+</div>
+<div class="col-span-6 md:col-span-2">
+<h4 class="font-['Epilogue'] text-[12px] tracking-widest font-bold text-stone-900 dark:text-stone-100 mb-6 uppercase">LEGAL</h4>
+<ul class="space-y-4">
+<li><a class="font-['Epilogue'] text-[12px] tracking-tight text-stone-500 hover:text-[#ff5722] transition-colors" href="#">PRIVACY</a></li>
+<li><a class="font-['Epilogue'] text-[12px] tracking-tight text-stone-500 hover:text-[#ff5722] transition-colors" href="#">CONTACT</a></li>
+</ul>
+</div>
+<div class="col-span-12 md:col-span-4">
+<h4 class="font-['Epilogue'] text-[12px] tracking-widest font-bold text-stone-900 dark:text-stone-100 mb-6 uppercase">LOCATION</h4>
+<p class="font-['Epilogue'] text-[12px] tracking-tight text-stone-500">
+                    STUDIO 402, ARCHITECTURAL PLAZA<br/>
+                    627 KENSINGTON GARDENS, LONDON
+                </p>
+</div>
+<div class="col-span-12 border-t border-stone-200 dark:border-stone-800 pt-12">
+<p class="font-['Epilogue'] text-[12px] tracking-tight text-stone-500">
+                    © 2024 ELEGANT INTERIOR WORKS. ARCHITECTURAL INTEGRITY.
+                </p>
+</div>
+</div>
+</footer>
+<!-- Floating Actions -->
+<div class="fixed bottom-8 right-8 flex flex-col items-end gap-4 z-[100]">
+<!-- AI Chat Widget -->
+<div class="bg-surface-container-lowest shadow-[0_40px_60px_-15px_rgba(26,28,27,0.06)] p-4 flex items-center gap-4 group cursor-pointer transition-all hover:pr-8">
+<div class="w-10 h-10 bg-on-surface flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-[18px]">neurology</span>
+</div>
+<div class="hidden md:block">
+<p class="font-label text-[10px] tracking-widest font-bold text-on-surface">ASSISTANT</p>
+<p class="text-[10px] text-secondary">HOW CAN WE HELP?</p>
+</div>
+</div>
+<!-- WhatsApp Button -->
+<a class="bg-primary text-white p-5 flex items-center justify-center shadow-[0_40px_60px_-15px_rgba(176,47,0,0.2)] hover:bg-primary-container transition-colors" href="https://wa.me/123456789">
+<span class="material-symbols-outlined text-2xl">chat</span>
+</a>
+</div>
+</body></html>

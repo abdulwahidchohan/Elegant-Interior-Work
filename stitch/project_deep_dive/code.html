@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;700;900&amp;family=Manrope:wght@300;400;500;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed": "#ffdbd1",
+                    "surface-tint": "#b02f00",
+                    "on-tertiary-fixed": "#1b1c18",
+                    "primary-container": "#ff5722",
+                    "surface-dim": "#dadad8",
+                    "outline-variant": "#e4beb4",
+                    "on-primary-fixed-variant": "#862200",
+                    "on-error": "#ffffff",
+                    "on-background": "#1a1c1b",
+                    "surface-container-highest": "#e3e2e0",
+                    "inverse-primary": "#ffb5a0",
+                    "surface-variant": "#e3e2e0",
+                    "on-secondary-container": "#646560",
+                    "on-secondary": "#ffffff",
+                    "on-primary-fixed": "#3b0900",
+                    "on-primary": "#ffffff",
+                    "tertiary-fixed-dim": "#c8c6c0",
+                    "on-tertiary-container": "#2a2a26",
+                    "secondary-container": "#e4e3dd",
+                    "secondary-fixed": "#e4e3dd",
+                    "on-tertiary": "#ffffff",
+                    "surface-container": "#efeeec",
+                    "outline": "#907067",
+                    "on-surface-variant": "#5b4039",
+                    "surface-container-low": "#f4f3f1",
+                    "surface-container-high": "#e9e8e6",
+                    "on-secondary-fixed": "#1b1c19",
+                    "secondary": "#5e5f5a",
+                    "primary-fixed-dim": "#ffb5a0",
+                    "tertiary": "#5f5f59",
+                    "on-surface": "#1a1c1b",
+                    "inverse-on-surface": "#f1f1ef",
+                    "inverse-surface": "#2f3130",
+                    "surface-bright": "#faf9f7",
+                    "secondary-fixed-dim": "#c7c7c1",
+                    "surface": "#faf9f7",
+                    "error": "#ba1a1a",
+                    "primary": "#b02f00",
+                    "on-secondary-fixed-variant": "#464743",
+                    "on-primary-container": "#541200",
+                    "surface-container-lowest": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "error-container": "#ffdad6",
+                    "tertiary-fixed": "#e4e2db",
+                    "tertiary-container": "#92918b",
+                    "on-tertiary-fixed-variant": "#474742",
+                    "background": "#faf9f7"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0px",
+                    "lg": "0px",
+                    "xl": "0px",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Epilogue"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            backdrop-filter: blur(20px);
+            background-color: rgba(250, 249, 247, 0.8);
+        }
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(26, 28, 27, 0.4), rgba(26, 28, 27, 0.1));
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-white">
+<!-- Header Navigation -->
+<header class="fixed top-0 left-0 right-0 z-50 glass-nav">
+<nav class="flex justify-between items-center w-full px-8 py-6 max-w-[1920px] mx-auto">
+<div class="font-headline font-black tracking-tighter text-xl text-stone-900">ELEGANT INTERIOR WORKS</div>
+<div class="hidden md:flex gap-12">
+<a class="font-headline uppercase tracking-widest text-[11px] font-bold text-primary border-b border-primary pb-1 transition-colors duration-300" href="#">PORTFOLIO</a>
+<a class="font-headline uppercase tracking-widest text-[11px] font-bold text-stone-500 hover:text-[#ff5722] transition-colors duration-300" href="#">STUDIO</a>
+<a class="font-headline uppercase tracking-widest text-[11px] font-bold text-stone-500 hover:text-[#ff5722] transition-colors duration-300" href="#">SERVICES</a>
+<a class="font-headline uppercase tracking-widest text-[11px] font-bold text-stone-500 hover:text-[#ff5722] transition-colors duration-300" href="#">JOURNAL</a>
+</div>
+<button class="font-headline uppercase tracking-widest text-[11px] font-bold text-white bg-primary px-6 py-3 hover:opacity-80 transition-all">INQUIRE</button>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative h-screen w-full overflow-hidden">
+<img alt="The Glass Pavilion" class="absolute inset-0 w-full h-full object-cover" data-alt="ultra-modern glass pavilion house at twilight with glowing interior lights, surrounded by minimalist landscaping and reflecting pools" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXeMxm8cG-G4OejmgOj0iKN9ij2syYa5z3hHUAsiy7ox6aQReBEwCmxtja5wB8Bvs1pIEeszlJD3z2HdOeKeMXqkTRjZ7Ggn3vEl9W2dr4dJFU09hfrr0rJiijQm4HRy_1UnBIVWPEZB2rwkobjZbEVL6-H4SV6UPqI1UZk00XFd60a69hiFaxzWdsf_UNPxE1_9rTA8C5TsZAtQtfeLJYGIXIhv2umnhUhhd04ZsE2hWp8oHqg1ZuuuA0C00q-e9p0G0v9XNkNdg"/>
+<div class="absolute inset-0 hero-gradient"></div>
+<div class="absolute bottom-0 left-0 w-full p-8 md:p-16 flex flex-col md:flex-row justify-between items-end gap-8">
+<div class="max-w-4xl">
+<span class="font-label text-sm uppercase tracking-[0.2em] text-white/80 mb-4 block">Residential Architecture</span>
+<h1 class="font-headline text-6xl md:text-8xl lg:text-9xl text-white font-black tracking-tighter leading-none">The Glass Pavilion</h1>
+</div>
+<div class="flex flex-col gap-2 text-white border-l border-white/20 pl-8 pb-2">
+<div class="flex flex-col">
+<span class="font-label text-[10px] uppercase tracking-widest opacity-60">Year</span>
+<span class="font-headline font-bold text-lg">2023</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label text-[10px] uppercase tracking-widest opacity-60">Client</span>
+<span class="font-headline font-bold text-lg">Private Residence</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label text-[10px] uppercase tracking-widest opacity-60">Location</span>
+<span class="font-headline font-bold text-lg">Lake Como, Italy</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Editorial Content: Vision -->
+<section class="py-24 md:py-48 px-8 md:px-16 max-w-[1440px] mx-auto grid grid-cols-12 gap-y-16 md:gap-x-12 items-start">
+<div class="col-span-12 md:col-span-5">
+<span class="font-label text-xs uppercase tracking-[0.3em] text-primary font-bold mb-6 block">01 / Concept</span>
+<h2 class="font-headline text-4xl md:text-5xl font-bold tracking-tight mb-8 leading-tight">Dissolving the boundary between interior and environment.</h2>
+<p class="text-stone-600 leading-relaxed text-lg mb-8">
+                    The Glass Pavilion is a masterclass in structural transparency. Designed to sit lightly upon the sloping terrain of Lake Como, the residence utilizes a cantilevered steel frame that allows for floor-to-ceiling glass envelopes on all four elevations.
+                </p>
+<div class="h-[1px] w-24 bg-primary mb-8"></div>
+<p class="text-stone-500 font-light leading-relaxed">
+                    Every element was curated to vanish. From the recessed tracks of the sliding glass walls to the monolithic stone floors that extend seamlessly onto the exterior terraces, the home is a singular volume of light.
+                </p>
+</div>
+<div class="col-span-12 md:col-span-6 md:col-start-7">
+<div class="aspect-[4/5] bg-surface-container overflow-hidden">
+<img alt="Interior Detail" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="minimalist living room with floor-to-ceiling glass walls, sleek leather furniture, and a polished concrete floor reflecting natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgjwV0tS1c-MjA55mVRjd7z4-T5aD0Ps71CqhOUYk1ba29l62NJcOnA93p_Lztlz0RXSNLXoG324g3SHw5qktsLyrZk2frArUlQyW1PPvQgVF9llj28pGIzGPFORmrCMJdCFvXqSIxMdvSgEIAKLNH6qlsRuRO05kfo4WkHwd4exbN8sZesKl65NLx4ZpQdw3iogsC1QPZBvAJSA7EfnyJ4yr549ZAFoc--n4D3iCqGExkGzk9_WDhB3qPjdKrIWgxCSEfQRdC5Fw"/>
+</div>
+<p class="font-label text-[10px] uppercase tracking-widest mt-4 text-stone-400">Fig 1.2 — The Morning Gallery, South Elevation</p>
+</div>
+</section>
+<!-- Materials Grid -->
+<section class="bg-surface-container-low py-32">
+<div class="px-8 md:px-16 max-w-[1440px] mx-auto">
+<div class="mb-24 text-center">
+<span class="font-label text-xs uppercase tracking-[0.3em] text-primary font-bold mb-4 block">02 / Materiality</span>
+<h2 class="font-headline text-5xl font-bold tracking-tighter">Architectural Integrity</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Material 1 -->
+<div class="group">
+<div class="aspect-square bg-surface mb-6 overflow-hidden">
+<img alt="Travertine Stone" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="close-up texture of honed ivory travertine stone with subtle natural pits and veins under soft diffused lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBep9CjYGLMZFfGetVUTm-CgTWn1r6m6mHChIBk9iY_HnWJGI1gJu1VMyS5h-AtuLk-oIWXp1ScHYBOXULsZAGoglh1z_6QU1HSQ4uppwRIdqzWpubm4s55ms3n4ySOS6HQkxAyfkLogDRhE4OPQdDcvm_B-QNcaQ3410xaL3xhhnYKCXmYjyux3qRZfyIVnfnswF90c1ZvJl4JUWaz-NlpT_M56k_hapJ_aU2MnZglKfF98ZroV9sHxtxq3Ixm-rE01h3uTXgYTgs"/>
+</div>
+<h3 class="font-headline text-xl font-bold mb-2">Honed Travertine</h3>
+<p class="text-sm text-stone-500 leading-relaxed">Sourced from local quarries, the stone provides a thermal mass and a tactile counterpoint to the lightness of the glass structure.</p>
+</div>
+<!-- Material 2 -->
+<div class="group md:mt-12">
+<div class="aspect-square bg-surface mb-6 overflow-hidden">
+<img alt="Blackened Steel" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="detail of a blackened steel structural joint with a matte industrial finish and precise architectural edges" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGBvgGuZa320vkLD7Ktn5zg5s-BBOenNBZDtgO1I_A7nDLDIJ5uBeLl0ZmibHoEpH5kyYVkx4ujkR1Mh9rCmgihxF0ReGWKcTYbjisRY5n34grHVHfpY4bzP9RQHOXGZVGHEGfEM1CSHnbEwrDdsvKgz5PB8227LPxJ8AfVdXnewgX3gRnHBqgpiVXY0Zu05nqm9u1JvACui6o_AzkxMFYjY8GoFCR4-Zf07PUbVX2dZate2GPlvEMq1sTrssabxRm1-Q0BrVQNFs"/>
+</div>
+<h3 class="font-headline text-xl font-bold mb-2">Blackened Steel</h3>
+<p class="text-sm text-stone-500 leading-relaxed">The primary skeleton of the pavilion, treated with a bespoke oxidation process to achieve a velvet-matte obsidian finish.</p>
+</div>
+<!-- Material 3 -->
+<div class="group">
+<div class="aspect-square bg-surface mb-6 overflow-hidden">
+<img alt="Low-Iron Glass" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="edge detail of a thick pane of high-clarity low-iron glass showing transparency and minimal green tint" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJ9D5vxa0DKfidvxn97loNV7t0j4pDutX2e0xyd0YZ7axWAa9JMTT3k3aqX3Q2e7c0SyxdjFV7l4clcZj-7_aQ_ka4WqYrhuQe1fOhbvtabugul_PXcRFScibAehiKcGvDEGoSxZkp8o4MIdr_JgATHMmDFq23MMjuvjCMSSAxdBxpe_RvpZfN9T8R9ARGoq3HqVKqkkRpEI0bkxMKBE4rWNYwCVJSicaXNhWlmEYSZWsSJIFwVsbgwE6UP9TJYyYUadZ6bFDdaHg"/>
+</div>
+<h3 class="font-headline text-xl font-bold mb-2">Structural Glass</h3>
+<p class="text-sm text-stone-500 leading-relaxed">High-performance, low-iron glazing ensures maximum clarity and color neutrality for the surrounding alpine views.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Full Width Imagery -->
+<section class="h-[819px] w-full relative">
+<img alt="The Master Suite" class="w-full h-full object-cover" data-alt="luxury bedroom with minimal platform bed facing a large glass wall overlooking a foggy forest landscape at dawn" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJ8tC8w8Z_eW7bwQT03io3_Pqn2CDLlaa-YLTGBvkYNisRWILchwAtn-n1OK2BBIMmr4fRlbbK3rYfua6hNG_GrytgPMovJBx2j4-Hq5Fkgpy3jOJyCQ96ywV04A7f622Cf-SvhL0lTnahdLW0lK5Q0D0FpAbqMMpVylVA0MaBcRnMlBUDZgW53yrZPwH3TNPLLrWKJ9u0SeCyd9jJp9P9G66YvXHmQYGmnivGH8wocW-VK7Mrd1fh3ZemtEODtC49FjjtcSJP374"/>
+<div class="absolute inset-0 bg-black/20"></div>
+<div class="absolute inset-0 flex items-center justify-center p-8">
+<div class="max-w-2xl text-center text-white">
+<blockquote class="font-headline text-3xl md:text-4xl italic font-light leading-snug">
+                        "Architecture is the learned game, correct and magnificent, of forms assembled in the light."
+                    </blockquote>
+<cite class="font-label text-xs uppercase tracking-widest mt-6 block opacity-80">— Studio Philosophy</cite>
+</div>
+</div>
+</section>
+<!-- Technical Specification Section -->
+<section class="py-24 px-8 md:px-16 max-w-[1440px] mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12">
+<div class="md:col-span-4">
+<span class="font-label text-xs uppercase tracking-[0.3em] text-primary font-bold mb-6 block">03 / Details</span>
+<h2 class="font-headline text-4xl font-bold mb-8">Technical Essence</h2>
+</div>
+<div class="md:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-x-12 gap-y-16">
+<div class="border-t border-stone-200 pt-6">
+<span class="font-label text-[10px] uppercase text-stone-400 block mb-2">Area</span>
+<span class="font-headline text-lg font-bold">4,200 SQ FT</span>
+</div>
+<div class="border-t border-stone-200 pt-6">
+<span class="font-label text-[10px] uppercase text-stone-400 block mb-2">Framing</span>
+<span class="font-headline text-lg font-bold">Custom Steel Cantilever</span>
+</div>
+<div class="border-t border-stone-200 pt-6">
+<span class="font-label text-[10px] uppercase text-stone-400 block mb-2">Lighting Design</span>
+<span class="font-headline text-lg font-bold">Integrated Linear LED</span>
+</div>
+<div class="border-t border-stone-200 pt-6">
+<span class="font-label text-[10px] uppercase text-stone-400 block mb-2">Energy</span>
+<span class="font-headline text-lg font-bold">Geothermal HVAC</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#f4f3f1] dark:bg-stone-900 grid grid-cols-12 gap-8 px-12 py-24 w-full">
+<div class="col-span-12 md:col-span-4">
+<div class="font-['Epilogue'] font-bold text-lg text-stone-900 dark:text-stone-100 mb-6">ELEGANT INTERIOR WORKS</div>
+<p class="font-['Epilogue'] text-[12px] tracking-tight text-stone-500 leading-relaxed max-w-xs">
+                Creating architectural spaces that transcend utility to become emotional experiences.
+            </p>
+</div>
+<div class="col-span-6 md:col-span-2 flex flex-col gap-4">
+<h4 class="font-label text-[10px] uppercase tracking-widest text-stone-900 font-bold">NAVIGATE</h4>
+<a class="font-['Epilogue'] text-[12px] text-stone-500 hover:text-[#ff5722] transition-colors" href="#">PORTFOLIO</a>
+<a class="font-['Epilogue'] text-[12px] text-stone-500 hover:text-[#ff5722] transition-colors" href="#">STUDIO</a>
+<a class="font-['Epilogue'] text-[12px] text-stone-500 hover:text-[#ff5722] transition-colors" href="#">SERVICES</a>
+</div>
+<div class="col-span-6 md:col-span-2 flex flex-col gap-4">
+<h4 class="font-label text-[10px] uppercase tracking-widest text-stone-900 font-bold">LEGAL</h4>
+<a class="font-['Epilogue'] text-[12px] text-stone-500 hover:text-[#ff5722] transition-colors" href="#">PRIVACY</a>
+<a class="font-['Epilogue'] text-[12px] text-stone-500 hover:text-[#ff5722] transition-colors" href="#">CONTACT</a>
+</div>
+<div class="col-span-12 md:col-span-4">
+<h4 class="font-label text-[10px] uppercase tracking-widest text-stone-900 font-bold mb-4">NEWSLETTER</h4>
+<div class="flex border-b border-stone-300 pb-2">
+<input class="bg-transparent w-full font-body text-sm outline-none" placeholder="Email address" type="email"/>
+<button class="text-primary material-symbols-outlined">arrow_forward</button>
+</div>
+<p class="font-['Epilogue'] text-[10px] text-stone-400 mt-12 uppercase tracking-widest">© 2024 ELEGANT INTERIOR WORKS. ARCHITECTURAL INTEGRITY.</p>
+</div>
+</footer>
+<!-- Widgets -->
+<!-- Floating WhatsApp Button -->
+<a class="fixed bottom-8 left-8 z-[60] bg-[#25D366] text-white w-14 h-14 flex items-center justify-center shadow-xl hover:scale-110 transition-transform" href="https://wa.me/1234567890">
+<svg fill="currentColor" height="28" viewbox="0 0 24 24" width="28" xmlns="http://www.w3.org/2000/svg">
+<path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.246 2.248 3.484 5.232 3.484 8.412-.003 6.557-5.338 11.892-11.893 11.892-1.997-.001-3.951-.5-5.688-1.448l-6.309 1.656zm6.222-4.032c1.503.893 3.129 1.364 4.788 1.365 5.223 0 9.474-4.25 9.476-9.475.001-2.533-.985-4.915-2.778-6.708-1.793-1.793-4.173-2.779-6.706-2.779-5.225 0-9.476 4.25-9.479 9.475-.001 1.757.481 3.471 1.392 4.981l-1.011 3.693 3.791-.994z"></path>
+</svg>
+</a>
+<!-- AI Chatbot Widget -->
+<div class="fixed bottom-8 right-8 z-[60] group">
+<button class="bg-stone-900 text-white w-14 h-14 flex items-center justify-center shadow-xl hover:bg-primary transition-all">
+<span class="material-symbols-outlined">smart_toy</span>
+</button>
+<!-- Tooltip/Initial message -->
+<div class="absolute bottom-16 right-0 w-64 bg-white p-4 shadow-2xl opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none mb-2 border border-stone-100">
+<p class="font-label text-[10px] uppercase tracking-widest text-primary font-bold mb-2">Concierge AI</p>
+<p class="text-xs text-stone-600 leading-relaxed">Interested in a project like 'The Glass Pavilion'? Ask me anything about our process.</p>
+</div>
+</div>
+</body></html>

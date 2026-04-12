@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Journal | Elegant Interior Works",
@@ -7,32 +8,164 @@ export const metadata: Metadata = {
 
 export default function JournalPage() {
   return (
-    <div className="pt-[88px] min-h-screen bg-background text-foreground">
-      <div className="max-w-[1440px] mx-auto px-10 lg:px-20 py-24">
-        <div className="w-16 h-1 bg-primary mb-10" />
-        <h1 className="font-display font-bold text-5xl lg:text-[72px] leading-[1.1] tracking-tight mb-8">
-          The Journal.
-        </h1>
-        <p className="max-w-2xl font-body text-lg text-muted-foreground leading-relaxed mb-16">
-          Curated thoughts, case studies, and perspectives on the intersection of architecture, interior styling, and the psychology behind beautiful spaces.
-        </p>
-        
-        <div className="grid grid-cols-1 border-t border-border mt-12">
-          {[1, 2, 3].map((post) => (
-             <div key={post} className="py-12 border-b border-border flex flex-col md:flex-row gap-8 items-start hover:bg-surface transition-colors px-4 -mx-4 group">
-               <div className="w-32 flex-shrink-0">
-                 <p className="font-body text-xs font-bold uppercase tracking-widest text-primary">Oct {post * 10}, 2026</p>
-               </div>
-               <div className="flex-1">
-                 <h2 className="font-display text-3xl font-bold mb-4 group-hover:text-primary transition-colors">The evolution of light in modern minimalism</h2>
-                 <p className="font-body text-muted-foreground max-w-2xl">
-                   Discover how rigorous planning around natural and artificial light can entirely transform the presence of a room, adding volume without square footage.
-                 </p>
-               </div>
-             </div>
-          ))}
+    <div className="pt-24 pb-0 min-h-screen bg-background text-foreground">
+      {/* Featured Narrative Section */}
+      <section className="relative w-full h-[870px] overflow-hidden bg-surface">
+        <div className="absolute inset-0 z-0">
+          <img 
+            alt="Minimalist architectural living room" 
+            className="w-full h-full object-cover grayscale contrast-125 brightness-75" 
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKG36Pl0Vi6SxIZFYVpdSZ1aKFlGYgYezyrNrfj6acBH3moZdRnAv-Bf0nDI7E3PPOZqpSbahvfLzMR7d7rNsrDrg8YM0gd6ipxr-3jTkYJ1F8mdIhMlo3koKr7rHfmj0n4-PckqnHEDEMwrxMTwvRKUOvx4qgei9kTr6NkvH0cXql_yFq6GANyxqUvnZpbHp-1coanfDqQcjiE9affvYH9iizJGUvRgineizhWvg6WpGnuK0_36Q1eMkertUD0lze76YSIvUJyQM" 
+          />
+        </div>
+        <div className="relative z-10 h-full flex flex-col justify-end p-10 md:px-20 md:pb-16 max-w-[1440px] mx-auto text-white w-full">
+          <div className="md:w-2/3 lg:w-1/2">
+            <span className="font-body uppercase text-[10px] tracking-[0.2em] mb-4 block text-primary font-bold">
+              FEATURED NARRATIVE
+            </span>
+            <h1 className="font-display text-5xl md:text-7xl font-black tracking-[-0.04em] mb-6 leading-none">
+              THE PURITY OF VOID: REDEFINING SPACE IN MILAN
+            </h1>
+            <p className="font-body text-sm md:text-base text-gray-300 max-w-lg mb-8 leading-relaxed opacity-90">
+              An exploration of the latest residential project in Milan's historic district, where negative space becomes the primary material of design.
+            </p>
+            <Link 
+              href="#" 
+              className="inline-flex items-center gap-4 text-[11px] font-bold tracking-[0.2em] uppercase border-b border-white/20 pb-2 hover:border-primary transition-colors duration-300 font-body"
+            >
+              READ ARTICLE 
+              <span className="material-symbols-outlined text-[16px]">arrow_right_alt</span>
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Editorial Sub-Bar */}
+      <div className="bg-surface px-10 md:px-20 py-4 flex justify-between items-center overflow-x-auto no-scrollbar border-b border-border">
+        <div className="flex gap-8 whitespace-nowrap">
+          <a className="font-body text-[10px] tracking-widest font-bold text-primary" href="#">ALL POSTS</a>
+          <a className="font-body text-[10px] tracking-widest font-bold text-muted-foreground hover:text-primary transition-colors" href="#">STUDIO UPDATES</a>
+          <a className="font-body text-[10px] tracking-widest font-bold text-muted-foreground hover:text-primary transition-colors" href="#">DESIGN INSIGHTS</a>
+          <a className="font-body text-[10px] tracking-widest font-bold text-muted-foreground hover:text-primary transition-colors" href="#">ARCHITECTURAL THEORY</a>
+        </div>
+        <div className="hidden md:flex gap-4">
+          <button className="material-symbols-outlined text-muted-foreground text-lg">search</button>
         </div>
       </div>
+
+      {/* Article Grid */}
+      <main className="max-w-[1440px] mx-auto px-10 md:px-20 py-24">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-y-24 md:gap-x-12">
+          
+          {/* Large Secondary Card */}
+          <article className="md:col-span-7 flex flex-col gap-6">
+            <div className="relative aspect-[16/9] overflow-hidden">
+              <img 
+                alt="Interior detail" 
+                className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" 
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVX5SXR2zFHvTIoJFNv5woXtZtKpvAvqahKJFxywE-m_KWjW0Ivu0k3bJ6JQ2OUpHI3KKsaOA370LLrlHJvT62CYuFH-aRwgBmfX4IiHA_zofEEUv3KaE0DjmAVp0pjWuNl_BiTwJT6UvQ3OdU9HuQXXV9vO_IP9T1tAJuRBfSt1t3T9xRFNS73kJe3aofeBLblyd-sPlvITl0OJCot7Dl75ljRkb1JuoYt2zq0G-cS8wqIvxv73Vx_-mNLQUNvN813quCUaL1QuY" 
+              />
+            </div>
+            <div className="flex flex-col gap-4">
+              <span className="font-body text-[9px] tracking-widest text-primary font-black uppercase">Design Insights</span>
+              <h2 className="font-display text-3xl font-black tracking-tight leading-tight uppercase">Tactile Minimalism: The Return of the Handcrafted Edge</h2>
+              <p className="font-body text-sm text-muted-foreground leading-relaxed max-w-xl">
+                Why the future of ultra-modern interiors lies in the deliberate imperfection of human touch and organic materiality.
+              </p>
+              <time className="font-body text-[9px] text-muted-foreground/60 uppercase">March 14, 2026 — 6 Min Read</time>
+            </div>
+          </article>
+
+          {/* Sidebar Content */}
+          <div className="md:col-span-5 flex flex-col gap-16 md:pl-12">
+            <div className="bg-surface p-12">
+              <h3 className="font-display text-xs font-black tracking-[0.2em] uppercase mb-8 border-b border-border pb-4">Studio Updates</h3>
+              <div className="flex flex-col gap-8">
+                <a className="group block" href="#">
+                  <h4 className="font-display text-lg font-bold leading-tight group-hover:text-primary transition-colors">EIW Wins Architectural Review Award for Residential Innovation</h4>
+                  <time className="font-body text-[9px] font-bold text-muted-foreground/50 uppercase mt-2 block">Feb 28, 2026</time>
+                </a>
+                <a className="group block" href="#">
+                  <h4 className="font-display text-lg font-bold leading-tight group-hover:text-primary transition-colors">Expanding the Canvas: Our New London Atelier Now Open</h4>
+                  <time className="font-body text-[9px] font-bold text-muted-foreground/50 uppercase mt-2 block">Jan 15, 2026</time>
+                </a>
+              </div>
+            </div>
+            
+            <div className="flex flex-col gap-6">
+              <div className="aspect-square bg-[#121212] text-[#FDFCFA] p-12 flex flex-col justify-center text-center">
+                <span className="font-body text-[10px] tracking-widest mb-4">THE NEWSLETTER</span>
+                <h3 className="font-display text-2xl font-black mb-6 leading-tight">ARCHITECTURAL INTEGRITY IN YOUR INBOX.</h3>
+                <div className="flex flex-col gap-2">
+                  <input 
+                    className="bg-transparent border-b border-white/20 text-xs py-3 px-0 focus:border-primary outline-none focus:ring-0 text-center uppercase tracking-widest font-body" 
+                    placeholder="EMAIL ADDRESS" 
+                    type="email" 
+                  />
+                  <button className="bg-[#FDFCFA] text-[#121212] font-body text-[10px] font-black py-4 mt-4 tracking-widest uppercase hover:bg-primary hover:text-white transition-colors">
+                    SUBSCRIBE
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Asymmetric Row */}
+          <article className="md:col-span-4 flex flex-col gap-6 mt-12 md:mt-0">
+            <div className="aspect-[4/5] bg-surface overflow-hidden">
+              <img 
+                alt="Detail view" 
+                className="w-full h-full object-cover grayscale" 
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0PUHnMQEedBtxV9SxRCMMOovZdpxqbQO5kB0AaHf0gDxstuSwG0ReTnwNxBhi1UqB5jWb4jMRSk8CjgFzYop9NC1Lb6bkQh8XKlGqYaquSS7x6GCsjOO4A5ZJ4Rr8dSBVKW37JWh6-jQYkblB1scxSWCMXu7fC9ylb-KcqV2jjZqLfhL5R3nvraRWjtBfAOBArf3fH4oWiMT2eyGlh0q_FLcjfL9xNP1m3g3H5uojfu83CqV2c4tqkU4ZRATCzDqPlEFYNHzgdus" 
+              />
+            </div>
+            <div className="flex flex-col gap-3">
+              <span className="font-body text-[9px] tracking-widest text-primary font-bold uppercase">Theory</span>
+              <h2 className="font-display text-xl font-bold uppercase tracking-tight">The Psychology of Light</h2>
+              <time className="font-body text-[9px] text-muted-foreground/60 uppercase">Jan 10, 2026</time>
+            </div>
+          </article>
+          
+          <article className="md:col-span-4 flex flex-col gap-6 md:translate-y-24">
+            <div className="aspect-[4/5] bg-surface overflow-hidden">
+              <img 
+                alt="Kitchen interior" 
+                className="w-full h-full object-cover grayscale" 
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsBTosDBIBUfc0P-co-ll3s89q9wvbtHWXCeAns0KLBMj0_7_HHYWTV9j8hZP7W3Y0K1QMr3ZP-T5k9MjnhtHCVfotttFQ_PZ6_zqDMmx2zAP7tgfuP1Z8jj8tEafYYoQ0GJ9eEXB4UXKlgQ_i9V6__8vFO_d-1CH6__g78VwZ9RVVU5MdinvEQZLvekyvNnmUXf1GBnVVN8F0PpWyn6yMNiYmM1xzp0WQew0GbpAoBVFV5Jdr_4MOG5qyJ6esLP0WTfN64rP1Glc" 
+              />
+            </div>
+            <div className="flex flex-col gap-3">
+              <span className="font-body text-[9px] tracking-widest text-primary font-bold uppercase">Design Insights</span>
+              <h2 className="font-display text-xl font-bold uppercase tracking-tight">Monolithic Kitchens</h2>
+              <time className="font-body text-[9px] text-muted-foreground/60 uppercase">Dec 18, 2025</time>
+            </div>
+          </article>
+          
+          <article className="md:col-span-4 flex flex-col gap-6">
+            <div className="aspect-[4/5] bg-surface overflow-hidden">
+              <img 
+                alt="Modern bath" 
+                className="w-full h-full object-cover grayscale" 
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlX-qSntecyH_z5R5-MIBPHaDs6jkfLZXUpkL6n1WSPfdtpsSC-Aod8_yglNwSl4yDjDoXNZRLNceK_aNSfKmLi80l8KUAKGNUWQp0N73x_K03_yO7R1VZovR3kdP3Y-V2N4woHh6yGKbd09Lg4CqfUf_URXlD9rNgpADezEx-iNDDccvWrTPax8zcdCY2PsDWnY-dgzmif25Z75W4Vz9SCI5BETDDsVMQMU996vIdt9E5Ag3yEt0bSyJWr99GQKk4qKwitKy1W2U" 
+              />
+            </div>
+            <div className="flex flex-col gap-3">
+              <span className="font-body text-[9px] tracking-widest text-primary font-bold uppercase">Archive</span>
+              <h2 className="font-display text-xl font-bold uppercase tracking-tight">Materials of the Earth</h2>
+              <time className="font-body text-[9px] text-muted-foreground/60 uppercase">Nov 22, 2025</time>
+            </div>
+          </article>
+
+        </div>
+      </main>
+
+      {/* Load More Section */}
+      <section className="flex flex-col items-center py-24 border-t border-border mt-12 mb-[-1.5rem]">
+        <button className="group flex flex-col items-center gap-4">
+          <span className="font-body text-[10px] font-black tracking-[0.4em] uppercase group-hover:text-primary transition-colors">Load Older Stories</span>
+          <span className="material-symbols-outlined text-4xl group-hover:translate-y-2 transition-transform text-muted-foreground group-hover:text-primary mb-[-2rem]">keyboard_double_arrow_down</span>
+        </button>
+      </section>
     </div>
   );
 }
