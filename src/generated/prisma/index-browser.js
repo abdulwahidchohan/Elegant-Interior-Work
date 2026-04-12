@@ -159,6 +159,12 @@ exports.Prisma.TestimonialScalarFieldEnum = {
   createdAt: 'createdAt'
 };
 
+exports.Prisma.NewsletterSubscriberScalarFieldEnum = {
+  id: 'id',
+  email: 'email',
+  createdAt: 'createdAt'
+};
+
 exports.Prisma.SortOrder = {
   asc: 'asc',
   desc: 'desc'
@@ -178,7 +184,8 @@ exports.Prisma.NullsOrder = {
 exports.Prisma.ModelName = {
   Project: 'Project',
   Contact: 'Contact',
-  Testimonial: 'Testimonial'
+  Testimonial: 'Testimonial',
+  NewsletterSubscriber: 'NewsletterSubscriber'
 };
 
 /**

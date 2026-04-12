@@ -1,6 +1,8 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
 import { getPrismaClient } from "@/lib/prisma";
+import { Prisma } from "@/generated/prisma";
+import { checkRateLimit, getClientIp } from "@/lib/rate-limit";
 
 const newsletterPayloadSchema = z.object({
   email: z.string().trim().email().max(320),
@@ -8,6 +10,25 @@ const newsletterPayloadSchema = z.object({
 
 export async function POST(request: Request) {
   try {
+    const ip = getClientIp(request);
+    const limit = checkRateLimit({
+      key: `newsletter:${ip}`,
+      limit: 12,
+      windowMs: 60_000,
+    });
+
+    if (!limit.allowed) {
+      return NextResponse.json(
+        { error: "Too many requests. Please try again shortly." },
+        {
+          status: 429,
+          headers: {
+            "Retry-After": String(Math.ceil(limit.retryAfterMs / 1000)),
+          },
+        }
+      );
+    }
+
     const json = await request.json();
     const parsed = newsletterPayloadSchema.safeParse(json);
 
@@ -21,30 +42,28 @@ export async function POST(request: Request) {
     const { email } = parsed.data;
     const prisma = getPrismaClient();
 
-    const existing = await prisma.contact.findFirst({
-      where: {
-        email,
-        service: "newsletter",
-      },
-      select: {
-        id: true,
-      },
-    });
+    let alreadySubscribed = false;
 
-    if (!existing) {
-      await prisma.contact.create({
+    try {
+      await prisma.newsletterSubscriber.create({
         data: {
-          name: "Newsletter Subscriber",
           email,
-          service: "newsletter",
-          message: "Subscribed from footer newsletter form.",
         },
       });
+    } catch (error) {
+      if (
+        error instanceof Prisma.PrismaClientKnownRequestError &&
+        error.code === "P2002"
+      ) {
+        alreadySubscribed = true;
+      } else {
+        throw error;
+      }
     }
 
     return NextResponse.json(
-      { ok: true, alreadySubscribed: Boolean(existing) },
-      { status: 201 }
+      { ok: true, alreadySubscribed },
+      { status: alreadySubscribed ? 200 : 201 }
     );
   } catch (error) {
     console.error("Newsletter submission failed", error);

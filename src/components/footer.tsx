@@ -152,9 +152,9 @@ export function Footer() {
         <div className="flex flex-col sm:flex-row justify-between items-center pt-8 border-t border-border/30 gap-4 text-xs text-muted-foreground uppercase tracking-widest font-body">
           <p>© 2026 Elegant Interior Works. All Rights Reserved.</p>
           <div className="flex gap-5">
-            <a className="hover:text-primary transition-colors" href="#" target="_blank" rel="noopener noreferrer">Instagram</a>
-            <a className="hover:text-primary transition-colors" href="#" target="_blank" rel="noopener noreferrer">Pinterest</a>
-            <a className="hover:text-primary transition-colors" href="#" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a className="hover:text-primary transition-colors" href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a className="hover:text-primary transition-colors" href="https://pinterest.com" target="_blank" rel="noopener noreferrer">Pinterest</a>
+            <a className="hover:text-primary transition-colors" href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
           </div>
         </div>
       </div>

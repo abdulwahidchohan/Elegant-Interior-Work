@@ -4,6 +4,8 @@ import { motion } from "framer-motion";
 import { Mail, Phone, Camera, MessageCircle, Briefcase } from "lucide-react";
 
 export function ContactSidebar() {
+  const easing: [number, number, number, number] = [0.23, 1, 0.32, 1];
+
   const container = {
     hidden: { opacity: 0, x: -20 },
     show: {
@@ -11,7 +13,7 @@ export function ContactSidebar() {
       x: 0,
       transition: {
         staggerChildren: 0.1,
-        ease: [0.23, 1, 0.32, 1] as any,
+        ease: easing,
         duration: 0.8
       }
     }
@@ -22,7 +24,7 @@ export function ContactSidebar() {
     show: { 
       opacity: 1, 
       scale: 1,
-      transition: { ease: [0.23, 1, 0.32, 1] as any, duration: 0.6 }
+      transition: { ease: easing, duration: 0.6 }
     }
   };
 

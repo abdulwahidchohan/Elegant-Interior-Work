@@ -25,23 +25,26 @@ export function PortfolioPreview() {
               Recent Projects
             </h2>
           </motion.div>
-          <motion.a
-            href="/portfolio"
+          <motion.div
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="font-body text-sm font-semibold uppercase tracking-widest text-foreground hover:text-primary transition-colors flex items-center gap-2 group"
           >
-            View Portfolio
-            <motion.span
-              animate={{ x: [0, 5, 0] }}
-              transition={{ repeat: Infinity, duration: 1.5, ease: "easeInOut" }}
-              className="text-lg"
+            <Link
+              href="/portfolio"
+              className="font-body text-sm font-semibold uppercase tracking-widest text-foreground hover:text-primary transition-colors flex items-center gap-2 group"
             >
-              →
-            </motion.span>
-          </motion.a>
+              View Portfolio
+              <motion.span
+                animate={{ x: [0, 5, 0] }}
+                transition={{ repeat: Infinity, duration: 1.5, ease: "easeInOut" }}
+                className="text-lg"
+              >
+                →
+              </motion.span>
+            </Link>
+          </motion.div>
         </div>
       </div>
 

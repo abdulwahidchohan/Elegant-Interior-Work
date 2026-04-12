@@ -2,18 +2,17 @@ import { createGroq } from "@ai-sdk/groq";
 import { streamText, tool } from "ai";
 import { NextResponse } from "next/server";
 import { z } from "zod";
+import { checkRateLimit, getClientIp } from "@/lib/rate-limit";
 
 export const runtime = "edge";
 
+const chatMessageSchema = z.object({
+  role: z.enum(["system", "user", "assistant", "tool"]),
+  content: z.string().max(4000),
+});
+
 const chatPayloadSchema = z.object({
-  messages: z
-    .array(
-      z.object({
-        role: z.string(),
-        content: z.any(),
-      })
-    )
-    .min(1),
+  messages: z.array(chatMessageSchema).min(1).max(30),
 });
 
 const fetchMaterialCostSchema = z.object({
@@ -25,8 +24,8 @@ const fetchMaterialCostSchema = z.object({
 const fetchMaterialCostTool: any = tool({
   description: "Fetch the cost estimate for a specific interior design material",
   parameters: fetchMaterialCostSchema,
-  // @ts-ignore
-  execute: async (params: any) => {
+  // @ts-ignore - ai SDK typing mismatch for execute in current dependency set
+  execute: async (params: z.infer<typeof fetchMaterialCostSchema>) => {
     const basePrices: Record<string, Record<string, number>> = {
       marble: { standard: 15, premium: 35, luxury: 80 },
       hardwood: { standard: 8, premium: 18, luxury: 45 },
@@ -56,8 +55,8 @@ const calculateEstimateSchema = z.object({
 const calculateEstimateTool: any = tool({
   description: "Calculate a comprehensive interior design project estimate",
   parameters: calculateEstimateSchema,
-  // @ts-ignore
-  execute: async (params: any) => {
+  // @ts-ignore - ai SDK typing mismatch for execute in current dependency set
+  execute: async (params: z.infer<typeof calculateEstimateSchema>) => {
     const multipliers: Record<string, number> = { basic: 50, "mid-range": 120, luxury: 300 };
     const styleMultipliers: Record<string, number> = {
       minimalist: 0.9,
@@ -69,6 +68,7 @@ const calculateEstimateTool: any = tool({
     const baseRate = multipliers[params.budget] ?? 120;
     const styleMultiplier = styleMultipliers[params.style.toLowerCase()] ?? 1.0;
     const estimate = baseRate * params.squareFootage * styleMultiplier;
+
     return {
       roomType: params.roomType,
       squareFootage: params.squareFootage,
@@ -94,6 +94,25 @@ const calculateEstimateTool: any = tool({
 
 export async function POST(req: Request) {
   try {
+    const ip = getClientIp(req);
+    const limit = checkRateLimit({
+      key: `chat:${ip}`,
+      limit: 20,
+      windowMs: 60_000,
+    });
+
+    if (!limit.allowed) {
+      return NextResponse.json(
+        { error: "Too many chat requests. Please wait and try again." },
+        {
+          status: 429,
+          headers: {
+            "Retry-After": String(Math.ceil(limit.retryAfterMs / 1000)),
+          },
+        }
+      );
+    }
+
     const apiKey = process.env.GROQ_API_KEY;
     if (!apiKey) {
       return NextResponse.json(
@@ -116,24 +135,23 @@ export async function POST(req: Request) {
     const groq = createGroq({ apiKey });
 
     const result = await streamText({
-      model: groq("llama-3.3-70b-versatile") as any,
+      model: groq("llama-3.3-70b-versatile"),
       system: `You are an expert AI concierge for Elegant Interior Work, a luxury interior design studio. 
 You help clients explore design options, understand project costs, and book consultations.
 Be sophisticated, knowledgeable, and inspire confidence. Use the available tools to provide accurate cost estimates.
 When users ask about materials or project costs, use the fetchMaterialCost or calculateEstimate tools.`,
-      messages: payload.data.messages,
+      messages: payload.data.messages as any,
       tools: {
         fetchMaterialCost: fetchMaterialCostTool,
         calculateEstimate: calculateEstimateTool,
       },
-      maxSteps: 5,
-    } as any);
+    });
 
     return result.toTextStreamResponse();
   } catch (error) {
     console.error("Chat route failed", error);
     return NextResponse.json(
-      { error: "Unable to process chat request right now.", details: error instanceof Error ? error.message : String(error) },
+      { error: "Unable to process chat request right now." },
       { status: 500 }
     );
   }

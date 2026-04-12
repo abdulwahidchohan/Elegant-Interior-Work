@@ -6,7 +6,7 @@ import { pushToast } from "@/components/ui/toaster";
 const initialFormState = {
   name: "",
   email: "",
-  type: "RESIDENTIAL",
+  service: "RESIDENTIAL",
   timeline: "IMMEDIATE",
   message: "",
 };
@@ -20,10 +20,17 @@ export default function ContactPage() {
     setIsSubmitting(true);
 
     try {
+      const payload = {
+        name: formState.name,
+        email: formState.email,
+        service: formState.service,
+        message: `Timeline: ${formState.timeline}\n\n${formState.message}`,
+      };
+
       const response = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(formState),
+        body: JSON.stringify(payload),
       });
 
       if (!response.ok) {
@@ -109,8 +116,8 @@ export default function ContactPage() {
                     <select 
                       id="project-type"
                       aria-label="Project Type"
-                      value={formState.type}
-                      onChange={(e) => setFormState({ ...formState, type: e.target.value })}
+                      value={formState.service}
+                      onChange={(e) => setFormState({ ...formState, service: e.target.value })}
                       className="w-full bg-transparent border-t-0 border-l-0 border-r-0 border-b border-border focus:border-primary focus:ring-0 px-0 py-4 font-body font-bold outline-none transition-all appearance-none"
                     >
                       <option>RESIDENTIAL</option>

@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useCallback } from "react";
+import { useRef } from "react";
 import { useRouter } from "next/navigation";
 import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
@@ -29,20 +30,55 @@ interface ProjectModalProps {
 export function ProjectModal({ project }: ProjectModalProps) {
   const router = useRouter();
   const [showPanorama, setShowPanorama] = useState(false);
+  const dialogRef = useRef<HTMLDivElement>(null);
+  const closeButtonRef = useRef<HTMLButtonElement>(null);
+  const previousFocusedRef = useRef<HTMLElement | null>(null);
 
   const handleClose = useCallback(() => {
     router.back();
   }, [router]);
 
   useEffect(() => {
+    previousFocusedRef.current = document.activeElement as HTMLElement;
+    closeButtonRef.current?.focus();
+
     const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.key === "Escape") handleClose();
+      if (e.key === "Escape") {
+        handleClose();
+        return;
+      }
+
+      if (e.key !== "Tab" || !dialogRef.current) {
+        return;
+      }
+
+      const focusable = dialogRef.current.querySelectorAll<HTMLElement>(
+        'button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])'
+      );
+
+      if (focusable.length === 0) {
+        return;
+      }
+
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+
+      if (e.shiftKey && document.activeElement === first) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && document.activeElement === last) {
+        e.preventDefault();
+        first.focus();
+      }
     };
+
     document.addEventListener("keydown", handleKeyDown);
     document.body.style.overflow = "hidden";
+
     return () => {
       document.removeEventListener("keydown", handleKeyDown);
       document.body.style.overflow = "";
+      previousFocusedRef.current?.focus();
     };
   }, [handleClose]);
 
@@ -56,6 +92,7 @@ export function ProjectModal({ project }: ProjectModalProps) {
         onClick={(e) => e.target === e.currentTarget && handleClose()}
       >
         <motion.div
+          ref={dialogRef}
           initial={{ opacity: 0, scale: 0.9, y: 30 }}
           animate={{ opacity: 1, scale: 1, y: 0 }}
           exit={{ opacity: 0, scale: 0.9, y: 30 }}
@@ -63,9 +100,14 @@ export function ProjectModal({ project }: ProjectModalProps) {
             duration: 0.6,
             ease: [0.23, 1, 0.32, 1]
           }}
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="project-modal-title"
+          tabIndex={-1}
           className="relative w-full max-w-4xl max-h-[90vh] overflow-y-auto bg-background rounded-3xl"
         >
           <button
+            ref={closeButtonRef}
             onClick={handleClose}
             className="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-black/20 backdrop-blur-sm flex items-center justify-center text-white hover:bg-black/40 transition-colors"
             aria-label="Close modal"
@@ -126,7 +168,7 @@ export function ProjectModal({ project }: ProjectModalProps) {
               ))}
             </div>
 
-            <h2 className="font-serif text-3xl md:text-4xl font-bold mb-3">
+            <h2 id="project-modal-title" className="font-serif text-3xl md:text-4xl font-bold mb-3">
               {project.title}
             </h2>
             <p className="text-muted-foreground mb-6 leading-relaxed">

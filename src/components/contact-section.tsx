@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import { CheckCircle2 } from "lucide-react";
 import { pushToast } from "@/components/ui/toaster";
 
 const testimonials = [
@@ -123,7 +124,7 @@ export function ContactSection() {
                 className="flex flex-col items-center justify-center p-12 bg-background border border-border text-center h-[400px]"
               >
                 <div className="size-16 rounded-full bg-primary/10 flex items-center justify-center mb-6">
-                  <span className="material-symbols-outlined text-primary text-3xl">check</span>
+                  <CheckCircle2 className="h-8 w-8 text-primary" />
                 </div>
                 <h4 className="font-display text-2xl font-bold mb-4">Inquiry Submitted</h4>
                 <p className="font-body text-muted-foreground">

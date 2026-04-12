@@ -1,86 +1,96 @@
-# 🏺 Elegant Interior Work
+# Elegant Interior Work
 
-## Luxury Interior Design Studio | Immersive Digital Experience
+Luxury interior studio showcase built with Next.js App Router, motion-rich UI, interactive portfolio experiences, and production-ready API endpoints.
 
-**Elegant Interior Work** is a flagship architectural platform built to showcase world-class interior design with an emphasis on "silk-smooth" performance, immersive 360° storytelling, and intelligent client engagement.
+## What Is Included
 
----
+- Premium marketing pages: Home, Portfolio, Services, Studio, Journal, Contact
+- Interactive portfolio experience:
+  - Filter/search/sort grid
+  - Intercepting route modal for project detail
+  - Before/after slider
+  - Optional panorama viewer
+- Client engagement:
+  - AI concierge chat (Groq)
+  - WhatsApp quick-contact widget
+  - Contact and newsletter capture
+- Data persistence with Prisma + PostgreSQL
 
-## ✨ High-End Features
+## Tech Stack
 
-### 🏛️ Immersive Portfolio Architecture
+- Next.js 16 (App Router)
+- React 19 + TypeScript
+- Tailwind CSS + Framer Motion
+- Prisma ORM + PostgreSQL (`@prisma/adapter-pg`)
+- AI SDK + Groq
+- Three.js + React Three Fiber + drei
 
-- **360° Panorama Viewer:** A deep-dive experience for luxury spaces, featuring interactive orbit controls and optimized Three.js integration.
-- **Before & After Mastery:** High-fidelity interactive comparison sliders for project transformations, synchronized with architectural typography.
-- **Intercepting Modals:** Seamless project exploration using Next.js parallel routing for an instantaneous, app-like feeling.
+## Environment Variables
 
-### 🧵 "Silk-Smooth" Interaction DNA
-
-- **Premium Easing System:** A bespoke global animation curve (`cubic-bezier(0.23, 1, 0.32, 1)`) delivering a "weighted" luxury touch across all transitions.
-- **Staggered Orchestration:** Coordinated entry animations for client testimonials and the persistent brand sidebar.
-- **Mechanical Statistics:** Precision spring-animated counters with architectural physical dynamics.
-
-### 🤖 Intelligent Concierge
-
-- **AI-Powered Chat:** A sophisticated interior design assistant powered by Google Gemini, helping clients explore costs, materials, and project timelines.
-- **WhatsApp Integration:** Direct, synchronized bridge to consultants via a persistent high-end floating widget.
-
----
-
-## 🛠️ Technology Excellence
-
-- **Framework**: [Next.js 16 (App Router)](https://nextjs.org/)
-- **Animations**: [Framer Motion](https://www.framer.com/motion/)
-- **3D Graphics**: [Three.js](https://threejs.org/) & [React Three Fiber](https://r3f.docs.pmnd.rs/)
-- **Database**: [Prisma](https://www.prisma.io/) (PostgreSQL)
-- **Styling**: [Tailwind CSS](https://tailwindcss.com/) with Luxury Design Tokens
-- **Icons**: [Lucide React](https://lucide.dev/)
-
----
-
-## 🚀 Getting Started
-
-### 1. Requirements
-
-Ensure you have Node.js 18+ and a PostgreSQL instance ready.
-
-### 2. Environment Setup
-
-Create a `.env` file based on the provided [`.env.example`](./.env.example):
+Copy `.env.example` to `.env` and fill values:
 
 ```bash
-# Core AI & Interaction
-GOOGLE_GENERATIVE_AI_API_KEY="your-key"
-NEXT_PUBLIC_WHATSAPP_PHONE_NUMBER="your-number"
+DATABASE_URL="postgresql://user:password@localhost:5432/elegant_interior_db"
+GROQ_API_KEY="your-groq-api-key"
+NEXT_PUBLIC_WHATSAPP_PHONE_NUMBER="15551234567"
+NEXT_PUBLIC_SITE_URL="https://your-elegant-site.com"
 
-# Data Persistence
-DATABASE_URL="your-postgresql-url"
+# Optional / future expansion
+PINECONE_API_KEY="your-pinecone-api-key"
+PINECONE_INDEX="elegant-interior-index"
 ```
 
-### 3. Installation & Database
+## Local Setup
 
 ```bash
 npm install
 npx prisma generate
+npm run dev
 ```
 
-### 4. Development & Build
+Open `http://localhost:3000`.
+
+## Build and Quality Checks
 
 ```bash
-npm run dev    # Launch development server
-npm run build  # Create high-performance production bundle
+npm run lint
+npm run build
 ```
 
----
+## API Endpoints
 
-## 🎨 Design Philosophy
+- `POST /api/contact`
+  - Validated payload with Zod
+  - Persists contact inquiry to database
+  - Basic per-IP rate limiting
 
-The platform standardizes on **Architectural Rhythm**:
+- `POST /api/newsletter`
+  - Validated payload with Zod
+  - Creates newsletter subscriber with dedupe behavior
+  - Basic per-IP rate limiting
 
-- **Typography:** Weighted serif headers paired with high-tracking (`0.3em`) bold subtitles.
-- **Spacing:** Generous, consistent layout breathing room (`py-24`).
-- **Dynamics:** "Silk-smooth" transitions that reflect the premium quality of the designs showcased.
+- `POST /api/chat`
+  - Streams responses from Groq model
+  - Tool-assisted cost estimation
+  - Input validation + basic per-IP rate limiting
 
----
+## Prisma Notes
 
-© 2026 Elegant Interior Work. All Rights Reserved.
+The app uses generated Prisma client output under `src/generated/prisma`.
+Run this after schema changes:
+
+```bash
+npx prisma generate
+```
+
+## Project Scripts
+
+- `npm run dev` - start development server
+- `npm run build` - production build
+- `npm run start` - run production server
+- `npm run lint` - ESLint v9 flat config checks
+- `npm run prisma:generate` - regenerate Prisma client
+
+## License
+
+See `LICENSE`.

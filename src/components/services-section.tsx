@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { motion } from "framer-motion";
 
 const services = [
@@ -42,23 +43,26 @@ export function ServicesSection() {
             </h2>
           </motion.div>
           
-          <motion.a
-            href="/services"
+          <motion.div
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="font-body text-sm font-semibold uppercase tracking-widest text-foreground hover:text-primary transition-colors mt-4 md:mt-0 flex items-center gap-2 group"
           >
-            All Services 
-            <motion.span
-              animate={{ x: [0, 5, 0] }}
-              transition={{ repeat: Infinity, duration: 1.5, ease: "easeInOut" }}
-              className="text-lg"
+            <Link
+              href="/services"
+              className="font-body text-sm font-semibold uppercase tracking-widest text-foreground hover:text-primary transition-colors mt-4 md:mt-0 flex items-center gap-2 group"
             >
-              →
-            </motion.span>
-          </motion.a>
+              All Services 
+              <motion.span
+                animate={{ x: [0, 5, 0] }}
+                transition={{ repeat: Infinity, duration: 1.5, ease: "easeInOut" }}
+                className="text-lg"
+              >
+                →
+              </motion.span>
+            </Link>
+          </motion.div>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 border border-border">

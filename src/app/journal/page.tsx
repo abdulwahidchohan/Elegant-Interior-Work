@@ -1,5 +1,6 @@
 import { Metadata } from "next";
 import Link from "next/link";
+import { ArrowRight, Search, ChevronsDown } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Journal | Elegant Interior Works",
@@ -30,11 +31,11 @@ export default function JournalPage() {
               An exploration of the latest residential project in Milan's historic district, where negative space becomes the primary material of design.
             </p>
             <Link 
-              href="#" 
+              href="/journal" 
               className="inline-flex items-center gap-4 text-[11px] font-bold tracking-[0.2em] uppercase border-b border-white/20 pb-2 hover:border-primary transition-colors duration-300 font-body"
             >
               READ ARTICLE 
-              <span className="material-symbols-outlined text-[16px]">arrow_right_alt</span>
+              <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
         </div>
@@ -43,13 +44,15 @@ export default function JournalPage() {
       {/* Editorial Sub-Bar */}
       <div className="bg-surface px-5 sm:px-10 md:px-20 py-4 flex justify-between items-center overflow-x-auto no-scrollbar border-b border-border">
         <div className="flex gap-8 whitespace-nowrap">
-          <a className="font-body text-[10px] tracking-widest font-bold text-primary" href="#">ALL POSTS</a>
-          <a className="font-body text-[10px] tracking-widest font-bold text-muted-foreground hover:text-primary transition-colors" href="#">STUDIO UPDATES</a>
-          <a className="font-body text-[10px] tracking-widest font-bold text-muted-foreground hover:text-primary transition-colors" href="#">DESIGN INSIGHTS</a>
-          <a className="font-body text-[10px] tracking-widest font-bold text-muted-foreground hover:text-primary transition-colors" href="#">ARCHITECTURAL THEORY</a>
+          <button type="button" className="font-body text-[10px] tracking-widest font-bold text-primary">ALL POSTS</button>
+          <button type="button" className="font-body text-[10px] tracking-widest font-bold text-muted-foreground hover:text-primary transition-colors">STUDIO UPDATES</button>
+          <button type="button" className="font-body text-[10px] tracking-widest font-bold text-muted-foreground hover:text-primary transition-colors">DESIGN INSIGHTS</button>
+          <button type="button" className="font-body text-[10px] tracking-widest font-bold text-muted-foreground hover:text-primary transition-colors">ARCHITECTURAL THEORY</button>
         </div>
         <div className="hidden md:flex gap-4">
-          <button className="material-symbols-outlined text-muted-foreground text-lg">search</button>
+          <button type="button" aria-label="Search journal" className="text-muted-foreground hover:text-primary transition-colors">
+            <Search className="h-5 w-5" />
+          </button>
         </div>
       </div>
 
@@ -81,14 +84,14 @@ export default function JournalPage() {
             <div className="bg-surface p-8 md:p-12">
               <h3 className="font-display text-xs font-black tracking-[0.2em] uppercase mb-8 border-b border-border pb-4">Studio Updates</h3>
               <div className="flex flex-col gap-8">
-                <a className="group block" href="#">
+                <Link className="group block" href="/journal">
                   <h4 className="font-display text-lg font-bold leading-tight group-hover:text-primary transition-colors">EIW Wins Architectural Review Award for Residential Innovation</h4>
                   <time className="font-body text-[9px] font-bold text-muted-foreground/50 uppercase mt-2 block">Feb 28, 2026</time>
-                </a>
-                <a className="group block" href="#">
+                </Link>
+                <Link className="group block" href="/journal">
                   <h4 className="font-display text-lg font-bold leading-tight group-hover:text-primary transition-colors">Expanding the Canvas: Our New London Atelier Now Open</h4>
                   <time className="font-body text-[9px] font-bold text-muted-foreground/50 uppercase mt-2 block">Jan 15, 2026</time>
-                </a>
+                </Link>
               </div>
             </div>
             
@@ -161,9 +164,9 @@ export default function JournalPage() {
 
       {/* Load More Section */}
       <section className="flex flex-col items-center py-24 border-t border-border mt-12 mb-[-1.5rem]">
-        <button className="group flex flex-col items-center gap-4">
+        <button type="button" className="group flex flex-col items-center gap-4">
           <span className="font-body text-[10px] font-black tracking-[0.4em] uppercase group-hover:text-primary transition-colors">Load Older Stories</span>
-          <span className="material-symbols-outlined text-4xl group-hover:translate-y-2 transition-transform text-muted-foreground group-hover:text-primary mb-[-2rem]">keyboard_double_arrow_down</span>
+          <ChevronsDown className="h-8 w-8 group-hover:translate-y-1 transition-transform text-muted-foreground group-hover:text-primary mb-[-2rem]" />
         </button>
       </section>
     </div>
