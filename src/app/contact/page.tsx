@@ -106,8 +106,10 @@ export default function ContactPage() {
                 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
                   <div className="group relative">
-                    <label className="font-body text-[0.6875rem] uppercase tracking-widest text-muted-foreground font-bold block mb-2 group-focus-within:text-primary transition-colors">PROJECT TYPE</label>
+                    <label htmlFor="project-type" className="font-body text-[0.6875rem] uppercase tracking-widest text-muted-foreground font-bold block mb-2 group-focus-within:text-primary transition-colors">PROJECT TYPE</label>
                     <select 
+                      id="project-type"
+                      aria-label="Project Type"
                       value={formState.type}
                       onChange={(e) => setFormState({ ...formState, type: e.target.value })}
                       className="w-full bg-transparent border-t-0 border-l-0 border-r-0 border-b border-border focus:border-primary focus:ring-0 px-0 py-4 font-body font-bold outline-none transition-all appearance-none"
@@ -119,8 +121,10 @@ export default function ContactPage() {
                     </select>
                   </div>
                   <div className="group relative">
-                    <label className="font-body text-[0.6875rem] uppercase tracking-widest text-muted-foreground font-bold block mb-2 group-focus-within:text-primary transition-colors">TIMELINE</label>
+                    <label htmlFor="timeline" className="font-body text-[0.6875rem] uppercase tracking-widest text-muted-foreground font-bold block mb-2 group-focus-within:text-primary transition-colors">TIMELINE</label>
                     <select 
+                      id="timeline"
+                      aria-label="Timeline"
                       value={formState.timeline}
                       onChange={(e) => setFormState({ ...formState, timeline: e.target.value })}
                       className="w-full bg-transparent border-t-0 border-l-0 border-r-0 border-b border-border focus:border-primary focus:ring-0 px-0 py-4 font-body font-bold outline-none transition-all appearance-none"

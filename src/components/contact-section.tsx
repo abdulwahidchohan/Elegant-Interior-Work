@@ -164,6 +164,8 @@ export function ContactSection() {
 
                 <div className="group flex flex-col relative w-full pt-4">
                   <select
+                    id="service"
+                    aria-label="Service Type"
                     value={formState.service}
                     onChange={(e) => setFormState({ ...formState, service: e.target.value })}
                     className="w-full h-12 bg-transparent border-0 border-b border-foreground focus:ring-0 focus:border-b-2 focus:border-primary px-0 text-foreground text-sm font-semibold uppercase tracking-widest appearance-none"
