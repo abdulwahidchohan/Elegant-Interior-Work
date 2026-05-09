@@ -4,6 +4,8 @@ import { useState } from "react";
 import { pushToast } from "@/components/ui/toaster";
 import { Reveal } from "@/components/reveal";
 
+const realImage = (filename: string) => `/images/real/${encodeURIComponent(filename)}`;
+
 const initialFormState = {
   name: "",
   email: "",
@@ -172,34 +174,34 @@ export default function ContactPage() {
             <Reveal className="relative group aspect-[4/5] overflow-hidden bg-background">
               <img 
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" 
-                alt="minimalist architectural interior with natural light" 
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAey2CEac5RkSr1BVBY-nmf-F-ztpcZ9IIMom_Kw6PxDhaAlRgnqg_9xGtNqxR9sNPkYWgdsQUlqubrQr8oL-nBXrC5KI9xqEACx43SCGexyG5Ge41auq4tN7CxgjF05nNv2XdFHPPiuHlDdLttJ9bWHOG4bYaFBv1C-1j4NSztJeXDMisd8txag4VGS1AAw79CKIappzKhoTk00FWcrAfiqZ22IrI-hUuhdP6lsH8pN_mrbdnBMrReZlp8rGcSwM--gYlHEVfYbRM" 
+                alt="Glass boardroom with warm lighting and textured walls" 
+                src={realImage("WhatsApp Image 2026-05-09 at 3.04.12 PM (18).jpeg")} 
               />
             </Reveal>
             <div className="space-y-16">
               <Reveal className="border-l border-border pl-8 py-2" delay={0.06}>
                 <p className="font-body text-lg italic text-foreground mb-6 leading-relaxed">
-                  "Elegant Interior Works doesn't just design rooms; they curate atmospheres. Every corner of our hotel now speaks of silent luxury."
+                  "The boardroom now feels calm and decisive. Glass, brick, and light are balanced with a clarity we didn't think was possible."
                 </p>
-                <p className="font-body text-xs uppercase tracking-widest font-bold">SOFIA CHEN, DIRECTOR AT LUMINARA</p>
+                <p className="font-body text-xs uppercase tracking-widest font-bold">OPERATIONS DIRECTOR, CORPORATE HQ</p>
               </Reveal>
               <Reveal className="border-l border-border pl-8 py-2" delay={0.12}>
                 <p className="font-body text-lg italic text-foreground mb-6 leading-relaxed">
-                  "A seamless process from the first sketch to the final installation. Their technical precision is unmatched in the industry."
+                  "Their timber screen and stone detailing turned a corridor into a destination. The craftsmanship feels intentional and lasting."
                 </p>
-                <p className="font-body text-xs uppercase tracking-widest font-bold">DAVID KORDA, KORDA DEVELOPMENTS</p>
+                <p className="font-body text-xs uppercase tracking-widest font-bold">PRIVATE RESIDENCE CLIENT</p>
               </Reveal>
             </div>
             <Reveal className="grid grid-cols-2 gap-4" delay={0.16}>
               <img 
                 className="w-full aspect-square object-cover" 
-                alt="detail shot of a textured linen curtain" 
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLXHbaU3V906YXBzaTGsS_9MBOkI85PEZZ-jm4X78RjdvTo9j7xT3tyahZoSORoSSZJ2jfO8iK-i-WgQzNhvYMscH1wfIteAtrsFvqLfJcVp74pXwO6J-L7lChDw58Ou1Ao-OlDgHHYbhf2nNtFPLNN9qjmKm2EGgIaEIoCmXlR5pNnEiz1tEaKp3b1OTCUYP3py25_JgKZOn1Fx6m--4wbVOBMeEZzRyIZLQvfal7-7XkO2bjno7pWqG_rbCFd5u7wYvhwof6MSw" 
+                alt="Vertical timber screen with warm finish" 
+                src={realImage("WhatsApp Image 2026-05-09 at 3.04.12 PM (15).jpeg")} 
               />
               <img 
                 className="w-full aspect-square object-cover" 
-                alt="close up of a designer chair" 
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVxnz8M1tWSUUP8O2fJXzkwWhYwNTcs6rZJZnvC-8PQTiCs6OwlwrjVUKrcFC7PdN5fUX7LhS1eIyJloObnSRvtQzuEoD-dS3DVMEsGDz5yVY2DXH7SjuxALXuXfnZ2B8owOHgQeS4kq_vlnaONhtmmU6_XiW7p9ZC79u5Z9c_8TJHw7NE5uwaslRYF0MRbS_W69m6qLKmHmH9Dw6DyfD04iHtsLg31aXUQypJ-9ZaIUReRSn79OW-Jg2a8q9dEUU3877ecyFaQ8M" 
+                alt="Marble stair landing with glass balustrade" 
+                src={realImage("WhatsApp Image 2026-05-09 at 3.04.12 PM (6).jpeg")} 
               />
             </Reveal>
           </Reveal>

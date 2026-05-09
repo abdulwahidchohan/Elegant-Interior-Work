@@ -3,6 +3,9 @@
 import Link from "next/link";
 import { motion } from "framer-motion";
 
+const realImage = (filename: string) => `/images/real/${encodeURIComponent(filename)}`;
+const heroImage = realImage("WhatsApp Image 2026-05-09 at 3.04.12 PM (21).jpeg");
+
 export function HeroSection() {
   return (
     <section className="max-w-[1440px] mx-auto min-h-screen flex flex-col lg:flex-row items-stretch border-b border-border pt-16 md:pt-[88px]">
@@ -64,7 +67,7 @@ export function HeroSection() {
           transition={{ duration: 1.2 }}
           className="absolute inset-0 bg-cover bg-center bg-no-repeat transition-transform duration-[2s] group-hover:scale-105"
           style={{
-            backgroundImage: "url('https://lh3.googleusercontent.com/aida-public/AB6AXuAHb-0Q83za4FAGEWXd9wguc8uL2vKR5ipBTgonsAbPsn8-H9F3CR9PeoVFhlfUjFslIrfucWeqcMnJ9BEATl_1cwMtN_1l-eERkJ-YH0JbrpG6wIGpZiwNFThz4lELlcnXswPjdxCLX8aQKBVGVq57kNQ9houoSefwVSx9u3aYFYI6SjgwP6CZfsLb0HNyhjo_kSAF0kG9XxPg7xWs_UIS8M6gcE1ey_3-uub3h1LBw1QKC_a-XFG-XOZR7WJ81g-0PxbYITxBpqk')"
+            backgroundImage: `url('${heroImage}')`
           }}
         />
       </div>

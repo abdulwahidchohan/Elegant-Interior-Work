@@ -3,6 +3,8 @@ import Link from "next/link";
 import { ArrowRight, Search, ChevronsDown } from "lucide-react";
 import { Reveal } from "@/components/reveal";
 
+const realImage = (filename: string) => `/images/real/${encodeURIComponent(filename)}`;
+
 export const metadata: Metadata = {
   title: "Journal | Elegant Interior Works",
   description: "Insights on architectural trends and material innovation.",
@@ -15,27 +17,27 @@ export default function JournalPage() {
       <section className="relative w-full h-[50vw] min-h-[360px] max-h-[870px] overflow-hidden bg-surface">
         <div className="absolute inset-0 z-0">
           <img 
-            alt="Minimalist architectural living room" 
+            alt="Night-lit residential facade with layered lighting" 
             className="w-full h-full object-cover grayscale contrast-125 brightness-75" 
-            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKG36Pl0Vi6SxIZFYVpdSZ1aKFlGYgYezyrNrfj6acBH3moZdRnAv-Bf0nDI7E3PPOZqpSbahvfLzMR7d7rNsrDrg8YM0gd6ipxr-3jTkYJ1F8mdIhMlo3koKr7rHfmj0n4-PckqnHEDEMwrxMTwvRKUOvx4qgei9kTr6NkvH0cXql_yFq6GANyxqUvnZpbHp-1coanfDqQcjiE9affvYH9iizJGUvRgineizhWvg6WpGnuK0_36Q1eMkertUD0lze76YSIvUJyQM" 
+            src={realImage("WhatsApp Image 2026-05-09 at 3.04.12 PM (11).jpeg")} 
           />
         </div>
         <div className="relative z-10 h-full flex flex-col justify-end p-5 sm:p-10 md:px-20 md:pb-16 max-w-[1440px] mx-auto text-white w-full">
           <Reveal className="md:w-2/3 lg:w-1/2">
             <span className="font-body uppercase text-xs tracking-[0.2em] mb-4 block text-primary font-bold">
-              FEATURED NARRATIVE
+              LIGHTING STUDY
             </span>
             <h1 className="font-display text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black tracking-[-0.04em] mb-6 leading-none">
-              THE PURITY OF VOID: REDEFINING SPACE IN MILAN
+              ILLUMINATED FACADES: LIGHTING THE URBAN EDGE
             </h1>
             <p className="font-body text-sm md:text-base text-gray-300 max-w-lg mb-8 leading-relaxed opacity-90">
-              An exploration of the latest residential project in Milan's historic district, where negative space becomes the primary material of design.
+              Layered lighting reveals depth, rhythm, and texture after dark, turning a residential facade into a landmark.
             </p>
             <Link 
               href="/journal" 
               className="inline-flex items-center gap-4 text-xs font-bold tracking-[0.2em] uppercase border-b border-white/20 pb-2 hover:border-primary transition-colors duration-300 font-body"
             >
-              READ ARTICLE 
+              READ FEATURE 
               <ArrowRight className="h-4 w-4" />
             </Link>
           </Reveal>
@@ -65,16 +67,16 @@ export default function JournalPage() {
           <Reveal className="md:col-span-7 flex flex-col gap-6">
             <div className="relative aspect-[16/9] overflow-hidden">
               <img 
-                alt="Interior detail" 
+                alt="Chandelier over a glass stairwell" 
                 className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" 
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVX5SXR2zFHvTIoJFNv5woXtZtKpvAvqahKJFxywE-m_KWjW0Ivu0k3bJ6JQ2OUpHI3KKsaOA370LLrlHJvT62CYuFH-aRwgBmfX4IiHA_zofEEUv3KaE0DjmAVp0pjWuNl_BiTwJT6UvQ3OdU9HuQXXV9vO_IP9T1tAJuRBfSt1t3T9xRFNS73kJe3aofeBLblyd-sPlvITl0OJCot7Dl75ljRkb1JuoYt2zq0G-cS8wqIvxv73Vx_-mNLQUNvN813quCUaL1QuY" 
+                src={realImage("WhatsApp Image 2026-05-09 at 3.08.05 PM (2).jpeg")} 
               />
             </div>
             <div className="flex flex-col gap-4">
               <span className="font-body text-xs tracking-widest text-primary font-black uppercase">Design Insights</span>
-              <h2 className="font-display text-2xl sm:text-3xl font-black tracking-tight leading-tight uppercase">Tactile Minimalism: The Return of the Handcrafted Edge</h2>
+              <h2 className="font-display text-2xl sm:text-3xl font-black tracking-tight leading-tight uppercase">Vertical Light: The Chandelier Stairwell</h2>
               <p className="font-body text-sm text-muted-foreground leading-relaxed max-w-xl">
-                Why the future of ultra-modern interiors lies in the deliberate imperfection of human touch and organic materiality.
+                A study in double-height drama, glass railings, and layered lighting that anchors the entire residence.
               </p>
               <time className="font-body text-xs text-muted-foreground/60 uppercase">March 14, 2026 — 6 Min Read</time>
             </div>
@@ -118,14 +120,14 @@ export default function JournalPage() {
           <Reveal className="md:col-span-4 flex flex-col gap-6 mt-12 md:mt-0" delay={0.04}>
             <div className="aspect-[4/5] bg-surface overflow-hidden">
               <img 
-                alt="Detail view" 
+                alt="Geometric marble bath with patterned feature wall" 
                 className="w-full h-full object-cover grayscale" 
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0PUHnMQEedBtxV9SxRCMMOovZdpxqbQO5kB0AaHf0gDxstuSwG0ReTnwNxBhi1UqB5jWb4jMRSk8CjgFzYop9NC1Lb6bkQh8XKlGqYaquSS7x6GCsjOO4A5ZJ4Rr8dSBVKW37JWh6-jQYkblB1scxSWCMXu7fC9ylb-KcqV2jjZqLfhL5R3nvraRWjtBfAOBArf3fH4oWiMT2eyGlh0q_FLcjfL9xNP1m3g3H5uojfu83CqV2c4tqkU4ZRATCzDqPlEFYNHzgdus" 
+                src={realImage("WhatsApp Image 2026-05-09 at 3.04.12 PM (4).jpeg")} 
               />
             </div>
             <div className="flex flex-col gap-3">
-              <span className="font-body text-xs tracking-widest text-primary font-bold uppercase">Theory</span>
-              <h2 className="font-display text-xl font-bold uppercase tracking-tight">The Psychology of Light</h2>
+              <span className="font-body text-xs tracking-widest text-primary font-bold uppercase">Materials</span>
+              <h2 className="font-display text-xl font-bold uppercase tracking-tight">Geometric Marble Baths</h2>
               <time className="font-body text-xs text-muted-foreground/60 uppercase">Jan 10, 2026</time>
             </div>
           </Reveal>
@@ -133,14 +135,14 @@ export default function JournalPage() {
           <Reveal className="md:col-span-4 flex flex-col gap-6 md:translate-y-24" delay={0.1}>
             <div className="aspect-[4/5] bg-surface overflow-hidden">
               <img 
-                alt="Kitchen interior" 
+                alt="Open-plan office with geometric partitions" 
                 className="w-full h-full object-cover grayscale" 
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsBTosDBIBUfc0P-co-ll3s89q9wvbtHWXCeAns0KLBMj0_7_HHYWTV9j8hZP7W3Y0K1QMr3ZP-T5k9MjnhtHCVfotttFQ_PZ6_zqDMmx2zAP7tgfuP1Z8jj8tEafYYoQ0GJ9eEXB4UXKlgQ_i9V6__8vFO_d-1CH6__g78VwZ9RVVU5MdinvEQZLvekyvNnmUXf1GBnVVN8F0PpWyn6yMNiYmM1xzp0WQew0GbpAoBVFV5Jdr_4MOG5qyJ6esLP0WTfN64rP1Glc" 
+                src={realImage("WhatsApp Image 2026-05-09 at 3.04.12 PM (17).jpeg")} 
               />
             </div>
             <div className="flex flex-col gap-3">
-              <span className="font-body text-xs tracking-widest text-primary font-bold uppercase">Design Insights</span>
-              <h2 className="font-display text-xl font-bold uppercase tracking-tight">Monolithic Kitchens</h2>
+              <span className="font-body text-xs tracking-widest text-primary font-bold uppercase">Workplace</span>
+              <h2 className="font-display text-xl font-bold uppercase tracking-tight">Open-Plan Workzones</h2>
               <time className="font-body text-xs text-muted-foreground/60 uppercase">Dec 18, 2025</time>
             </div>
           </Reveal>
@@ -148,14 +150,14 @@ export default function JournalPage() {
           <Reveal className="md:col-span-4 flex flex-col gap-6" delay={0.16}>
             <div className="aspect-[4/5] bg-surface overflow-hidden">
               <img 
-                alt="Modern bath" 
+                alt="Greenery against a geometric feature wall" 
                 className="w-full h-full object-cover grayscale" 
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlX-qSntecyH_z5R5-MIBPHaDs6jkfLZXUpkL6n1WSPfdtpsSC-Aod8_yglNwSl4yDjDoXNZRLNceK_aNSfKmLi80l8KUAKGNUWQp0N73x_K03_yO7R1VZovR3kdP3Y-V2N4woHh6yGKbd09Lg4CqfUf_URXlD9rNgpADezEx-iNDDccvWrTPax8zcdCY2PsDWnY-dgzmif25Z75W4Vz9SCI5BETDDsVMQMU996vIdt9E5Ag3yEt0bSyJWr99GQKk4qKwitKy1W2U" 
+                src={realImage("WhatsApp Image 2026-05-09 at 3.04.12 PM (14).jpeg")} 
               />
             </div>
             <div className="flex flex-col gap-3">
-              <span className="font-body text-xs tracking-widest text-primary font-bold uppercase">Archive</span>
-              <h2 className="font-display text-xl font-bold uppercase tracking-tight">Materials of the Earth</h2>
+              <span className="font-body text-xs tracking-widest text-primary font-bold uppercase">Biophilic</span>
+              <h2 className="font-display text-xl font-bold uppercase tracking-tight">Green Accents, Hard Lines</h2>
               <time className="font-body text-xs text-muted-foreground/60 uppercase">Nov 22, 2025</time>
             </div>
           </Reveal>

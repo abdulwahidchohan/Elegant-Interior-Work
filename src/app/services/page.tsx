@@ -1,6 +1,8 @@
 import { Metadata } from "next";
 import { Reveal } from "@/components/reveal";
 
+const realImage = (filename: string) => `/images/real/${encodeURIComponent(filename)}`;
+
 export const metadata: Metadata = {
   title: "Services | Elegant Interior Works",
   description: "Transforming space into signature legacy. Core capabilities.",
@@ -33,16 +35,16 @@ export default function ServicesPage() {
             {/* Residential */}
             <Reveal className="col-span-12 lg:col-span-7 h-[280px] sm:h-[420px] md:h-[600px] bg-surface overflow-hidden">
               <img 
-                alt="Luxury Residential Interior" 
+                alt="Residential lounge with marble media wall and warm wood paneling" 
                 className="w-full h-full object-cover" 
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuACPMygYnDC5KffcYuuXLEoj1cxCPdnlRJvPRyHLBGOYI0Yo3u6VWlnakdXE8C4ipBuTUDIsEbMrwqdCZUZJqxaQ1N9O_cIdLGtHExgGVjfB1ixASMG8-EHBcLqN-12B4nRvcmMruZFE7YRHhO4WRIVfuCarC2-C6fw2FKgKgtTJfV5upZDWxmlNs26YcP64zrIc_Z-yna9xYy57iayHivuNc5RFR7jKgoO_4PAR74y_UbEEVjKOa8IylDqFjYAsbWx0AujgtZtVmk" 
+                src={realImage("WhatsApp Image 2026-05-09 at 3.08.05 PM (6).jpeg")} 
               />
             </Reveal>
             <Reveal className="col-span-12 lg:col-start-9 lg:col-span-4 flex flex-col justify-center" delay={0.1}>
               <span className="font-body text-muted-foreground uppercase tracking-[0.2em] text-xs font-bold mb-4 block">RESIDENTIAL EXPERTISE</span>
               <h2 className="font-display text-3xl md:text-4xl font-bold mb-6 tracking-tight">Private Residences</h2>
               <p className="font-body text-muted-foreground mb-8 leading-relaxed">
-                Creating sanctuaries that reflect individual identity. Our residential work focuses on spatial flow, materiality, and the emotional resonance of home.
+                Creating sanctuaries that reflect individual identity. Warm timber, sculpted ceilings, and marble feature walls shape the calm, layered mood of a private residence.
               </p>
               <ul className="space-y-4 mb-8">
                 <li className="flex items-center gap-3 font-body text-[12px] uppercase font-bold tracking-widest text-foreground">
@@ -62,16 +64,16 @@ export default function ServicesPage() {
             {/* Commercial */}
             <Reveal className="col-span-12 lg:order-2 lg:col-start-6 lg:col-span-7 h-[280px] sm:h-[420px] md:h-[600px] bg-surface overflow-hidden">
               <img 
-                alt="High-end Commercial Space" 
+                alt="Open-plan office with geometric partitions and acoustic lighting" 
                 className="w-full h-full object-cover" 
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZExVduaeKkMbwnVvxeMmE1BfVEHlEwFf9bJxfeYXbdVhgdZdks_darsYkPiu0UkmW7xHTrOEase7RjBBfqbr2k9H3fjWV4JQy8Rfn2hRTjDFK6_G-k-gCkn2Pu5ayqMyYG9jbkswdAs666ZUKHbgSGUFAcB7gzeY7T1hCwIrBen779ePDZbErfTRFujS07Egjb4FzraBY9s9JCIch5L4aPoId0sRV35t5uLC2cLn4wlE-QlQgRjpSwkUK4ewj962PWbAsFcwMLXs" 
+                src={realImage("WhatsApp Image 2026-05-09 at 3.04.12 PM (17).jpeg")} 
               />
             </Reveal>
             <Reveal className="col-span-12 lg:order-1 lg:col-span-4 flex flex-col justify-center" delay={0.1}>
               <span className="font-body text-muted-foreground uppercase tracking-[0.2em] text-xs font-bold mb-4 block">COMMERCIAL STRATEGY</span>
               <h2 className="font-display text-3xl md:text-4xl font-bold mb-6 tracking-tight">Public &amp; Workspace</h2>
               <p className="font-body text-muted-foreground mb-8 leading-relaxed">
-                Elevating brand identity through environmental design. We build commercial spaces that inspire productivity and resonate with high-end clientele.
+                Elevating brand identity through environmental design. Open-plan workstations, acoustic ceilings, and purposeful lighting guide focus and movement across the studio floor.
               </p>
               <ul className="space-y-4 mb-8">
                 <li className="flex items-center gap-3 font-body text-[12px] uppercase font-bold tracking-widest text-foreground">
@@ -91,20 +93,20 @@ export default function ServicesPage() {
             {/* Bespoke Furniture */}
             <Reveal className="col-span-12 lg:col-span-7 h-[280px] sm:h-[420px] md:h-[600px] bg-surface overflow-hidden">
               <img 
-                alt="Bespoke Craftsmanship" 
+                alt="Live-edge timber table with custom metal base" 
                 className="w-full h-full object-cover" 
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKa5oQDnrpdYogh5CZOn_R0F4Jb_JuA0lusCT7PHVuah-_ngM6QdDmM8j8i3RfibTLRa31b76fNBFeOoXugvIdg9TeVShEOzTrz95MXg3YXY9bH1G3OhOQ_4fMAOIcLRZmdCXfxdrvsplqrkL3TIBj3CGLrU82uV2HFk1anHTqTsmGPAtmmLYuTSvBEbK04rU3LSJQ1cHHPYnO_GkS36YX0CvA6rfvF1aaDJe05evvWn1xKuECDoqfv8jUXG4zcP0cbuVAeKgJR10" 
+                src={realImage("WhatsApp Image 2026-05-09 at 3.04.12 PM (13).jpeg")} 
               />
             </Reveal>
             <Reveal className="col-span-12 lg:col-start-9 lg:col-span-4 flex flex-col justify-center" delay={0.1}>
               <span className="font-body text-muted-foreground uppercase tracking-[0.2em] text-xs font-bold mb-4 block">CUSTOM CRAFT</span>
               <h2 className="font-display text-3xl md:text-4xl font-bold mb-6 tracking-tight">Bespoke Furniture</h2>
               <p className="font-body text-muted-foreground mb-8 leading-relaxed">
-                When the market doesn't provide the perfect piece, we create it. Our in-house craftsmen build heirloom-quality furniture tailored to your project's DNA.
+                When the market doesn't provide the perfect piece, we create it. Live-edge slabs, sculpted bases, and tailored finishes become the focal point of the room.
               </p>
               <div className="bg-surface p-8 border-l-4 border-primary">
                 <p className="font-body text-xs uppercase tracking-widest text-foreground font-bold mb-2">MATERIAL FOCUS</p>
-                <p className="font-body text-sm text-muted-foreground">Sustainably sourced walnut, brushed brass, hand-stitched leather, and rare Italian marble.</p>
+                <p className="font-body text-sm text-muted-foreground">Solid timber slabs, blackened steel, hand-finished joinery, and marble accents.</p>
               </div>
             </Reveal>
           </div>

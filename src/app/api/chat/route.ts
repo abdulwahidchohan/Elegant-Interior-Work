@@ -1,8 +1,9 @@
-import { createGroq } from "@ai-sdk/groq";
+import { createGoogleGenerativeAI } from "@ai-sdk/google";
 import { streamText, tool } from "ai";
 import { NextResponse } from "next/server";
 import { z } from "zod";
 import { checkRateLimit, getClientIp } from "@/lib/rate-limit";
+import { getRagContext } from "@/lib/rag";
 
 export const runtime = "edge";
 
@@ -113,12 +114,12 @@ export async function POST(req: Request) {
       );
     }
 
-    const apiKey = process.env.GROQ_API_KEY;
+    const apiKey = process.env.GEMINI_API_KEY;
     if (!apiKey) {
       return NextResponse.json(
         {
           error:
-            "GROQ_API_KEY is missing. Add it to your environment configuration.",
+            "GEMINI_API_KEY is missing. Add it to your environment configuration.",
         },
         { status: 500 }
       );
@@ -132,14 +133,24 @@ export async function POST(req: Request) {
       );
     }
 
-    const groq = createGroq({ apiKey });
+    const google = createGoogleGenerativeAI({ apiKey });
+    const modelName = process.env.GEMINI_MODEL ?? "gemini-flash-latest";
+    const latestUserMessage = [...payload.data.messages]
+      .reverse()
+      .find((message) => message.role === "user")?.content ?? "";
+    const ragContext = getRagContext(latestUserMessage);
 
     const result = await streamText({
-      model: groq("llama-3.3-70b-versatile"),
-      system: `You are an expert AI concierge for Elegant Interior Work, a luxury interior design studio. 
+      model: google(modelName),
+      system: `You are an expert AI concierge for Elegant Interior Work, a luxury interior design studio.
 You help clients explore design options, understand project costs, and book consultations.
 Be sophisticated, knowledgeable, and inspire confidence. Use the available tools to provide accurate cost estimates.
-When users ask about materials or project costs, use the fetchMaterialCost or calculateEstimate tools.`,
+When users ask about materials or project costs, use the fetchMaterialCost or calculateEstimate tools.
+
+Context to use for factual details (only if relevant):
+${ragContext || "No relevant local context was found for this request."}
+
+If the answer is not in the context, say so and offer to connect the client with the studio team.`,
       messages: payload.data.messages as any,
       tools: {
         fetchMaterialCost: fetchMaterialCostTool,

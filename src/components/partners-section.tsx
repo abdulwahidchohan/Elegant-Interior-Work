@@ -3,13 +3,15 @@
 import { motion } from "framer-motion";
 import Image from "next/image";
 
+const realImage = (filename: string) => `/images/real/${encodeURIComponent(filename)}`;
+
 const partners = [
-  { name: "Aria Architects", logo: "https://images.unsplash.com/photo-1599305090598-fe179d501c27?w=300&h=150&fit=crop&q=80" }, // Minimal vector-style
-  { name: "Zenith Studio", logo: "https://images.unsplash.com/photo-1541888946425-d81bb19480c5?w=300&h=150&fit=crop&q=80" },
-  { name: "Nova Interior", logo: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=300&h=150&fit=crop&q=80" },
-  { name: "Luxe Materials", logo: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=300&h=150&fit=crop&q=80" },
-  { name: "Stark Structures", logo: "https://images.unsplash.com/photo-1503387762-592dea58fe21?w=300&h=150&fit=crop&q=80" },
-  { name: "Aether Design", logo: "https://images.unsplash.com/photo-1596524430615-b46475ddff6e?w=300&h=150&fit=crop&q=80" },
+  { name: "Aria Architects", logo: realImage("WhatsApp Image 2026-05-09 at 3.04.12 PM (15).jpeg") },
+  { name: "Zenith Studio", logo: realImage("WhatsApp Image 2026-05-09 at 3.04.12 PM (16).jpeg") },
+  { name: "Nova Interior", logo: realImage("WhatsApp Image 2026-05-09 at 3.04.12 PM (17).jpeg") },
+  { name: "Luxe Materials", logo: realImage("WhatsApp Image 2026-05-09 at 3.04.12 PM (18).jpeg") },
+  { name: "Stark Structures", logo: realImage("WhatsApp Image 2026-05-09 at 3.04.12 PM (19).jpeg") },
+  { name: "Aether Design", logo: realImage("WhatsApp Image 2026-05-09 at 3.04.12 PM (20).jpeg") },
 ];
 
 export function PartnersSection() {

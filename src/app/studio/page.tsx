@@ -1,6 +1,8 @@
 import { Metadata } from "next";
 import { Reveal } from "@/components/reveal";
 
+const realImage = (filename: string) => `/images/real/${encodeURIComponent(filename)}`;
+
 export const metadata: Metadata = {
   title: "Studio | Elegant Interior Works",
   description: "About the structural and aesthetic philosophy behind Elegant Interior Works.",
@@ -33,15 +35,15 @@ export default function StudioPage() {
             <Reveal className="col-span-12 md:col-span-7 bg-surface h-[280px] sm:h-[420px] md:h-[600px] overflow-hidden">
               <img 
                 className="w-full h-full object-cover" 
-                alt="Minimalist architectural interior with raw concrete walls" 
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbAYvVXhbyo-9aIEzqoW4fi5KEVQEFKyNVci03S0HPntUMQX2FAUAYvupfMEU079gx5KbQh86ndxa6r-_LSVTxkqcGoI-vbWJ0SG6CjyP5lSXt0kzqzAp7ut-LRs1kkMoA7PeQqdazugaC3xZgRw31fDCliU1XY4rD-CURVV7CthJVwspoMrzEJm-Js5c1fMgrp2Zs3jzi9NMBHDHIAqLRnjGzYk_h_btr43kg4jxBpPsiYkcg5ZTkyP0jb63FVmDE1ewmlAQzeHs" 
+                alt="Skylit residential atrium with soft daylight" 
+                src={realImage("WhatsApp Image 2026-05-09 at 3.04.12 PM (8).jpeg")} 
               />
             </Reveal>
             <Reveal className="col-span-12 md:col-span-5 md:mt-32 bg-surface h-[240px] sm:h-[360px] md:h-[450px] overflow-hidden" delay={0.1}>
               <img 
                 className="w-full h-full object-cover" 
-                alt="Close-up of high-end interior textures" 
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDC-KSEYBWXC97rVD6eY-OpEuSbsLdogsMIUO1829-z8QtyOgjyaVEoGFW52lurpgmUhlSNxXxRISeStuj-dpa7hkxKXB46yt2cSH4TmUX2VS8x8cY6PGaE4EcewvJ54LbnbbJ8T29qbKFwk7fr3eTJspAv-kuV5TcRH6j68rAuJm5HXVzymZdpylnklgsRIxL8tlkayuwRcWrJLvOD2qgXNGIBrTpnsoP4Ccvlnsj5MszF2ghb734bNXSxdllZHPMhQ0yV0G7-2zM" 
+                alt="Biophilic detail with geometric wall panels" 
+                src={realImage("WhatsApp Image 2026-05-09 at 3.04.12 PM (14).jpeg")} 
               />
             </Reveal>
           </div>
@@ -52,49 +54,49 @@ export default function StudioPage() {
           <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-20">
             <div className="grid grid-cols-12 mb-24">
               <Reveal className="col-span-12 md:col-span-4">
-                <span className="font-body uppercase tracking-[0.2em] text-xs text-primary mb-4 block font-bold">THE PRACTICE</span>
-                <h2 className="font-display font-bold text-3xl md:text-4xl tracking-tight text-foreground">Visionaries behind the monolith.</h2>
+                <span className="font-body uppercase tracking-[0.2em] text-xs text-primary mb-4 block font-bold">SIGNATURE SPACES</span>
+                <h2 className="font-display font-bold text-3xl md:text-4xl tracking-tight text-foreground">Spaces that define our studio language.</h2>
               </Reveal>
             </div>
             
             <div className="grid grid-cols-1 md:grid-cols-3 gap-16">
-              {/* Member 1 */}
+              {/* Feature 1 */}
               <Reveal className="group border-b pb-8 md:border-b-0 border-border" delay={0.02}>
                 <div className="bg-background aspect-[4/5] mb-8 overflow-hidden">
                   <img 
                     className="w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0" 
-                    alt="Professional portrait of Elena Moretti" 
-                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgiq0R2eYOkMGK1_1itATo07giftEgaYYfAYs3l8D2hEyt8IqvbPoLaSNJk2wP4m-tjVS6axnGEILkwAR50Oq5EL7L6kP3dy4i5AzTuIDURZi3cdWzQxFI7jyEfy-qUiBRtbIXY6Y6utizild5PeyFMpkodIKYMrik1QLEWofxlwoLqSned8HYnE1WLIkTmcwhKDHGVPB8aJsnO4KewKWgPfvWNlIFP-cOUwkg-Sgi8-AP-BRYynGHNMuHjgeXEPIwctjLavHV9z4" 
+                    alt="Chandelier stairwell with glass balustrade" 
+                    src={realImage("WhatsApp Image 2026-05-09 at 3.08.05 PM (1).jpeg")} 
                   />
                 </div>
-                <h3 className="font-display font-bold text-xl mb-1">Elena Moretti</h3>
-                <p className="font-body uppercase tracking-widest text-xs text-muted-foreground font-bold">Principal Designer</p>
+                <h3 className="font-display font-bold text-xl mb-1">Chandelier Stairwell</h3>
+                <p className="font-body uppercase tracking-widest text-xs text-muted-foreground font-bold">Residential Atrium</p>
               </Reveal>
               
-              {/* Member 2 */}
+              {/* Feature 2 */}
               <Reveal className="group md:mt-12 border-b pb-8 md:border-b-0 border-border" delay={0.08}>
                 <div className="bg-background aspect-[4/5] mb-8 overflow-hidden">
                   <img 
                     className="w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0" 
-                    alt="Professional portrait of Marcus Thorne" 
-                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLYWs9fNWCgZmhkEzz3hg63d4iV7dPgw-_cJZvAZpITjkwG8hZNSlexkTDlw-d9p0fJzZpqltB1ENnbZK6FmcyUc5Qo3becvaAcgyxVST1MCysysZR20yB4jzT6JZpOYE0xFSSUnsJaeiQb88kpa98kuZRp8nNC2IJ6a-K29IcR6CPHFA5NCXxoGY8LhyT-IHxFJeRXwBsHDqlv2LW94xztZGdSHuFNNxqIjmTSl_A990yEd0P5a9ikDwhoj5hHJvyNm3JHEIFuwA" 
+                    alt="Timber screen partition with warm finish" 
+                    src={realImage("WhatsApp Image 2026-05-09 at 3.08.05 PM (4).jpeg")} 
                   />
                 </div>
-                <h3 className="font-display font-bold text-xl mb-1">Marcus Thorne</h3>
-                <p className="font-body uppercase tracking-widest text-xs text-muted-foreground font-bold">Lead Architect</p>
+                <h3 className="font-display font-bold text-xl mb-1">Timber Screen Partition</h3>
+                <p className="font-body uppercase tracking-widest text-xs text-muted-foreground font-bold">Custom Joinery</p>
               </Reveal>
               
-              {/* Member 3 */}
+              {/* Feature 3 */}
               <Reveal className="group md:mt-24" delay={0.14}>
                 <div className="bg-background aspect-[4/5] mb-8 overflow-hidden">
                   <img 
                     className="w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0" 
-                    alt="Professional portrait of Sophie Chen" 
-                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-s8zSooeMnkA42vy18pFKzXV7d7ia6z6vWr29mokghKtZ1COesnL3AimKbfSDFJmzhiWVtQOXlYATT-ZYZyhgIKa6WQZ4N2ZppH9NmEWeYsRdhGsYxmAPSr1GwEPnCLwYPZYvDGz2sLPtV7cijzIjlYxNiPzdU3GP_KkPQ15KE5uRSPpYsF0qeUwSSlRXh7r7OGS79lLU38EQPKVjqvzDyJYV5dEIcBtFIOAzvITVBTyzrP3jtzxXCOmx_NG1fQ_e5lRdCKAtCq0" 
+                    alt="Marble landing with glass railing" 
+                    src={realImage("WhatsApp Image 2026-05-09 at 3.04.12 PM (6).jpeg")} 
                   />
                 </div>
-                <h3 className="font-display font-bold text-xl mb-1">Sophie Chen</h3>
-                <p className="font-body uppercase tracking-widest text-xs text-muted-foreground font-bold">Director of Materials</p>
+                <h3 className="font-display font-bold text-xl mb-1">Marble Landing</h3>
+                <p className="font-body uppercase tracking-widest text-xs text-muted-foreground font-bold">Stone Detailing</p>
               </Reveal>
             </div>
           </div>
@@ -104,20 +106,20 @@ export default function StudioPage() {
         <section className="py-16 md:py-48 mb-[-6rem]">
           <div className="grid grid-cols-12 items-center gap-8">
             <Reveal className="col-span-12 md:col-span-5 mb-16 md:mb-0 pr-8">
-              <span className="font-body uppercase tracking-[0.2em] text-xs text-primary mb-4 block font-bold">GLOBAL REACH</span>
-              <h2 className="font-display font-black text-4xl md:text-5xl tracking-tighter mb-12">A presence across the world's design capitals.</h2>
+              <span className="font-body uppercase tracking-[0.2em] text-xs text-primary mb-4 block font-bold">BUILT FOOTPRINT</span>
+              <h2 className="font-display font-black text-4xl md:text-5xl tracking-tighter mb-12">A residential and civic footprint shaped by light and stone.</h2>
               <div className="space-y-8">
                 <div className="border-b border-border pb-4">
-                  <h4 className="font-display font-bold text-lg mb-2">New York</h4>
-                  <p className="text-muted-foreground text-sm font-body">112 Hudson Street, Tribeca</p>
+                  <h4 className="font-display font-bold text-lg mb-2">Residential Facades</h4>
+                  <p className="text-muted-foreground text-sm font-body">Layered lighting, balcony rhythm, and crafted stone trims.</p>
                 </div>
                 <div className="border-b border-border pb-4">
-                  <h4 className="font-display font-bold text-lg mb-2">Milan</h4>
-                  <p className="text-muted-foreground text-sm font-body">Via Monte Napoleone, 8</p>
+                  <h4 className="font-display font-bold text-lg mb-2">Commercial Workspaces</h4>
+                  <p className="text-muted-foreground text-sm font-body">Open-plan studios with acoustic ceilings and warm timber accents.</p>
                 </div>
                 <div className="border-b border-border pb-4">
-                  <h4 className="font-display font-bold text-lg mb-2">London</h4>
-                  <p className="text-muted-foreground text-sm font-body">24 Savile Row, Mayfair</p>
+                  <h4 className="font-display font-bold text-lg mb-2">Civic Interiors</h4>
+                  <p className="text-muted-foreground text-sm font-body">Grand volumes balanced with quiet, reverent light.</p>
                 </div>
               </div>
             </Reveal>
@@ -126,8 +128,8 @@ export default function StudioPage() {
               <div className="bg-surface h-[280px] sm:h-[420px] md:h-[600px] relative overflow-hidden">
                 <img 
                   className="w-full h-full object-cover mix-blend-multiply opacity-80" 
-                  alt="Abstract aerial view of a modern city grid at dusk" 
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWKvWhrU0fv_KJAIiNchKzhlEA6wvsi9qKE0fA_7FfRBDRNWoucGOg4bGimhwbwA8AdEX4m64lannupCGLEzhOixl8termgzLrxG9HSbZklT8Gl9_KfNWlIPLHirs-UnxrIkG7rEm8aRk0iAbuYCOQUI_eCKu9-Z0qMyqHr2Zm2jndyaEJjx0iGyCNZel-aAcNM5uEaXxyDcp_9L8m2vqnCx4iscEOBa_4ykPjM1jvcskEY5V1Tzn8KURSvBi6DWi7pcajoIwrI90" 
+                  alt="Modern residential facade with stone and timber detailing" 
+                  src={realImage("WhatsApp Image 2026-05-09 at 3.04.12 PM (7).jpeg")} 
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-surface/50 via-transparent to-transparent"></div>
               </div>
