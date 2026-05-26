@@ -1,7 +1,9 @@
 "use client";
 
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { Star, Quote } from "lucide-react";
+import { siteImages } from "@/lib/site-images";
 
 const testimonials = [
   {
@@ -10,7 +12,7 @@ const testimonials = [
     content:
       "Elegant Interior Work transformed our apartment beyond our wildest dreams. The attention to detail and the way they understood our lifestyle was extraordinary.",
     rating: 5,
-    avatar: "AC",
+    photo: siteImages.testimonials.alexandraChen,
   },
   {
     name: "James Morrison",
@@ -18,7 +20,7 @@ const testimonials = [
     content:
       "Our new office space has completely changed the way our team works and how clients perceive us. The design is sophisticated, functional, and breathtaking.",
     rating: 5,
-    avatar: "JM",
+    photo: siteImages.testimonials.jamesMorrison,
   },
   {
     name: "Sophie Laurent",
@@ -26,7 +28,7 @@ const testimonials = [
     content:
       "They delivered a lobby design that perfectly captures our brand essence. Guest feedback has been overwhelmingly positive since the renovation.",
     rating: 5,
-    avatar: "SL",
+    photo: siteImages.testimonials.sophieLaurent,
   },
 ];
 
@@ -55,10 +57,10 @@ export function TestimonialsSection() {
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ 
+              transition={{
                 duration: 0.6,
                 delay: index * 0.1,
-                ease: [0.23, 1, 0.32, 1]
+                ease: [0.23, 1, 0.32, 1],
               }}
               className="p-6 rounded-2xl bg-card border border-border"
             >
@@ -67,8 +69,14 @@ export function TestimonialsSection() {
                 {testimonial.content}
               </p>
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center text-sm font-bold text-primary">
-                  {testimonial.avatar}
+                <div className="relative w-10 h-10 rounded-full overflow-hidden shrink-0">
+                  <Image
+                    src={testimonial.photo}
+                    alt={testimonial.name}
+                    fill
+                    className="object-cover"
+                    sizes="40px"
+                  />
                 </div>
                 <div>
                   <p className="font-semibold text-sm">{testimonial.name}</p>

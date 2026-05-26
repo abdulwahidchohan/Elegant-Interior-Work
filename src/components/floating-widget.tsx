@@ -41,9 +41,10 @@ export function FloatingWidget() {
     `Hi! I'm interested in interior design services. I'm currently viewing ${pageContext} on your website.`
   )}`;
 
-  const { messages, input, handleInputChange, handleSubmit, isLoading } =
+  const { messages, input, handleInputChange, handleSubmit, isLoading, error } =
     useChat({
       api: "/api/chat",
+      streamProtocol: "text",
     });
 
   return (
@@ -92,6 +93,13 @@ export function FloatingWidget() {
             {activeTab === "ai" ? (
               <div className="flex flex-col h-80">
                 <div className="flex-1 overflow-y-auto p-4 space-y-3">
+                  {error && (
+                    <div className="rounded-xl border border-destructive/30 bg-destructive/10 px-3 py-2 text-xs text-destructive">
+                      {error.message.includes("GROQ_API_KEY")
+                        ? "AI concierge is offline. Add GROQ_API_KEY to your .env file."
+                        : error.message || "Something went wrong. Please try again."}
+                    </div>
+                  )}
                   {messages.length === 0 ? (
                     <div className="text-center text-muted-foreground text-sm py-8">
                       <Bot className="h-10 w-10 mx-auto mb-4 text-primary" />

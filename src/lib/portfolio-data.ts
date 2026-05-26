@@ -1,3 +1,5 @@
+import { siteImages } from "@/lib/site-images";
+
 export interface PortfolioProject {
   id: string;
   title: string;
@@ -14,6 +16,8 @@ export interface PortfolioProject {
   panoramaImageUrl?: string;
 }
 
+const { portfolio: img } = siteImages;
+
 export const portfolioProjects: PortfolioProject[] = [
   {
     id: "modern-minimalist-living",
@@ -21,15 +25,12 @@ export const portfolioProjects: PortfolioProject[] = [
     category: "Residential",
     description:
       "A serene living space that balances form and function with clean lines and natural materials.",
-    imageUrl:
-      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800&q=80",
-    panoramaImageUrl: "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1200&q=80",
+    imageUrl: img.modernMinimalistLiving,
+    panoramaImageUrl: img.modernMinimalistLiving,
     blurDataURL:
       "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAIAAoDASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABgUH/8QAIhAAAQMEAgMAAAAAAAAAAAAAAQIDBAAFERIhMUH/xAAUAQEAAAAAAAAAAAAAAAAAAAAA/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8Amsy1kbHQy47dBnxFrPJLYB4PkEZIrF2rZNpZ/cYLLVtCWw2UFKlJUQkkgY7/ALSlKA//2Q==",
-    beforeImageUrl:
-      "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80",
-    afterImageUrl:
-      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800&q=80",
+    beforeImageUrl: img.beforeLiving,
+    afterImageUrl: img.modernMinimalistLiving,
     tags: ["minimalist", "modern", "living room"],
     year: 2024,
     location: "New York, NY",
@@ -41,9 +42,8 @@ export const portfolioProjects: PortfolioProject[] = [
     category: "Residential",
     description:
       "An opulent master suite featuring custom millwork, plush textures, and bespoke lighting design.",
-    imageUrl:
-      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&q=80",
-    panoramaImageUrl: "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=1200&q=80",
+    imageUrl: img.luxuryMasterBedroom,
+    panoramaImageUrl: img.luxuryMasterBedroom,
     blurDataURL:
       "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAIAAoDASIAAhEBAxEB/8QAFAABAAAAAAAAAAAAAAAAAAAACf/EABQQAQAAAAAAAAAAAAAAAAAAAAD/xAAUAQEAAAAAAAAAAAAAAAAAAAAA/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8AJQAA/9k=",
     tags: ["luxury", "bedroom", "bespoke"],
@@ -57,9 +57,8 @@ export const portfolioProjects: PortfolioProject[] = [
     category: "Residential",
     description:
       "A culinary masterpiece with integrated smart appliances, waterfall island, and custom cabinetry.",
-    imageUrl:
-      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&q=80",
-    panoramaImageUrl: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1200&q=80",
+    imageUrl: img.contemporaryKitchen,
+    panoramaImageUrl: img.contemporaryKitchen,
     blurDataURL:
       "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAIAAoDASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABQQG/8QAHxAAAQMFAQEAAAAAAAAAAAAAAQACAxEEEiEx/8QAFAEBAAAAAAAAAAAAAAAAAAAAB//EABkRAQADAQEAAAAAAAAAAAAAAAEAAhExIf/aAAwDAQACEQMRAD8Amq1rZ7bK2WQIKykAeqlVPLRXTH0jKRbfnvSiDZAJYoN6n//Z",
     tags: ["contemporary", "kitchen", "smart home"],
@@ -73,9 +72,8 @@ export const portfolioProjects: PortfolioProject[] = [
     category: "Residential",
     description:
       "A spa-inspired sanctuary featuring natural stone, rainfall showers, and ambient lighting.",
-    imageUrl:
-      "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=800&q=80",
-    panoramaImageUrl: "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=1200&q=80",
+    imageUrl: img.zenBathroomRetreat,
+    panoramaImageUrl: img.zenBathroomRetreat,
     blurDataURL:
       "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAIAAoDASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAMG/8QAHxAAAgIBBQEAAAAAAAAAAAAAAQIDAAQREiEx/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAX/xAAWEQEBAQAAAAAAAAAAAAAAAAAAAxH/2oAMAwEAAhEDEQA/AI7eSB2KHNZdONStT49xW3M7P0AO/wBBpH+FKUBqf//Z",
     tags: ["zen", "bathroom", "spa"],
@@ -89,9 +87,8 @@ export const portfolioProjects: PortfolioProject[] = [
     category: "Commercial",
     description:
       "A sophisticated executive workspace that commands authority while maintaining comfort and style.",
-    imageUrl:
-      "https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80",
-    panoramaImageUrl: "https://images.unsplash.com/photo-1497366216548-37526070297c?w=1200&q=80",
+    imageUrl: img.corporateExecutiveOffice,
+    panoramaImageUrl: img.corporateExecutiveOffice,
     blurDataURL:
       "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAIAAoDASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABgQH/8QAHRAAAQQCAwAAAAAAAAAAAAAAAQACAxEEEiFC/8QAFAEBAAAAAAAAAAAAAAAAAAAAB//EABkRAQADAQEAAAAAAAAAAAAAAAEAAgMhMf/aAAwDAQACEQMRAD8Al7LdxLUlBK08qSAD28mrS3jUutbG8yRw8UoGgCLBWAT6KKAP/9k=",
     tags: ["commercial", "office", "executive"],
@@ -105,9 +102,8 @@ export const portfolioProjects: PortfolioProject[] = [
     category: "Hospitality",
     description:
       "An immersive arrival experience that sets the tone for the entire hotel journey.",
-    imageUrl:
-      "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800&q=80",
-    panoramaImageUrl: "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=1200&q=80",
+    imageUrl: img.boutiqueHotelLobby,
+    panoramaImageUrl: img.boutiqueHotelLobby,
     blurDataURL:
       "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAIAAoDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAABgUEB//EAB8QAAIBBAMBAAAAAAAAAAAAAAECAwAEERIhMUH/xAAUAQEAAAAAAAAAAAAAAAAAAAAA/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8A0NpWPDXaECTNsABopJZMbvOOBjnFV3mXSSZUPsUoAZcaoBHB96KKAf/Z",
     tags: ["hospitality", "hotel", "lobby"],

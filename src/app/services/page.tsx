@@ -1,5 +1,8 @@
 import { Metadata } from "next";
 import { Reveal } from "@/components/reveal";
+import { siteImages } from "@/lib/site-images";
+
+const services = siteImages.services;
 
 export const metadata: Metadata = {
   title: "Services | Elegant Interior Works",
@@ -35,7 +38,7 @@ export default function ServicesPage() {
               <img 
                 alt="Luxury Residential Interior" 
                 className="w-full h-full object-cover" 
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuACPMygYnDC5KffcYuuXLEoj1cxCPdnlRJvPRyHLBGOYI0Yo3u6VWlnakdXE8C4ipBuTUDIsEbMrwqdCZUZJqxaQ1N9O_cIdLGtHExgGVjfB1ixASMG8-EHBcLqN-12B4nRvcmMruZFE7YRHhO4WRIVfuCarC2-C6fw2FKgKgtTJfV5upZDWxmlNs26YcP64zrIc_Z-yna9xYy57iayHivuNc5RFR7jKgoO_4PAR74y_UbEEVjKOa8IylDqFjYAsbWx0AujgtZtVmk" 
+                src={services.residential} 
               />
             </Reveal>
             <Reveal className="col-span-12 lg:col-start-9 lg:col-span-4 flex flex-col justify-center" delay={0.1}>
@@ -64,7 +67,7 @@ export default function ServicesPage() {
               <img 
                 alt="High-end Commercial Space" 
                 className="w-full h-full object-cover" 
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZExVduaeKkMbwnVvxeMmE1BfVEHlEwFf9bJxfeYXbdVhgdZdks_darsYkPiu0UkmW7xHTrOEase7RjBBfqbr2k9H3fjWV4JQy8Rfn2hRTjDFK6_G-k-gCkn2Pu5ayqMyYG9jbkswdAs666ZUKHbgSGUFAcB7gzeY7T1hCwIrBen779ePDZbErfTRFujS07Egjb4FzraBY9s9JCIch5L4aPoId0sRV35t5uLC2cLn4wlE-QlQgRjpSwkUK4ewj962PWbAsFcwMLXs" 
+                src={services.commercial} 
               />
             </Reveal>
             <Reveal className="col-span-12 lg:order-1 lg:col-span-4 flex flex-col justify-center" delay={0.1}>
@@ -93,7 +96,7 @@ export default function ServicesPage() {
               <img 
                 alt="Bespoke Craftsmanship" 
                 className="w-full h-full object-cover" 
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKa5oQDnrpdYogh5CZOn_R0F4Jb_JuA0lusCT7PHVuah-_ngM6QdDmM8j8i3RfibTLRa31b76fNBFeOoXugvIdg9TeVShEOzTrz95MXg3YXY9bH1G3OhOQ_4fMAOIcLRZmdCXfxdrvsplqrkL3TIBj3CGLrU82uV2HFk1anHTqTsmGPAtmmLYuTSvBEbK04rU3LSJQ1cHHPYnO_GkS36YX0CvA6rfvF1aaDJe05evvWn1xKuECDoqfv8jUXG4zcP0cbuVAeKgJR10" 
+                src={services.bespokeFurniture} 
               />
             </Reveal>
             <Reveal className="col-span-12 lg:col-start-9 lg:col-span-4 flex flex-col justify-center" delay={0.1}>

@@ -3,9 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
+    "images": "node scripts/generate-site-images.mjs",
+    "dev": "npm run images && next dev",
     "prisma:generate": "prisma generate",
-    "prebuild": "prisma generate",
+    "prebuild": "npm run images && prisma generate",
     "build": "next build",
     "start": "next start",
     "lint": "eslint ."

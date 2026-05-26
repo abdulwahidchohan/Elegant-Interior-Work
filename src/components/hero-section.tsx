@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { motion } from "framer-motion";
+import { siteImages } from "@/lib/site-images";
 
 export function HeroSection() {
   return (
@@ -64,7 +65,7 @@ export function HeroSection() {
           transition={{ duration: 1.2 }}
           className="absolute inset-0 bg-cover bg-center bg-no-repeat transition-transform duration-[2s] group-hover:scale-105"
           style={{
-            backgroundImage: "url('https://lh3.googleusercontent.com/aida-public/AB6AXuAHb-0Q83za4FAGEWXd9wguc8uL2vKR5ipBTgonsAbPsn8-H9F3CR9PeoVFhlfUjFslIrfucWeqcMnJ9BEATl_1cwMtN_1l-eERkJ-YH0JbrpG6wIGpZiwNFThz4lELlcnXswPjdxCLX8aQKBVGVq57kNQ9houoSefwVSx9u3aYFYI6SjgwP6CZfsLb0HNyhjo_kSAF0kG9XxPg7xWs_UIS8M6gcE1ey_3-uub3h1LBw1QKC_a-XFG-XOZR7WJ81g-0PxbYITxBpqk')"
+            backgroundImage: `url('${siteImages.home.hero}')`,
           }}
         />
       </div>

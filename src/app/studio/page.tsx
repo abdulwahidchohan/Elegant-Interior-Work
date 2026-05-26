@@ -1,5 +1,8 @@
 import { Metadata } from "next";
 import { Reveal } from "@/components/reveal";
+import { siteImages } from "@/lib/site-images";
+
+const studio = siteImages.studio;
 
 export const metadata: Metadata = {
   title: "Studio | Elegant Interior Works",
@@ -34,14 +37,14 @@ export default function StudioPage() {
               <img 
                 className="w-full h-full object-cover" 
                 alt="Minimalist architectural interior with raw concrete walls" 
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbAYvVXhbyo-9aIEzqoW4fi5KEVQEFKyNVci03S0HPntUMQX2FAUAYvupfMEU079gx5KbQh86ndxa6r-_LSVTxkqcGoI-vbWJ0SG6CjyP5lSXt0kzqzAp7ut-LRs1kkMoA7PeQqdazugaC3xZgRw31fDCliU1XY4rD-CURVV7CthJVwspoMrzEJm-Js5c1fMgrp2Zs3jzi9NMBHDHIAqLRnjGzYk_h_btr43kg4jxBpPsiYkcg5ZTkyP0jb63FVmDE1ewmlAQzeHs" 
+                src={studio.galleryPrimary} 
               />
             </Reveal>
             <Reveal className="col-span-12 md:col-span-5 md:mt-32 bg-surface h-[240px] sm:h-[360px] md:h-[450px] overflow-hidden" delay={0.1}>
               <img 
                 className="w-full h-full object-cover" 
                 alt="Close-up of high-end interior textures" 
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDC-KSEYBWXC97rVD6eY-OpEuSbsLdogsMIUO1829-z8QtyOgjyaVEoGFW52lurpgmUhlSNxXxRISeStuj-dpa7hkxKXB46yt2cSH4TmUX2VS8x8cY6PGaE4EcewvJ54LbnbbJ8T29qbKFwk7fr3eTJspAv-kuV5TcRH6j68rAuJm5HXVzymZdpylnklgsRIxL8tlkayuwRcWrJLvOD2qgXNGIBrTpnsoP4Ccvlnsj5MszF2ghb734bNXSxdllZHPMhQ0yV0G7-2zM" 
+                src={studio.gallerySecondary} 
               />
             </Reveal>
           </div>
@@ -64,7 +67,7 @@ export default function StudioPage() {
                   <img 
                     className="w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0" 
                     alt="Professional portrait of Elena Moretti" 
-                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgiq0R2eYOkMGK1_1itATo07giftEgaYYfAYs3l8D2hEyt8IqvbPoLaSNJk2wP4m-tjVS6axnGEILkwAR50Oq5EL7L6kP3dy4i5AzTuIDURZi3cdWzQxFI7jyEfy-qUiBRtbIXY6Y6utizild5PeyFMpkodIKYMrik1QLEWofxlwoLqSned8HYnE1WLIkTmcwhKDHGVPB8aJsnO4KewKWgPfvWNlIFP-cOUwkg-Sgi8-AP-BRYynGHNMuHjgeXEPIwctjLavHV9z4" 
+                    src={studio.elenaMoretti} 
                   />
                 </div>
                 <h3 className="font-display font-bold text-xl mb-1">Elena Moretti</h3>
@@ -77,7 +80,7 @@ export default function StudioPage() {
                   <img 
                     className="w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0" 
                     alt="Professional portrait of Marcus Thorne" 
-                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLYWs9fNWCgZmhkEzz3hg63d4iV7dPgw-_cJZvAZpITjkwG8hZNSlexkTDlw-d9p0fJzZpqltB1ENnbZK6FmcyUc5Qo3becvaAcgyxVST1MCysysZR20yB4jzT6JZpOYE0xFSSUnsJaeiQb88kpa98kuZRp8nNC2IJ6a-K29IcR6CPHFA5NCXxoGY8LhyT-IHxFJeRXwBsHDqlv2LW94xztZGdSHuFNNxqIjmTSl_A990yEd0P5a9ikDwhoj5hHJvyNm3JHEIFuwA" 
+                    src={studio.marcusThorne} 
                   />
                 </div>
                 <h3 className="font-display font-bold text-xl mb-1">Marcus Thorne</h3>
@@ -90,7 +93,7 @@ export default function StudioPage() {
                   <img 
                     className="w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0" 
                     alt="Professional portrait of Sophie Chen" 
-                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-s8zSooeMnkA42vy18pFKzXV7d7ia6z6vWr29mokghKtZ1COesnL3AimKbfSDFJmzhiWVtQOXlYATT-ZYZyhgIKa6WQZ4N2ZppH9NmEWeYsRdhGsYxmAPSr1GwEPnCLwYPZYvDGz2sLPtV7cijzIjlYxNiPzdU3GP_KkPQ15KE5uRSPpYsF0qeUwSSlRXh7r7OGS79lLU38EQPKVjqvzDyJYV5dEIcBtFIOAzvITVBTyzrP3jtzxXCOmx_NG1fQ_e5lRdCKAtCq0" 
+                    src={studio.sophieChen} 
                   />
                 </div>
                 <h3 className="font-display font-bold text-xl mb-1">Sophie Chen</h3>
@@ -127,7 +130,7 @@ export default function StudioPage() {
                 <img 
                   className="w-full h-full object-cover mix-blend-multiply opacity-80" 
                   alt="Abstract aerial view of a modern city grid at dusk" 
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWKvWhrU0fv_KJAIiNchKzhlEA6wvsi9qKE0fA_7FfRBDRNWoucGOg4bGimhwbwA8AdEX4m64lannupCGLEzhOixl8termgzLrxG9HSbZklT8Gl9_KfNWlIPLHirs-UnxrIkG7rEm8aRk0iAbuYCOQUI_eCKu9-Z0qMyqHr2Zm2jndyaEJjx0iGyCNZel-aAcNM5uEaXxyDcp_9L8m2vqnCx4iscEOBa_4ykPjM1jvcskEY5V1Tzn8KURSvBi6DWi7pcajoIwrI90" 
+                  src={studio.globalReach} 
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-surface/50 via-transparent to-transparent"></div>
               </div>

@@ -59,7 +59,7 @@ export function PortfolioPreview() {
               transition={{ delay: index * 0.1, duration: 0.6 }}
               className="relative overflow-hidden group aspect-[4/5] w-full"
             >
-              <Link href={`/portfolio/${project.id}`} className="block w-full h-full">
+              <Link href={`/portfolio/${project.id}`} className="relative block w-full h-full">
                 <Image
                   src={project.imageUrl}
                   alt={project.title}
